@@ -12627,8 +12627,8 @@
      "Linux x86_64, sculta-linux-x86_64-musl.tar.gz sha256:6372c368ff2fd2c5525d400ef1746ea8765617c0c0f701809933027d6d107f29",
      "Linux arm64, sculta-linux-aarch64-musl.tar.gz sha256:214a9b47ebfdcca1d7e2f16b012c8f73300663c81f85b783384d12f1ae4e532d",
      "Windows x86_64, sculta-windows-x86_64.zip sha256:e3219806d314595138a8cba5ab9cbee6c8dc3f2d212ceaa5bbff75808eb30eea",
-     "Unpack it, put the sculta program on your PATH and run sculta spec to see the script format.",
-     "The MCP server is a separate sculta-server file in the same release; check it the same way against the release's .sha256 file."
+     "Unpack it. The archive holds two programs: sculta, the command line tool, and sculta-mcp, the MCP server. Put them on your PATH and run sculta spec to see the script format.",
+     "The HTTP server is a separate sculta-server file in the same release. The release has no .sha256 file for it, so check it against the sha256 digest GitHub shows next to that file on the release page."
     ]
    }
   },

@@ -1,6 +1,6 @@
 # Awesome agent capabilities
 
-MCP servers, skills, plugins and tools you can give an AI agent: Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, OpenCode, Gemini CLI and Grok Build. 2347 items, 622 of them reviewed by us.
+MCP servers, skills, plugins and tools you can give an AI agent: Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, OpenCode, Gemini CLI and Grok Build. 2348 items, 623 of them reviewed by us.
 
 This list is what the Capabilities screen of [Munder Difflin](https://harnessmd.com) shows. The app reads it from this repository, so a change merged here reaches people with no new release of the app.
 
@@ -24,7 +24,7 @@ This list is what the Capabilities screen of [Munder Difflin](https://harnessmd.
 - [Subagent sets](#subagent-sets) (4)
 - [Hook packs](#hook-packs) (6)
 - [Status lines](#status-lines) (3)
-- [Tools](#tools) (93)
+- [Tools](#tools) (94)
 - [Agents](#agents) (14)
 - [Apps](#apps) (11)
 - [Listed, not reviewed by us](#listed-not-reviewed-by-us) (1725)
@@ -1006,6 +1006,7 @@ This list is what the Capabilities screen of [Munder Difflin](https://harnessmd.
 ### Design
 
 - [DESIGN.md](https://github.com/google-labs-code/design.md): A file format that tells a coding agent a product's visual identity: colours, type, spacing, components. The command line checks a DESIGN.md file and compares two versions. Made by Google Labs. Works with any engine.
+- [Sculta](https://github.com/wrong-nebula/sculta): Builds 3D objects (props, parts, 3D text) from a short text script on the CPU and saves them as GLB and other 3D files with a PNG preview. Objects only: no animation, no video. Made by wrong-nebula. Works with any engine.
 
 ### Video, audio and images
 

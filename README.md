@@ -62,6 +62,7 @@ This list is what the Capabilities screen of [Munder Difflin](https://harnessmd.
 - [Qase MCP server](https://github.com/qase-tms/qase-mcp-server): Reads and writes Qase test management data: test cases, runs, results, defects, suites, milestones, plans and reviews, with QQL search and a raw REST call tool. Made by Qase. Works with any engine.
 - [Sauce Labs API MCP server](https://github.com/saucelabs/sauce-api-mcp): Two local servers for Sauce Labs. One reads accounts, devices, jobs, builds, storage and tunnels and uploads app files. The other controls real devices: sessions, app install, shell commands, files and network capture. Made by Sauce Labs. Works with any engine.
 - [SmartBear MCP server](https://github.com/SmartBear/smartbear-mcp): One server for SmartBear products: BugSnag errors and performance, Reflect and BearQ test runs, Swagger, PactFlow contract testing, QMetry, QTM4J and Zephyr test management, and Collaborator reviews. Made by SmartBear. Works with any engine.
+- [QuorumProof MCP Server](https://quorumproof.com/docs/): Free, no-signup read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, `com.quorumproof/quorumproof-mcp`) exposing 8 deterministic verification tools (live DMARC/SPF/DNSSEC/CAA/MTA-STS audits, C# vs SQL Server rounding parity, and AWS RDS Extended Support math), backed by MIT CLI [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify).
 
 ### Developer tools
 

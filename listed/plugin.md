@@ -1,34 +1,60 @@
 # Plugins: listed, not reviewed by us
 
-401 items, found in public directories and listed as written there. Nobody here has opened these; read the source before you install one. The reviewed ones are in the [README](../README.md).
+837 items, found in public directories and listed as written there. Nobody here has opened these; read the source before you install one. The reviewed ones are in the [README](../README.md).
 
 ## Source control and CI
 
 - [atlassian-twg-cli](https://github.com/atlassian-labs/twg-plugins): Teamwork Graph CLI is Atlassian's agent first interface to your entire work context: Jira issues, Confluence pages, Bitbucket PRs, along with your connected third party data sources. Made by Atlassian. Works with Claude Code, Codex, Gemini CLI.
 - [copilot-plugins](https://github.com/github/copilot-plugins): The default Copilot CLI plugin marketplace. Made by github. Works with GitHub Copilot.
+- [dev-agent-skills](https://github.com/fvadicamo/dev-agent-skills): Claude Code skills for Git, GitHub and skill authoring workflows. Made by fvadicamo. Works with Claude Code.
+- [git-tag-manager](https://github.com/github/awesome-copilot/tree/main/plugins/git-tag-manager): Lets you list, create, push and delete local and remote Git tags from a Copilot canvas. Made by James Montemagno. Works with GitHub Copilot.
+- [git-worktree-explorer](https://github.com/github/awesome-copilot/tree/main/plugins/git-worktree-explorer): Visualizes a repository's worktrees, branches, commits and linked pull requests in a Copilot canvas. Made by James Montemagno. Works with GitHub Copilot.
 - [github](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/github): Official GitHub MCP server for repository management. Create issues, manage pull requests, review code, search repositories, and interact with GitHub's full API directly from Claude Code. Made by Third party, in Anthropic's repository. Works with Claude Code.
+- [GitHub](https://github.com/openai/plugins/tree/main/plugins/github): Lets Codex inspect repositories, triage issues and pull requests, address review feedback and debug failing Actions checks. Made by OpenAI. Works with Codex.
 - [GitHub-Copilot-for-Azure](https://github.com/microsoft/GitHub-Copilot-for-Azure): GitHub Copilot for Azure. Made by microsoft.
 - [gitlab](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/gitlab): GitLab DevOps platform integration. Manage repositories, merge requests, CI/CD pipelines, issues, and wikis. Full access to GitLab's comprehensive DevOps lifecycle tools. Made by Third party, in Anthropic's repository. Works with Claude Code.
+- [Karkhana](https://github.com/cbeeswax/karkhana): Claude Code plugin that turns GitHub issues into reviewed pull requests. Made by cbeeswax. Works with Claude Code.
 - [stitch](https://github.com/gemini-cli-extensions/stitch): The Stitch extension for Gemini CLI enables you to interact with the Stitch MCP server using natural language commands. Made by gemini-cli-extensions. Works with Gemini CLI.
+- [visual-pr](https://github.com/github/awesome-copilot/tree/main/plugins/visual-pr): Has Copilot capture, annotate and embed screenshots and GIF demos in pull request descriptions on GitHub or Azure DevOps. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [where-was-i](https://github.com/github/awesome-copilot/tree/main/plugins/where-was-i): Rebuilds your working context from the branch, commits, uncommitted changes and PR clues and starts a resume prompt. Made by Aaron Powell. Works with GitHub Copilot.
 
 ## Code review
 
+- [Abide](https://github.com/coldteadotai/abide): Makes a coding agent follow all your project rules. Made by coldteadotai. Works with Claude Code.
+- [cast-imaging](https://github.com/github/awesome-copilot/tree/main/plugins/cast-imaging): Adds Copilot agents that use CAST Imaging for impact analysis, structural quality advice and architecture review. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [cc-plugin-codex](https://github.com/sendbird/cc-plugin-codex): Lets Codex call Claude Code and Claude models for code review, rescue tasks and tracked background work. Made by Sendbird. Works with Claude Code, Codex.
 - [code-review](https://github.com/gemini-cli-extensions/code-review): Google's Code Review extension for the Gemini CLI that reviews your code changes. Made by gemini-cli-extensions. Works with Gemini CLI.
+- [Han](https://github.com/testdouble/han): Gives solo product engineers and small teams AI skills and agents for coding and review. Made by Test Double. Works with Claude Code.
+- [herdr-reviewr](https://github.com/persiyanov/herdr-reviewr): Review an agent's diff in a terminal pane and send comments back to the agent. Made by persiyanov. Works with Claude Code, Codex, OpenCode.
+- [Jev Review](https://github.com/NiazMorshed2007/jev-review): Runs continuous code quality review by coding agents. Made by NiazMorshed2007. Works with Claude Code, Codex, Cursor.
+- [pr-review](https://github.com/github/awesome-copilot/tree/main/plugins/pr-review): Shows a pull request in a read-only Copilot canvas with changes grouped by the AI and questions scoped to a group, file or hunk. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Procoder](https://github.com/azrtydxb/procoder): Adds a commit gate and quality checks so a coding agent cannot call unfinished or untested work done. Made by azrtydxb. Works with Claude Code.
+- [sd0x-harness](https://github.com/sd0xdev/sd0x-harness): Adds hook-enforced dual review and state-machine quality gates to Claude Code that persist across context compaction. Made by sd0xdev. Works with Claude Code, Codex.
 
 ## Testing and QA
 
+- [CircleCI](https://github.com/openai/plugins/tree/main/plugins/circleci): Brings CircleCI build, test and deployment practices into Codex for setting up and fixing CI pipelines. Made by CircleCI. Works with Codex.
+- [claude-show-your-work](https://github.com/iamumeransari/claude-show-your-work): Lets Claude Code show images and videos and run visual QA with Playwright recordings and before and after comparisons. Made by iamumeransari. Works with Claude Code.
+- [engineer](https://github.com/swingerman/engineer): Adds acceptance-test-first specs, checkpoints and code analysis plugins to Claude Code. Made by swingerman. Works with Claude Code.
 - [growthbook](https://github.com/growthbook/skills): A suite of agent skills for the full GrowthBook feature flag and experimentation lifecycle. Made by GrowthBook. Works with Claude Code.
 - [playwright](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/playwright): Browser automation and end to end testing MCP server by Microsoft. Made by Third party, in Anthropic's repository. Works with Claude Code.
+- [pr-artifact-explorer](https://github.com/github/awesome-copilot/tree/main/plugins/pr-artifact-explorer): Lets you browse pull requests and workflow runs and open GitHub Actions artifacts such as test results and recordings from Copilot. Made by David Pine. Works with GitHub Copilot.
+- [repo-actions-hub](https://github.com/github/awesome-copilot/tree/main/plugins/repo-actions-hub): Lets you browse GitHub Actions workflows, inspect recent runs and trigger manual runs from a Copilot canvas. Made by James Montemagno. Works with GitHub Copilot.
 - [testdino](https://github.com/anthropics/claude-plugins-community/tree/main/testdino): Automated test generation and regression runner for terminal development. Made by anthropics. Works with Claude Code.
+- [testing-automation](https://github.com/github/awesome-copilot/tree/main/plugins/testing-automation): Gives Copilot guidance and prompts for unit, integration and end-to-end tests and test-driven development. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Testland QA](https://github.com/testland/qa): Gives Claude Code reviewed QA skills and agents for test automation, API, load, security and accessibility testing. Made by testland. Works with Claude Code.
 
 ## Developer tools
 
 - [agentforce-adlc](https://github.com/SalesforceAIResearch/agentforce-adlc): Agentforce Agent Development Life Cycle, author, discover, scaffold, deploy, test, and optimize.agent files. Made by SalesforceAIResearch. Works with Claude Code.
+- [AgentStakk](https://github.com/serpro69/agentstakk): Gives Claude Code and Codex a software lifecycle. Made by serpro69. Works with Claude Code, Codex.
 - [airwallex-dev](https://github.com/airwallex/airwallex-marketplace/tree/HEAD/plugins/airwallex-dev): Build Airwallex payment integrations in your own codebase. Made by Airwallex. Works with Claude Code, Codex.
 - [amd-skills](https://github.com/amd/skills/tree/HEAD/skills): AMD's verified Agent Skills in one plugin: route image/audio through local AI on Ryzen AI, serve LLMs on AMD Instinct GPUs with vLLM, optimize inference throughput with Hyperloom. Made by AMD. Works with Claude Code.
 - [apollo-skills](https://github.com/apollographql/skills): Apollo GraphQL agent skills for Claude Code, Apollo Client, Server, Federation, Connectors, Router, Rover CLI, iOS, Kotlin, and the Apollo MCP server. Made by apollographql. Works with Claude Code.
+- [app-it](https://github.com/Christian-Katzmann/app-it): Turns local web projects into Mac apps with their own window, name and icon. Made by Christian-Katzmann. Works with Claude Code, Codex.
 - [appwrite](https://github.com/appwrite/claude-plugin): Appwrite tools for Claude Code, including SDK skills, Appwrite MCP servers, and deployment commands. Made by Appwrite. Works with Claude Code.
 - [astronomer-data-agents](https://github.com/astronomer/agents): Data engineering for Apache Airflow and Astronomer. Made by astronomer. Works with Claude Code.
+- [Atlas](https://github.com/papapitufo/atlas): Shows a codebase as nested boxes and highlights what changed. Made by papapitufo. Works with Claude Code.
 - [atomic-agents](https://github.com/BrainBlend-AI/atomic-agents/tree/HEAD/claude-plugin/atomic-agents): Comprehensive development workflow for building AI agents with the Atomic Agents framework. Includes specialized agents for schema design, architecture planning, code review, and tool development. Made by BrainBlend-AI. Works with Claude Code.
 - [awesome-claude-code-output-styles-that-i-really-like](https://github.com/hesreallyhim/awesome-claude-code-output-styles-that-i-really-like): A curated collection of probably the feature of Claude Code, Output Styles. Made by hesreallyhim.
 - [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules): Configuration files that enhance Cursor AI editor experience with custom rules and behaviors. Made by PatrickJS.
@@ -44,18 +70,27 @@
 - [boltz](https://github.com/boltz-bio/boltz-api-skills/tree/HEAD/plugins/boltz): Predict structures, screen molecules and proteins, and design binders with Boltz from Claude Code. Made by Boltz. Works with Claude Code.
 - [buildkite](https://github.com/buildkite/skills): Official Buildkite skills for Claude Code, Cursor, and other AI coding agents, pipelines, migration, preflight, agent runtime, CLI, and API. Made by Buildkite. Works with Claude Code.
 - [catalyst-by-zoho](https://github.com/catalystbyzoho/claude-plugin): Official Claude Code plugin for Catalyst by Zoho, full stack serverless cloud platform. Made by Catalyst by Zoho. Works with Claude Code.
+- [cc-thingz](https://github.com/umputun/cc-thingz): Provides a marketplace of assorted Claude Code plugins. Made by umputun. Works with Claude Code.
 - [CCPlugins](https://github.com/brennercruvinel/CCPlugins): Best Claude Code framework that actually save time. Built by a dev tired of typing "please act like a senior engineer" in every conversation. Made by brennercruvinel.
 - [cds-mcp](https://github.com/cap-js/mcp-server): AI assisted development of SAP Cloud Application Programming Model (CAP) projects. Search CDS models and CAP documentation. Made by SAP SE. Works with Claude Code.
 - [circle-skills](https://github.com/circlefin/skills/tree/HEAD/plugins/circle): Ship stablecoin apps faster. Best practice skills for USDC payments, cross chain transfers, wallets, and smart contracts, plus Circle's MCP server for real time SDK and documentation guidance. Made by Circle. Works with Claude Code.
 - [ckeditor](https://github.com/ckeditor/skills): Install, configure, and integrate CKEditor 5 (free and premium) in any JavaScript project. Made by CKEditor (CKSource). Works with Claude Code.
+- [Claude Brewcode](https://github.com/kochetkov-ma/claude-brewcode): Gives Claude Code plugins for authoring skills, semantic search, reviews and docs. Made by kochetkov-ma. Works with Claude Code.
 - [Claude Code for JetBrains](https://code.claude.com/docs/en/jetbrains): Use Claude Code with IntelliJ, PyCharm, WebStorm and more. Made by Anthropic. Works with Claude Code.
+- [Claude Code LSPs](https://github.com/Piebald-AI/claude-code-lsps): Provides a Claude Code plugin marketplace of language server plugins. Made by Piebald-AI. Works with Claude Code.
+- [Claude Night Market](https://github.com/athola/claude-night-market): Bundles 23 Claude Code plugins for TDD hooks, git and PR workflows, specs, review and docs. Made by athola. Works with Claude Code.
+- [claude-code-lsps](https://github.com/boostvolt/claude-code-lsps): Adds language server plugins to Claude Code for many languages, including Go, Rust, Python, TypeScript, Java, Swift and Terraform. Made by boostvolt. Works with Claude Code.
 - [claude-code-settings](https://github.com/feiskyer/claude-code-settings): Curated skills, sub agents, and config templates that supercharge Claude Code, research, image gen, GitHub automation & more. Made by feiskyer. Works with Claude Code.
 - [claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase): Comprehensive Claude Code project configuration example with hooks, skills, agents, commands, and GitHub Actions workflows. Made by ChrisWiles.
 - [claude-codex-settings](https://github.com/fcakyon/claude-codex-settings): Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agents with Kimi, MiniMax and GLM API support. Made by fcakyon. Works with Claude Code, Codex, Cursor, Gemini CLI.
 - [Claude-Command-Suite](https://github.com/qdhenry/Claude-Command-Suite): Professional slash commands for Claude Code that provide structured workflows for software development tasks including code review, feature creation, security auditing, and architectural analysis. Made by qdhenry.
 - [claude-opus-4-5-migration](https://github.com/anthropics/claude-code/tree/HEAD/plugins/claude-opus-4-5-migration): Migrate your code and prompts from Sonnet 4.x and Opus 4.1 to Opus 4.5. Made by William Hu. Works with Claude Code.
+- [claude-workflow-v2](https://github.com/CloudAI-X/claude-workflow-v2): Claude Code workflow plugin with agents, skills, hooks and commands. Made by CloudAI-X. Works with Claude Code, Codex, Cursor.
+- [claudecode.nvim](https://github.com/coder/claudecode.nvim): Neovim extension that connects the editor to Claude Code. Made by Coder. Works with Claude Code.
 - [claudekit-skills](https://github.com/mrgoonie/claudekit-skills): All skills of ClaudeKit.cc. Made by mrgoonie. Works with Claude Code.
+- [CLI-Anything-WEB](https://github.com/ItamarZand88/CLI-Anything-WEB): Generates Python CLIs for web apps. Made by ItamarZand88. Works with Claude Code.
 - [cline/prompts](https://github.com/cline/prompts): Library of prompts from the Cline community. Made by cline.
+- [Codex Autoresearch](https://github.com/TheGreenCedar/codex-autoresearch): Runs optimization loops in a codebase against a measurable target such as test runtime or bundle size. Made by TheGreenCedar. Works with Codex.
 - [codspeed](https://github.com/CodSpeedHQ/codspeed): CodSpeed is the all in one performance testing toolkit. Made by CodSpeed. Works with Claude Code.
 - [confidence](https://github.com/spotify/confidence-ai-plugins): Access Confidence feature flags, experiments, and migration tools directly from Claude Code. Made by Spotify Confidence. Works with Claude Code, Codex, Gemini CLI.
 - [context7](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/context7): Upstash Context7 MCP server for up to date documentation lookup. Made by Upstash. Works with Claude Code.
@@ -63,15 +98,20 @@
 - [data-agent-kit-starter-pack](https://github.com/gemini-cli-extensions/data-agent-kit-starter-pack): This plugin provides a specialized suite of skills for data engineers and database practitioners working on Google Cloud. Made by Google LLC. Works with Claude Code, Codex.
 - [datarobot-agent-skills](https://github.com/datarobot-oss/datarobot-agent-skills): DataRobot skills for AI/ML workflows, model training, deployment, predictions, feature engineering, monitoring, explainability, data preparation, App Framework CI/CD, and external agent monitoring. Made by DataRobot. Works with Claude Code, Codex, Gemini CLI.
 - [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills): Professional Claude Code skills marketplace featuring skills for enhanced development workflows. Made by daymade. Works with Claude Code.
+- [Developer Kit](https://github.com/giuseppe-trisciuoglio/developer-kit): Plugin marketplace of spec-driven skills, agents, commands and workflows. Made by giuseppe-trisciuoglio. Works with Claude Code.
 - [dominodatalab](https://github.com/dominodatalab/domino-claude-plugin): Full Domino Data Lab platform support, workspaces, jobs, model deployment, experiment tracking, GenAI tracing, Spark/Ray/Dask, and app deployment for data science teams. Made by Domino Data Lab. Works with Claude Code.
+- [Eclipse MCP Server](https://github.com/gradusnikov/eclipse-chatgpt-plugin): Turns the Eclipse IDE into an MCP server so agents can work with its projects and tools. Made by gradusnikov.
 - [explanatory-output-style](https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/explanatory-output-style): Adds educational insights about implementation choices and codebase patterns (mimics the deprecated Explanatory output style). Made by Anthropic. Works with Claude Code.
 - [expo](https://github.com/expo/skills/tree/HEAD/plugins/expo): Official Expo skills for building, deploying, upgrading, and debugging React Native apps with Expo. Made by expo. Works with Claude Code.
 - [fakechat](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/fakechat): Localhost web chat for testing the channel notification flow. No tokens, no access control, no third party service. Made by Third party, in Anthropic's repository. Works with Claude Code.
 - [firecrawl](https://github.com/firecrawl/firecrawl-claude-plugin): Web scraping and crawling powered by Firecrawl. Turn any website into clean, LLM ready markdown or structured data. Made by firecrawl. Works with Claude Code.
 - [flutter/agent-plugins](https://github.com/flutter/agent-plugins): Dart and Flutter plugin and skills. Renamed from flutter/skills. Made by flutter. Works with Claude Code, Codex, Cursor.
 - [forge-skills](https://github.com/atlassian/forge-skills): Forge focused skills and MCP configuration for Atlassian Forge: scaffold and deploy apps (forge create, templates, dev spaces), build Teamwork Graph connectors for Rovo Search/Rovo Chat. Made by Atlassian. Works with Claude Code, Codex, Gemini CLI.
+- [Gemini Kit](https://github.com/nth5693/gemini-kit): Gemini CLI extension with agents and commands for planning, testing and review. Made by nth5693. Works with Gemini CLI.
 - [gitkraken](https://github.com/gitkraken/claude-plugin): Gives Claude access to your real Git and project context: commits, branches, pull requests, and issues across every repo you work in. Works with GitHub, GitLab, Azure DevOps, Bitbucket, and Jira. Made by GitKraken. Works with Claude Code.
+- [Godot MCP Toolkit](https://github.com/NPGameDev/godot-mcp-toolkit): Lets coding agents work inside the Godot editor on scenes, scripts, nodes and playtests. Made by NPGameDev.
 - [greptile](https://github.com/greptileai/claude-plugin/tree/HEAD/plugins/greptile): AI code review agent for GitHub and GitLab. Made by Greptile. Works with Claude Code.
+- [herdr-powertools](https://github.com/stefanoginella/herdr-powertools): Adds tools to the Herdr app for working with code. Made by stefanoginella. Works with Claude Code, Codex.
 - [idmp-plugin](https://github.com/taosdata/agent-skills/tree/HEAD/plugins/idmp-plugin): TDengine IDMP plugin with packaged skills for discovery, schema inspection, and safe operational workflows. Made by TaosData. Works with Claude Code.
 - [jarrodwatts/claude-code-config](https://github.com/jarrodwatts/claude-code-config): My personal Claude Code configuration, rules, hooks, agents, skills, and commands. Made by jarrodwatts.
 - [jezweb/claude-skills](https://github.com/jezweb/claude-skills): Skills for Claude Code CLI such as full stack dev Cloudflare, React, Tailwind v4, and AI integrations. Made by jezweb. Works with Claude Code.
@@ -83,6 +123,7 @@
 - [liquid-skills](https://github.com/Shopify/liquid-skills/tree/HEAD/plugins/liquid-skills): Liquid language fundamentals, CSS/JS/HTML coding standards, and WCAG accessibility patterns for Shopify themes. Made by Shopify. Works with Claude Code.
 - [lovable](https://github.com/lovablelabs/mcp): Build, iterate on, deploy, and manage Lovable apps from Claude Code. Made by Lovable. Works with Claude Code.
 - [lumen](https://github.com/ory/lumen): Precise local semantic code search via MCP. Indexes your codebase with Go AST parsing, embeds with Ollama or LM Studio, and exposes vector search to Claude through an MCP server, no cloud, no npm. Made by Ory Corp. Works with Claude Code, Codex.
+- [MATLAB Agentic Toolkit](https://github.com/matlab/matlab-agentic-toolkit): Gives agents MATLAB capabilities for engineering and scientific workflows. Made by MathWorks. Works with Claude Code, Codex.
 - [mcp-apps](https://github.com/modelcontextprotocol/ext-apps/tree/HEAD/plugins/mcp-apps): Skills for creating MCP Apps with the MCP Apps SDK. Made by Anthropic. Works with Claude Code.
 - [mcp-tunnels](https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/mcp-tunnels): Connect Claude to a private MCP server through an Anthropic MCP tunnel. Made by Anthropic. Works with Claude Code.
 - [mercadopago](https://github.com/mercadopago/mercadopago-claude-marketplace/tree/HEAD/plugins/mercadopago): Mercado Pago full product integration toolkit. Made by Mercado Pago Developer Experience. Works with Claude Code.
@@ -95,18 +136,25 @@
 - [netsuite-suitecloud](https://github.com/oracle/netsuite-suitecloud-sdk/tree/HEAD/anthropic/netsuite-suitecloud): Develop NetSuite SuiteCloud solutions with SuiteScript, SDF, and best practices: SuiteScript records and upgrades, SDF objects, roles and permissions, UIF single page apps, OWASP secure coding. Made by Oracle NetSuite. Works with Claude Code.
 - [nvidia-skills](https://github.com/NVIDIA/skills/tree/HEAD/plugins/nvidia-skills): Find the right NVIDIA skill for GPU acceleration, CUDA, AI agents, data loading, training, inference, robotics, Physical AI, Omniverse, simulation, and other NVIDIA powered workflows. Made by NVIDIA. Works with Claude Code.
 - [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent): Agent orchestration layer for OpenCode. Made by code-yeongyu. Works with OpenCode.
+- [open-robotics-plugin](https://github.com/eust-w/open-robotics-plugin): Gives agents robotics skills for MuJoCo, perception, planning, sim2real and bring-up. Made by eust-w. Works with Claude Code, Codex, Antigravity, Cursor, Gemini CLI.
 - [opencode-firecrawl](https://github.com/firecrawl/opencode-firecrawl): Firecrawl plugin for opencode. Made by firecrawl.
 - [opencode-skillful](https://github.com/zenobi-us/opencode-skillful): OpenCode Skills Plugin, Allow your opencode agents to lazy load prompts on demand. Made by zenobi-us.
 - [opencode-supermemory](https://github.com/supermemoryai/opencode-supermemory): Supermemory plugin for OpenCode. Made by supermemoryai. Works with OpenCode.
 - [oracle-ai-data-platform-workbench-databricks-migrator](https://github.com/oracle-samples/oracle-aidp-samples/tree/HEAD/ai/claude-code-plugins/oracle-ai-data-platform-workbench-databricks-migrator): Drive the Oracle AI Data Platform (AIDP) Databricks Migration Toolkit in natural language. Made by Oracle. Works with Claude Code.
 - [oracle-ai-data-platform-workbench-engineer-agent](https://github.com/oracle-samples/oracle-aidp-samples/tree/HEAD/ai/claude-code-plugins/oracle-ai-data-platform-workbench-engineer-agent): Oracle AI Data Platform (AIDP) Workbench engineer agent for Claude Code, a 37-skill agent that operates the full Spark/Delta lakehouse in natural language. Made by Oracle. Works with Claude Code.
 - [oracle-ai-data-platform-workbench-spark-connectors](https://github.com/oracle-samples/oracle-aidp-samples/tree/HEAD/ai/claude-code-plugins/oracle-ai-data-platform-workbench-spark-connectors): Oracle AI Data Platform Workbench Spark connectors for Claude Code. Made by Oracle. Works with Claude Code.
+- [OrchestKit](https://github.com/yonatangross/orchestkit): Adds a large set of skills, agents and hooks to Claude Code, also packaged for Cursor and Codex. Made by yonatangross. Works with Claude Code, Codex, Cursor.
 - [outputai](https://github.com/growthxai/output/tree/HEAD/coding_assistants/claude/plugins/outputai): Output.ai workflow development toolkit for Claude Code. Made by Output.ai. Works with Claude Code.
+- [pi-tool-display](https://github.com/MasuRii/pi-tool-display): Compacts tool call output and shows diffs in the Pi coding agent. Made by MasuRii.
 - [pixeltable](https://github.com/pixeltable/pixeltable-skill): Build multimodal AI applications with Pixeltable, tables, computed columns, embedding search, UDFs, tool calling agents, and 25+ AI provider integrations. Made by Pixeltable. Works with Claude Code, Codex.
 - [playground](https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/playground): Creates interactive HTML playgrounds, self contained single file explorers with visual controls, live preview, and prompt output with copy button. Made by Anthropic. Works with Claude Code.
+- [Plugin Eval](https://github.com/openai/plugins/tree/main/plugins/plugin-eval): Lets Codex evaluate and benchmark a skill or plugin locally, explain its score and token budget and suggest what to fix. Made by OpenAI. Works with Codex.
+- [ponytail](https://github.com/DietrichGebert/ponytail): Gives a coding agent rules and skills that push it to write less code, reuse what already exists and skip needless additions. Made by DietrichGebert. Works with Claude Code, Cursor.
 - [postman](https://github.com/postmanlabs/postman-plugin): Work with Postman from your agent: bootstrap a repo's Postman setup, mock an API before it's implemented, run collection and governance checks in CI, monitor a live endpoint. Made by postmanlabs. Works with Claude Code, Codex.
+- [Power Platform skills](https://github.com/microsoft/power-platform-skills): Plugin marketplace with skills, agents and commands to build and deploy Power Platform solutions. Made by Microsoft. Works with Claude Code, GitHub Copilot.
 - [powers](https://github.com/kirodotdev/powers): Powers add specialized context and tools to the Kiro agents on demand. No more MCP context overload. Made by kirodotdev.
 - [preset-cli-skills](https://github.com/preset-io/agent-skills/tree/HEAD/plugins/preset-cli-skills): Preset CLI skills for explicit shell, scripting, and CI/CD workflows driven by the sup CLI (PyPI package superset sup). Made by Preset. Works with Claude Code, Codex.
+- [pstack-claude](https://github.com/michael-denyer/pstack-claude): Ports pstack agent workflows to many coding agents. Made by michael-denyer. Works with Claude Code, Codex, Antigravity, GitHub Copilot, OpenCode, Gemini CLI, Grok Build.
 - [pydantic-ai](https://github.com/pydantic/skills/tree/HEAD/plugins/ai): Write accurate Pydantic AI code from the start. Up to date patterns, decision trees, and common gotchas for agents, tools, structured output, streaming, and multi agent apps. Made by pydantic. Works with Claude Code, Codex.
 - [qodo](https://github.com/qodo-ai/qodo-skills/tree/HEAD/packages/qodo): Bring Qodo's codebase intelligence, coding standards, and code review into your coding agent. Made by Qodo. Works with Claude Code.
 - [qodo-standards](https://github.com/qodo-ai/qodo-skills/tree/HEAD/packages/qodo-standards): Optional Qodo rules discovery and standards administration workflows. Made by Qodo. Works with Claude Code.
@@ -126,6 +174,7 @@
 - [servicenow-sdk](https://github.com/ServiceNow/sdk/tree/HEAD/providers/claude/plugin): Create, edit, and deploy ServiceNow applications with the Fluent SDK through Claude AI. Made by ServiceNow. Works with Claude Code.
 - [setup-agent-analytics](https://github.com/pendo-io/claude-pendo-plugin/tree/HEAD/plugins/setup-agent-analytics): Detect AI agents in your codebase and instrument them with Pendo Agent Analytics via the best fit path: Python SDK, TypeScript SDK, client side trackAgent(), or the Conversations API. Made by Pendo. Works with Claude Code.
 - [setup-mcp-agent-analytics](https://github.com/pendo-io/claude-pendo-plugin/tree/HEAD/plugins/setup-mcp-agent-analytics): Detect an MCP server's language (Python, TypeScript or Go) and instrument it with the matching Pendo SDK so MCP tool calls flow into Pendo Agent Analytics. Made by Pendo. Works with Claude Code.
+- [Simulink Agentic Toolkit](https://github.com/matlab/simulink-agentic-toolkit): Gives agents tools and guidance to work with Simulink and model-based design. Made by MathWorks. Works with Claude Code, Codex, GitHub Copilot.
 - [skill-creator](https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/skill-creator): Create new skills, improve existing skills, and measure skill performance. Made by Anthropic. Works with Claude Code.
 - [snowflake-cortex-code](https://github.com/Snowflake-Labs/snowflake-ai-kit/tree/HEAD/plugins/cortex-code): Automatically route Snowflake prompts from Claude Code to Cortex Code for execution. Provides slash commands for code review and task delegation, plus skills for routing, run, and setup. Made by Snowflake. Works with Claude Code, Codex.
 - [sourcegraph](https://github.com/sourcegraph-community/sourcegraph-claudecode-plugin): Code search and understanding across codebases. Search, read, and trace references across repositories; analyze refactor impact. Made by sourcegraph-community. Works with Claude Code.
@@ -135,27 +184,83 @@
 - [superpowers-developing-for-claude-code](https://github.com/obra/superpowers-developing-for-claude-code): Skills and docs for people building Claude Code plugins. Made by obra. Works with Claude Code.
 - [superpowers-lab](https://github.com/obra/superpowers-lab): Experimental skills for Claude Code Superpowers, new techniques and tools. Made by obra. Works with Claude Code.
 - [superpowers-marketplace](https://github.com/obra/superpowers-marketplace): Curated Claude Code plugin marketplace. Made by obra. Works with Claude Code.
+- [Swttch](https://github.com/Swttch/swttch): Adds a GUI for Claude Code inside JetBrains IDEs. Made by Swttch. Works with Claude Code.
 - [taches-cc-resources](https://github.com/glittercowboy/taches-cc-resources): A collection of my favorite custom Claude Code resources to make life easier. Made by glittercowboy. Works with Claude Code.
 - [teamcity-cli](https://github.com/JetBrains/teamcity-cli): Agent skill for interacting with TeamCity CI/CD using the teamcity CLI. Enables Claude to explore builds, view logs, start jobs, manage queues, agents, and more. Made by JetBrains. Works with Claude Code.
 - [terraform](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/terraform): The Terraform MCP Server provides integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development. Made by HashiCorp. Works with Claude Code.
 - [togetherai-skills](https://github.com/togethercomputer/skills): Agent Skills for Together AI platform, inference, training, embeddings, audio, video, images, function calling, and infrastructure. Made by Together AI. Works with Claude Code, Gemini CLI.
 - [Trail of Bits claude-code-config](https://github.com/trailofbits/claude-code-config): Opinionated defaults, documentation, and workflows for Claude Code at Trail of Bits. Made by trailofbits. Works with Claude Code.
+- [Turbo](https://github.com/tobihagemann/turbo): Runs an agentic software workflow in Claude Code and Codex to plan, build and check changes of any size. Made by tobihagemann. Works with Claude Code, Codex.
 - [twilio-developer-kit](https://github.com/twilio/ai): Twilio Skills provide procedural knowledge for AI coding agents, which APIs to use, in what order, and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, and 30+ products. Made by Twilio. Works with Claude Code.
 - [ui5](https://github.com/UI5/plugins-coding-agents/tree/HEAD/plugins/ui5): SAPUI5 / OpenUI5 plugin for coding agents. Create and validate UI5 projects, access API documentation, run UI5 linter, get development guidelines and best practices for UI5 development. Made by SAP SE. Works with Claude Code.
 - [ui5-modernization](https://github.com/UI5/plugins-coding-agents/tree/HEAD/plugins/ui5-modernization): Complete UI5 modernization toolkit with workflow and specialized fix patterns for modernizing SAPUI5/OpenUI5 applications. Made by SAP SE. Works with Claude Code.
 - [ui5-typescript-conversion](https://github.com/UI5/plugins-coding-agents/tree/HEAD/plugins/ui5-typescript-conversion): SAPUI5 / OpenUI5 plugin for coding agents. Convert JavaScript based UI5 projects to TypeScript. Made by SAP SE. Works with Claude Code.
 - [unity](https://github.com/Unity-Technologies/unity-agent-plugin): Unity's official plugin for Claude Code, with curated skills for game development, monetization, and performance optimization. Made by Unity Technologies. Works with Claude Code, Codex.
+- [Unreal GenAI Support](https://github.com/prajwalshettydev/UnrealGenAISupport): Adds LLM APIs and an MCP server to Unreal Engine 5 so agents can build in the editor. Made by prajwalshettydev. Works with Claude Code, Gemini CLI, Grok Build.
 - [unreal-engine-skills-for-claude-code](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin): Control Unreal Editor directly from Claude Code via MCP. Made by Epic Games. Works with Claude Code.
+- [UnrealClaude](https://github.com/Natfii/UnrealClaude): Brings Claude Code into the Unreal Engine 5.7 editor with engine docs as context. Made by Natfii. Works with Claude Code.
+- [vibe-wise](https://github.com/nykooi1/vibe-wise): Helps you learn how to build software while the agent writes the code. Made by nykooi1. Works with Claude Code, Codex.
+- [VibeUE](https://github.com/kevinpbuckley/VibeUE): Lets Claude, Copilot or Cursor build and edit Unreal Engine projects, including Blueprints, through an editor plugin with MCP. Made by kevinpbuckley. Works with Claude Code, Cursor, GitHub Copilot.
+- [Windows Dev Skills](https://github.com/microsoft/win-dev-skills): Gives coding agents plugins for building Windows apps. Made by Microsoft. Works with Claude Code, Codex, GitHub Copilot.
 - [wix](https://github.com/wix/skills): Build, manage, and deploy Wix sites and apps. Made by wix. Works with Claude Code, Gemini CLI.
+- [Writ](https://github.com/infinri/Writ): Enforces workflow gates on Claude Code tool calls and keeps decision history across sessions. Made by infinri. Works with Claude Code.
 
 ## Frontend and UI
 
+- [accessibility-kanban](https://github.com/github/awesome-copilot/tree/main/plugins/accessibility-kanban): Shows accessibility issues from GitHub on a kanban board in Copilot so a team can plan and track remediation. Made by Aaron Powell. Works with GitHub Copilot.
+- [Build Web Apps](https://github.com/openai/plugins/tree/main/plugins/build-web-apps): Gives Codex workflows for building web front ends with shadcn/ui and generated assets, testing them in a browser, wiring Stripe payments and designing Supabase databases. Made by OpenAI. Works with Codex.
+- [cms-development](https://github.com/github/awesome-copilot/tree/main/plugins/cms-development): Gives Copilot skills for CMS themes, plugins, admin tools, media handling and static export across WordPress, Shopify, Drupal and others. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Domscribe](https://github.com/patchorbit/domscribe): Maps elements in a running web app back to their source code for coding agents. Made by patchorbit. Works with Claude Code, Cursor, GitHub Copilot.
+- [fluentui-blazor](https://github.com/github/awesome-copilot/tree/main/plugins/fluentui-blazor): Helps Copilot use the Fluent UI Blazor component library correctly, with the official Fluent UI Blazor MCP server for live lookups. Made by Adrien Clerbois. Works with GitHub Copilot.
+- [frontend-web-dev](https://github.com/github/awesome-copilot/tree/main/plugins/frontend-web-dev): Gives Copilot prompts, instructions and chat modes for React, Angular, Vue, TypeScript and CSS work. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Game Studio](https://github.com/openai/plugins/tree/main/plugins/game-studio): Guides Codex through designing, prototyping and playtesting 2D and 3D browser games, including asset pipelines. Made by OpenAI. Works with Codex.
+- [MagicPath](https://github.com/openai/plugins/tree/main/plugins/magicpath): Lets Codex search, inspect, install, create and edit React UI components through the MagicPath CLI. Made by MagicPath. Works with Codex.
+- [pcf-development](https://github.com/github/awesome-copilot/tree/main/plugins/pcf-development): Helps Copilot build Power Apps Component Framework code components for model-driven and canvas apps. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [pendo-guides](https://github.com/pendo-io/claude-pendo-plugin/tree/HEAD/plugins/pendo-guides): Create Pendo in app guides (walkthroughs, announcements, alerts, polls, promotions) as HTML/CSS/JS from a short intake conversation, using Pendo's guide components. Made by Pendo. Works with Claude Code.
+- [power-apps-code-apps](https://github.com/github/awesome-copilot/tree/main/plugins/power-apps-code-apps): Helps Copilot scaffold and build code-first Power Apps with Power Platform integration. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [quickdesign](https://github.com/anthropics/claude-plugins-community/tree/main/quickdesign): Fast UI layout generator and component wireframer. Made by anthropics. Works with Claude Code.
+- [react18-upgrade](https://github.com/github/awesome-copilot/tree/main/plugins/react18-upgrade): Adds Copilot agents and skills that audit and upgrade React 16 and 17 class-component code to React 18. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [react19-upgrade](https://github.com/github/awesome-copilot/tree/main/plugins/react19-upgrade): Adds Copilot agents and skills that audit and upgrade React 18 code to React 19, including tests. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [remake](https://github.com/rubenhassid1/remake): Lets Claude Code rebuild an existing website pixel for pixel as code that you can then change and make your own. Made by rubenhassid1. Works with Claude Code.
+- [sap-ux-fiori-tools](https://github.com/SAP/open-ux-tools/tree/main/plugins-coding-agents/fiori): Gives Claude an MCP server and skills to build, change and test SAP Fiori Elements apps. Made by SAP. Works with Claude Code.
+- [site-studio](https://github.com/github/awesome-copilot/tree/main/plugins/site-studio): Gives a shared canvas for planning, drafting and tracking a personal website section by section with an agent. Made by Ayan Gupta. Works with GitHub Copilot.
+- [uizze](https://github.com/github/awesome-copilot/tree/main/plugins/uizze): Guides Copilot through building product-specific interfaces with the UIZZE workflow, optional screen evidence and a finish check. Made by UIZZE. Works with GitHub Copilot.
+
+## Backend and APIs
+
+- [advpl-specialist](https://github.com/thalysjuvenal/advpl-specialist): Helps Claude Code write ADVPL and TLPP code for TOTVS Protheus. Made by thalysjuvenal. Works with Claude Code.
+- [Butterbase Skills](https://github.com/butterbase-ai/butterbase-skills): Gives Claude Code and other agents skills for building apps on the Butterbase backend-as-a-service. Made by Butterbase. Works with Claude Code.
+- [Claude Elixir Phoenix](https://github.com/oliver-kriska/claude-elixir-phoenix): Gives Claude Code specialist agents and rules for Elixir, Phoenix and LiveView work. Made by oliver-kriska. Works with Claude Code.
+- [clojure-interactive-programming](https://github.com/github/awesome-copilot/tree/main/plugins/clojure-interactive-programming): Gives Copilot instructions and a chat mode for REPL-first Clojure development. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [CloudBase AI Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit): Gives an agent a backend with database, auth, functions, storage and hosting on Tencent CloudBase. Made by Tencent CloudBase. Works with Claude Code.
+- [csharp-dotnet-development](https://github.com/github/awesome-copilot/tree/main/plugins/csharp-dotnet-development): Gives Copilot prompts, instructions and chat modes for C\# and .NET development, testing and docs. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [dataverse-sdk-for-python](https://github.com/github/awesome-copilot/tree/main/plugins/dataverse-sdk-for-python): Helps Copilot build Python integrations with Microsoft Dataverse, including file operations and code generation. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [elixir-agent-tools](https://github.com/georgeguimaraes/elixir-agent-tools): Adds Elixir development skills to Claude Code with optional Mix checks and language server integration. Made by georgeguimaraes. Works with Claude Code.
+- [java-development](https://github.com/github/awesome-copilot/tree/main/plugins/java-development): Gives Copilot prompts and instructions for Java, Spring Boot and Quarkus development, testing and docs. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [java-modernization-studio](https://github.com/github/awesome-copilot/tree/main/plugins/java-modernization-studio): Drives the GitHub Copilot App Modernization for Java workflow from a canvas, covering readiness, assessment, planning and validation. Made by Ayan Gupta. Works with GitHub Copilot.
+- [modernization-workflow](https://github.com/github/awesome-copilot/tree/main/plugins/modernization-workflow): Shows and guides the GitHub Copilot Modernize CLI assess, plan and execute steps for .NET, Java and C++ repos. Made by EMEA App GBB. Works with GitHub Copilot.
+- [openapi-to-application-csharp-dotnet](https://github.com/github/awesome-copilot/tree/main/plugins/openapi-to-application-csharp-dotnet): Has Copilot generate an ASP.NET Core app from an OpenAPI spec. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [openapi-to-application-go](https://github.com/github/awesome-copilot/tree/main/plugins/openapi-to-application-go): Has Copilot generate a Go REST app from an OpenAPI spec. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [openapi-to-application-java-spring-boot](https://github.com/github/awesome-copilot/tree/main/plugins/openapi-to-application-java-spring-boot): Has Copilot generate a Spring Boot app from an OpenAPI spec. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [openapi-to-application-nodejs-nestjs](https://github.com/github/awesome-copilot/tree/main/plugins/openapi-to-application-nodejs-nestjs): Has Copilot generate a NestJS app from an OpenAPI spec. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [openapi-to-application-python-fastapi](https://github.com/github/awesome-copilot/tree/main/plugins/openapi-to-application-python-fastapi): Has Copilot generate a FastAPI app from an OpenAPI spec. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [salesforce-development](https://github.com/github/awesome-copilot/tree/main/plugins/salesforce-development): Helps Copilot build Salesforce Apex, triggers, Flows, Lightning Web Components and Visualforce pages. Made by TemitayoAfolabi. Works with GitHub Copilot.
+- [SAP Skills](https://github.com/secondsky/sap-skills): Gives coding agents plugins and skills for SAP development, covering BTP, CAP, Fiori, ABAP, HANA, Analytics Cloud and Datasphere. Made by secondsky. Works with Claude Code.
+- [superpowers-symfony](https://github.com/dev-toolings/superpowers-symfony): Adds skills, subagents and commands for Symfony development, covering API Platform, Doctrine, testing, Messenger and security. Made by dev-toolings. Works with Claude Code.
+- [Temporal](https://github.com/openai/plugins/tree/main/plugins/temporal): Guides Codex through building Temporal workflows and workers in several languages, using the Temporal CLI and running Temporal Server or Cloud. Made by Temporal. Works with Codex.
+- [Unica](https://github.com/IngvarConsulting/unica): Helps coding agents develop on 1C:Enterprise. Made by IngvarConsulting. Works with Claude Code, Codex.
+- [zoom-plugin](https://github.com/zoom/zoom-plugin): Helps Claude plan, build and debug Zoom integrations across REST APIs, SDKs, webhooks, bots and MCP. Made by Zoom. Works with Claude Code.
 
 ## Mobile
 
+- [Build iOS Apps](https://github.com/openai/plugins/tree/main/plugins/build-ios-apps): Guides Codex through building iOS apps with SwiftUI and App Intents, previewing and mirroring the Simulator, profiling performance and tracking down leaks. Made by OpenAI. Works with Codex.
+- [Build macOS Apps](https://github.com/openai/plugins/tree/main/plugins/build-macos-apps): Helps Codex build, run, test and debug local macOS apps with Xcode, SwiftUI, AppKit interop and unified logging. Made by OpenAI. Works with Codex.
+- [DSH Android](https://github.com/ZSeven-W/dsh-android): DeepSeek Harness plugin to build, run and drive an Android emulator or device in the conversation. Made by ZSeven-W.
+- [DSH iOS](https://github.com/ZSeven-W/dsh-ios): DeepSeek Harness plugin that lets an agent boot, build, drive and inspect an iOS Simulator or USB iPhone in the conversation. Made by ZSeven-W.
 - [flutter](https://github.com/gemini-cli-extensions/flutter): Flutter extension for Gemini CLI. Made by gemini-cli-extensions. Works with Gemini CLI.
+- [Test Android Apps](https://github.com/openai/plugins/tree/main/plugins/test-android-apps): Lets Codex build and install Android app variants, drive an emulator with adb, inspect UI trees, take screenshots, collect logs and profile performance. Made by OpenAI. Works with Codex.
+- [vgv-ai-flutter-plugin](https://github.com/VeryGoodOpenSource/vgv-ai-flutter-plugin): Adds Flutter and Dart development skills and practices to Claude Code. Made by Very Good Ventures. Works with Claude Code.
+- [xclaude Plugin](https://github.com/conorluddy/xclaude-plugin): Gives Claude Code modular Xcode and simulator tools for iOS development with less context use. Made by conorluddy. Works with Claude Code.
 
 ## Databases
 
@@ -174,6 +279,7 @@
 - [cloud-sql-sqlserver](https://github.com/gemini-cli-extensions/cloud-sql-sqlserver): Connect to Cloud SQL for SQL Server. Made by Google LLC. Works with Claude Code, Codex.
 - [cockroachdb](https://github.com/cockroachdb/claude-plugin): Connect Claude Code directly to your CockroachDB clusters for hands on database work, explore schemas, write optimized SQL, debug queries, and manage distributed database clusters. Made by Cockroach Labs. Works with Claude Code.
 - [convex](https://github.com/get-convex/convex-backend-skill): Official Convex plugin for Claude Code with bundled Convex skills, the convex expert subagent for code writing, a runtime error monitor, and MCP access for backend development, schema design. Made by Convex. Works with Claude Code.
+- [database-data-management](https://github.com/github/awesome-copilot/tree/main/plugins/database-data-management): Gives Copilot guidance for database administration and SQL tuning in PostgreSQL and SQL Server. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [databases-on-aws](https://github.com/awslabs/agent-plugins/tree/HEAD/plugins/databases-on-aws): Expert database guidance for the AWS database portfolio. Design schemas, execute queries, handle migrations, and choose the right database for your workload. Made by awslabs. Works with Claude Code.
 - [databricks](https://github.com/databricks/databricks-agent-skills/tree/HEAD/plugins/databricks/claude): Databricks skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative Automation Bundles (DABs), and classic to serverless migration. Made by Databricks. Works with Claude Code, Codex.
 - [datahub-skills](https://github.com/datahub-project/datahub-skills): DataHub development and interaction toolkit with connector planning, PR review, catalog search, metadata enrichment, lineage tracing, data quality management, and connection setup skills. Made by DataHub. Works with Claude Code.
@@ -187,6 +293,7 @@
 - [mongodb](https://github.com/mongodb/agent-skills/tree/HEAD/plugins/mongodb): Official Claude plugin for MongoDB (MCP Server + Skills). Made by mongodb. Works with Claude Code.
 - [mongodb-atlas](https://github.com/mongodb/agent-skills/tree/HEAD/plugins/mongodb-atlas): Connect to MongoDB Atlas clusters only through the Atlas Managed MCP Server. Made by MongoDB. Works with Claude Code.
 - [neon](https://github.com/neondatabase/agent-skills/tree/HEAD/plugins/neon-postgres): Manage your Neon projects and databases with the neon-postgres agent skill and the Neon MCP Server. Made by neondatabase. Works with Claude Code.
+- [oracle-to-postgres-migration-expert](https://github.com/github/awesome-copilot/tree/main/plugins/oracle-to-postgres-migration-expert): Adds a Copilot agent that migrates .NET data access code from Oracle to PostgreSQL. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [oracledb](https://github.com/gemini-cli-extensions/oracledb): Connect, query, and interact with Oracle Databases and their data. Made by Google LLC. Works with Claude Code, Codex.
 - [pinecone](https://github.com/pinecone-io/pinecone-claude-code-plugin): Pinecone vector database integration. Streamline your Pinecone development with tools for managing vector indexes, querying data, and rapid prototyping. Made by pinecone-io. Works with Claude Code.
 - [planetscale](https://github.com/planetscale/claude-plugin): An authenticated hosted MCP server that accesses your PlanetScale organizations, databases, branches, schema, and Insights data. Made by planetscale. Works with Claude Code.
@@ -196,26 +303,45 @@
 - [redis-development](https://github.com/redis/agent-skills/tree/HEAD/plugins/redis-development): Redis development best practices, data structures, query engine, vector search, caching, and performance optimization. Made by Redis. Works with Claude Code.
 - [sap-hana-cli](https://github.com/SAP-samples/hana-cli-claude-plugin): 150+ SAP HANA database tools for AI assistants. Query tables, import/export data, profile data quality, compare schemas, manage backups, monitor performance, and more. Made by SAP SE. Works with Claude Code.
 - [spanner](https://github.com/gemini-cli-extensions/spanner): Connect and interact with Spanner data using natural language. Made by Google LLC. Works with Claude Code, Codex.
+- [Supabase](https://github.com/openai/plugins/tree/main/plugins/supabase): Lets Codex run SQL, change schemas, apply migrations, deploy edge functions, configure auth and read logs in Supabase projects. Made by Supabase. Works with Codex.
 - [supabase](https://github.com/supabase-community/supabase-plugin): Supabase MCP integration for database operations, authentication, storage, and real time subscriptions. Manage your Supabase projects, run SQL queries, and interact with your backend directly. Made by supabase-community. Works with Claude Code.
 - [vsql-extension-builder](https://github.com/villagesql/villagesql-skills): Builds a VillageSQL extension for MySQL end to end through a 7-phase persona driven workflow. Commonly used to port PostgreSQL extensions to MySQL. Made by VillageSQL. Works with Claude Code.
 - [zilliz](https://github.com/zilliztech/zilliz-plugin/tree/HEAD/plugins/zilliz): Zilliz Cloud management plugin with 14 skills covering cluster lifecycle, collection schema, vector search, index tuning, bulk import, RBAC, backups, and monitoring. Made by Zilliz. Works with Claude Code, Codex.
 
 ## Data and analytics
 
+- [Autofit](https://github.com/PriorLabs/autofit): Builds tabular prediction models with TabPFN. Made by Prior Labs. Works with Claude Code.
+- [Build Web Data Visualization](https://github.com/openai/plugins/tree/main/plugins/build-web-data-visualization): Helps Codex choose, build, test and export browser charts, maps, dashboards, Gantt and UML diagrams and data stories. Made by OpenAI. Works with Codex.
+- [Data Analytics](https://github.com/openai/plugins/tree/main/plugins/data-analytics): Helps Codex answer product and business questions from connected warehouses, BI tools and files, then produce charts, dashboards, notebooks and reports. Made by OpenAI. Works with Codex.
+- [data-agent-kit](https://github.com/GoogleCloudPlatform/data-agent-kit-plugin): Gives Claude skills for Google Cloud data work: designing pipelines, dbt transforms, Spark and BigQuery SQL notebooks and orchestration. Made by Google Cloud. Works with Claude Code.
+- [EvoOntology](https://github.com/ruc-datalab/EvoOntology): Builds and evolves an ontology layer that helps data agents in Claude Code and Codex. Made by ruc-datalab. Works with Claude Code, Codex.
+- [jupyter-notebooks](https://github.com/github/awesome-copilot/tree/main/plugins/jupyter-notebooks): Lets Copilot create, edit, run and checkpoint Jupyter notebooks in a canvas. Made by Pierce Boggan. Works with GitHub Copilot.
+- [Kaggle Skill](https://github.com/shepsci/kaggle-skill): Lets an agent download Kaggle datasets and models, run notebooks and report on competitions. Made by shepsci. Works with Claude Code, Codex.
 - [lseg](https://github.com/LSEG-API-Samples/lseg-claude-plugin): Price bonds, analyze yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial data and analytics. Made by LSEG-API-Samples. Works with Claude Code.
+- [Mixpanel Headless](https://github.com/openai/plugins/tree/main/plugins/mixpanel-headless): Lets Codex run Mixpanel segmentation, funnel, retention and flow analyses and build dashboards through the mixpanel\_headless Python SDK. Made by Mixpanel. Works with Codex.
 - [mixpanel/ai-plugins](https://github.com/mixpanel/ai-plugins): A collection of Agent Skills for building on Mixpanel. Made by mixpanel. Works with Claude Code, Cursor.
 - [pendo-analytics](https://github.com/pendo-io/claude-pendo-plugin/tree/HEAD/plugins/pendo-analytics): Bring Pendo product analytics into Claude Code: account health, feature adoption, session replay lookup and triage, feedback analysis, and data informed planning grounded in real usage data. Made by Pendo. Works with Claude Code.
 - [pigment](https://github.com/gopigment/ai-plugins): Analyze business data and build custom Pigment models, metrics, and boards through natural language. Made by Pigment. Works with Claude Code.
+- [Power BI agentic development](https://github.com/data-goblin/power-bi-agentic-development): Skills, subagents and hooks for Power BI semantic models, DAX, TMDL and reports. Made by data-goblin. Works with Claude Code, GitHub Copilot.
+- [power-bi-development](https://github.com/github/awesome-copilot/tree/main/plugins/power-bi-development): Gives Copilot guidance for Power BI data modeling, DAX tuning, visuals, security and deployment. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [product-tracking-skills](https://github.com/Accoil/product-tracking-skills): AI agent skills that make SaaS products data ready for product analytics, from codebase scan to tracking plan to working instrumentation code. Made by Accoil. Works with Claude Code.
 - [signoz](https://github.com/SigNoz/agent-skills/tree/HEAD/plugins/signoz): Official SigNoz plugin for MCP setup, docs, queries, dashboards, and alerts. Made by SigNoz. Works with Claude Code, Codex, Gemini CLI.
 - [snowflake-ai-kit](https://github.com/Snowflake-Labs/snowflake-ai-kit): Snowflake AI Kit: Cortex Code plugin for automatic Snowflake routing, envelope based permission policy, and one command installers for Snowflake CLI + Cortex Code CLI. Made by Snowflake-Labs. Works with Claude Code, Codex.
+- [Stata MCP](https://github.com/hanlulong/stata-mcp): Lets agents run Stata code and read results from VS Code, Cursor and Antigravity. Made by hanlulong. Works with Antigravity, Cursor.
 
 ## Cloud and infrastructure
 
+- [APEX](https://github.com/jonathan-vella/apex): Gives GitHub Copilot Azure platform engineering workflows with pricing, governance and Bicep or Terraform. Made by jonathan-vella. Works with GitHub Copilot.
+- [AWS Skills](https://github.com/zxkane/aws-skills): Claude Code plugins and skills for AWS CDK, serverless, cost and Bedrock AgentCore. Made by zxkane. Works with Claude Code.
+- [aws-cloud-development](https://github.com/github/awesome-copilot/tree/main/plugins/aws-cloud-development): Gives Copilot guidance for AWS infrastructure as code, serverless functions, architecture patterns and cost tuning. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [azure-cloud-development](https://github.com/github/awesome-copilot/tree/main/plugins/azure-cloud-development): Gives Copilot guidance for Azure infrastructure as code with Bicep or Terraform, serverless functions, architecture and cost tuning. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [build-with-wordpress](https://github.com/Automattic/claude-code-wordpress.com): Craft WordPress sites and applications. Everything from themes and plugins to commerce and deployment. Made by Automattic. Works with Claude Code.
 - [cc-devops-skills](https://github.com/akin-ozer/cc-devops-skills): DevOps skills for Claude Code and Codex. Made by akin-ozer. Works with Claude Code, Codex.
+- [cloud-architecture-designer](https://github.com/github/awesome-copilot/tree/main/plugins/cloud-architecture-designer): Draws the Kubernetes architecture behind Helm charts in a Copilot canvas so you can explore and redesign it. Made by Jahnavi Manoj. Works with GitHub Copilot.
 - [cloud-run](https://github.com/gemini-cli-extensions/cloud-run): Cloud Run extension for Gemini CLI. Made by gemini-cli-extensions. Works with Gemini CLI.
+- [Cloudflare](https://github.com/openai/plugins/tree/main/plugins/cloudflare): Gives Codex skills for Cloudflare Workers, Wrangler and the Agents SDK plus the Cloudflare API MCP server for managing account resources. Made by Cloudflare. Works with Codex.
 - [deploy-on-aws](https://github.com/awslabs/agent-plugins/tree/HEAD/plugins/deploy-on-aws): Deploy applications to AWS with architecture recommendations, cost estimates, and IaC deployment. Made by awslabs. Works with Claude Code.
+- [dsh-ensp](https://github.com/lizi600jin/dsh-ensp): Lets an agent automate Huawei eNSP network labs: build topologies, start devices and push configuration. Made by lizi600jin.
 - [google-cloud-storage](https://github.com/gemini-cli-extensions/google-cloud-storage): Official Google Cloud Storage (GCS) plugin. Manage buckets and objects, transfer data, and configure MCP, FUSE, IAM, security, lifecycle rules, signed URLs, Terraform, and the CLI. Made by Google LLC. Works with Claude Code, Codex, Gemini CLI.
 - [hostinger](https://github.com/hostinger/claude-plugin): Deploy, manage and monitor Hostinger services, Websites, Domains, Ecommerce, Email Marketing, Subscriptions & Payments, and VPS. Authenticate via browser (OAuth) or API token. Made by Hostinger. Works with Claude Code.
 - [netlify-skills](https://github.com/netlify/context-and-tools): Netlify platform skills for Claude Code, functions, edge functions, blobs, database, image CDN, forms, config, CLI, frameworks, caching, AI gateway, and deployment. Made by netlify. Works with Claude Code, Cursor, GitHub Copilot, Gemini CLI.
@@ -223,15 +349,19 @@
 - [render](https://github.com/render-oss/render-plugin-claude-code): Deploy, debug, and monitor applications on Render. Includes skills, an agent, slash commands, and a render.yaml validation hook. Made by Render. Works with Claude Code.
 - [render-oss/skills](https://github.com/render-oss/skills): Render Agent Skills. Made by render-oss. Works with Claude Code.
 - [valtown](https://github.com/val-town/plugins/tree/HEAD/plugin): Build and deploy on Val Town. Bundles the Val Town MCP server and platform skills (HTTP vals, cron/intervals, SQLite, email, OAuth, React UI, third party integrations, templates). Made by Val Town. Works with Claude Code, Codex.
+- [Vercel](https://github.com/openai/plugins/tree/main/plugins/vercel): Gives Codex Vercel skills, agents and commands plus the Vercel app for building and deploying web apps and agents. Made by Vercel. Works with Codex.
 
 ## Monitoring and errors
 
 - [agents-observe](https://github.com/simple10/agents-observe): Real time observability of claude code sessions & multi agents. Made by simple10. Works with Claude Code.
 - [amplitude](https://github.com/amplitude/mcp-marketplace/tree/HEAD/plugins/amplitude): Use Amplitude as an expert analyst, instrument Amplitude, discover product opportunities, analyze charts, create dashboards, manage experiments, and understand users and accounts. Made by amplitude. Works with Claude Code, Codex, Gemini CLI.
+- [arize-ax](https://github.com/github/awesome-copilot/tree/main/plugins/arize-ax): Gives Copilot Arize AX skills for LLM tracing, instrumentation, datasets, experiments, evaluators and prompt optimization. Made by Arize AI. Works with GitHub Copilot.
 - [chronograph-gp](https://github.com/chronograph-pe/chronograph-gp-claude-plugin): Portfolio monitoring, valuations and analytics for private capital GP teams using the Chronograph connector: portfolio company one pagers, fund quarterly review packs, markup/markdown briefs. Made by Chronograph. Works with Claude Code.
 - [chronograph-lp](https://github.com/chronograph-pe/chronograph-lp-claude-plugin): Portfolio monitoring and analytics for private capital LP teams using the Chronograph connector: cashflow forecasting, commitment pacing, look through exposure scans and GP meeting prep. Made by Chronograph. Works with Claude Code.
+- [claude-flightdeck](https://github.com/scasella/claude-flightdeck): Adds a live terminal dashboard to Claude Code showing context, cost, permission checks and subagent activity. Made by scasella. Works with Claude Code.
 - [dash0](https://github.com/dash0hq/dash0-agent-plugin): OpenTelemetry observability for Claude Code sessions. Captures tool calls, LLM invocations, token usage, and errors as OTel traces. Send telemetry to Dash0 or any OpenTelemetry compatible backend. Made by Dash0. Works with Claude Code.
 - [datadog](https://github.com/datadog-labs/claude-code-plugin): Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation. This plugin is in preview. Made by Datadog. Works with Claude Code.
+- [devops-oncall](https://github.com/github/awesome-copilot/tree/main/plugins/devops-oncall): Gives Copilot prompts and a chat mode for triaging incidents and responding with DevOps tools and Azure resources. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [fullstory](https://github.com/fullstorydev/fullstory-skills): Connect Claude to Fullstory to query behavioral analytics, session replays, and customer experience insights. Made by Fullstory. Works with Claude Code.
 - [grafana-assistant](https://github.com/grafana/ai-marketplace/tree/HEAD/plugins/grafana-assistant): Skills and rules for developing and using the Grafana Assistant app and CLI. Made by Grafana. Works with Claude Code, Codex.
 - [grafana-cloud-mcp](https://github.com/grafana/ai-marketplace/tree/HEAD/plugins/grafana-cloud-mcp): Hosted MCP server for AI assisted Grafana Cloud observability, no local installation required. Made by Grafana. Works with Claude Code, Codex.
@@ -242,29 +372,47 @@
 - [langfuse-observability](https://github.com/langfuse/claude-observability-plugin): Langfuse observability plugin for Claude Code, captures and exports traces, spans, and session telemetry from Claude Code to Langfuse for LLM monitoring, debugging, and evaluation. Made by Langfuse. Works with Claude Code.
 - [logfire](https://github.com/pydantic/skills/tree/HEAD/plugins/logfire): Add Logfire observability to Python applications with auto instrumentation for FastAPI, httpx, asyncpg, SQLAlchemy, and more. Made by Pydantic. Works with Claude Code, Codex.
 - [logrocket](https://github.com/LogRocket/logrocket-claude-plugin/tree/HEAD/plugins/logrocket): Connect Claude Code to LogRocket to query session replays, metrics, issues, and user behavior using natural language. Made by LogRocket. Works with Claude Code.
+- [Lot Map](https://github.com/alexeyw/lot-map): Live map beside the chat showing Claude Code tool calls, steps, hooks, skills and subagents as they happen. Made by alexeyw. Works with Claude Code.
 - [mlflow](https://github.com/mlflow/skills): Skills for tracing, evaluating, and improving AI agents with MLflow. Supports the full agent improvement loop: instrument to trace to evaluate to iterate to validate. Made by MLflow Team. Works with Claude Code.
 - [newrelic](https://github.com/newrelic/claude-code-plugin): New Relic observability intelligence for Claude Code. Made by New Relic. Works with Claude Code.
 - [noibu](https://github.com/Noibu/ai-plugin/tree/HEAD/src): Built for ecommerce, the Noibu plugin bridges the gap between customer experience and revenue by connecting Claude directly to your store's session, error, and conversion data through Noibu. Made by Noibu. Works with Claude Code.
 - [observability](https://github.com/gemini-cli-extensions/observability): Cloud Observability Gemini CLI Extension. Made by gemini-cli-extensions. Works with Gemini CLI.
+- [Otelyssey](https://github.com/using-system/otelyssey): Adds OpenTelemetry tracing to coding agents. Made by using-system. Works with Claude Code, Codex, GitHub Copilot.
 - [pagerduty](https://github.com/PagerDuty/claude-code-plugins): Enhance code quality and security through PagerDuty risk scoring and incident correlation. Score pre-commit diffs against historical incident data and surface deployment risk before you ship. Made by PagerDuty. Works with Claude Code.
+- [phoenix](https://github.com/github/awesome-copilot/tree/main/plugins/phoenix): Gives Copilot Phoenix skills for tracing, debugging and evaluating LLM apps with OpenInference instrumentation. Made by Arize AI. Works with GitHub Copilot.
 - [posthog](https://github.com/PostHog/ai-plugin): Access PostHog analytics, feature flags, experiments, error tracking, and insights directly from Claude Code. Made by PostHog. Works with Claude Code, Codex, Gemini CLI.
+- [Rashomon](https://github.com/altrace-dev-role/rashomon): Records tool calls and flags agent claims that do not match. Made by altrace-dev-role. Works with Claude Code.
 - [rootly](https://github.com/Rootly-AI-Labs/rootly-claude-plugin): Full lifecycle incident management: deploy safety, incident response, on call management, and retrospectives. Made by Rootly. Works with Claude Code.
 - [sentry](https://github.com/getsentry/plugin-claude): Sentry error monitoring integration. Access error reports, analyze stack traces, search issues by fingerprint, and debug production errors directly from your development environment. Made by getsentry. Works with Claude Code.
+- [Sentry](https://github.com/openai/plugins/tree/main/plugins/sentry): Lets Codex read recent Sentry issues and events and summarize production errors, read-only. Made by OpenAI. Works with Codex.
 - [sentry-cli](https://github.com/getsentry/cli/tree/HEAD/packages/cli/plugins/sentry-cli): Skills for using the Sentry CLI to interact with Sentry from the command line. Made by Sentry. Works with Claude Code.
+- [sentry-triage](https://github.com/github/awesome-copilot/tree/main/plugins/sentry-triage): Lists live Sentry issues in a Copilot canvas grouped by urgency and hands them off for tracking or a fix PR. Made by Liz Tom. Works with GitHub Copilot.
 
 ## Security
 
 - [42crunch-api-security-testing](https://github.com/42Crunch-AI/claude-plugins/tree/HEAD/plugins/api-security-testing): Automate API security directly in Claude Code with 42Crunch, automatically audit OpenAPI specs, detect vulnerabilities aligned with OWASP API Security risks (including BOLA/BFLA). Made by 42Crunch. Works with Claude Code.
 - [ai-plugins](https://github.com/endorlabs/ai-plugins): Set up endorctl and use Endor Labs to scan, prioritize, and fix security risks across your software supply chain. Made by endorlabs. Works with Claude Code, Codex, Gemini CLI.
+- [ai-security-audit](https://github.com/57blocks/ai-security-audit): Applies secure coding rules while the agent writes code and runs security audits with severity rated reports. Made by 57blocks. Works with Claude Code, Codex, Cursor.
 - [aikido](https://github.com/AikidoSec/aikido-claude-plugin): Aikido Security scanning for Claude Code, SAST, secrets, and IaC vulnerability detection powered by the Aikido MCP server. Made by AikidoSec. Works with Claude Code.
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official): The official Claude Code plugin marketplace. Added by default. 315 entries on 7 Oct 2026. Made by anthropics. Works with Claude Code.
 - [auth0](https://github.com/auth0/agent-skills/tree/HEAD/plugins/auth0): Auth, easy to implement. Add login, SSO, MFA, and access control to any app with framework aware guidance. Made by Auth0. Works with Claude Code, GitHub Copilot.
+- [Claude GRC Engineering](https://github.com/GRCEngClub/claude-grc-engineering): Collects compliance evidence, maps controls and writes gap reports. Made by GRCEngClub. Works with Claude Code.
+- [Claude-AD](https://github.com/ADScanPro/Claude-AD): Gives Claude Code skills, agents and commands for authorised Active Directory penetration testing. Made by ADScanPro. Works with Claude Code.
+- [Codex Security](https://github.com/openai/plugins/tree/main/plugins/codex-security): Gives Codex reusable workflows for scanning code and diffs for security issues, validating findings and investigating them. Made by OpenAI. Works with Codex.
 - [crowdsec](https://github.com/crowdsecurity/crowdsec-skill): Operational skill for installing, configuring, operating, and debugging CrowdSec (cscli, LAPI/CAPI, hub, bouncers, WAF/AppSec) across bare metal, Docker, and Kubernetes. Made by CrowdSec. Works with Claude Code.
 - [crowdstrike-falcon-foundry](https://github.com/CrowdStrike/foundry-skills): CrowdStrike Falcon Foundry development skills for building cybersecurity applications on the Falcon platform. Made by CrowdStrike. Works with Claude Code.
 - [crowdstrike-falcon-fusion](https://github.com/CrowdStrike/fusion-skills): CrowdStrike Falcon Fusion skills for authoring, deploying, and executing Fusion workflows. Made by CrowdStrike. Works with Claude Code.
+- [Daybreak Red Team](https://github.com/openai/plugins/tree/main/plugins/daybreak-red-team): Lets Codex define scope, run hosted security assessments and review findings with Daybreak Red Team, for projects with approved access. Made by OpenAI. Works with Codex.
 - [duende-skills](https://github.com/DuendeSoftware/duende-skills): Duende development skills and agents for Claude Code, covering OAuth/OIDC protocols, IdentityServer, token management, ASP.NET Core authentication/authorization, BFF patterns. Made by Duende Software. Works with Claude Code.
+- [github-security](https://github.com/github/awesome-copilot/tree/main/plugins/github-security): Lets Copilot review a session's changes for vulnerabilities and bring in code scanning alerts to explain and fix. Made by GitHub. Works with GitHub Copilot.
 - [jfrog](https://github.com/jfrog/claude-plugin): Use the JFrog Platform from Claude Code: Artifactory repos and artifacts, security findings and exposures, Catalog package safety and downloads, workflows across the SDLC, and platform administration. Made by JFrog Ltd.. Works with Claude Code.
 - [nightvision](https://github.com/nvsecurity/nightvision-skills): Skills for working with NightVision, a DAST and API Discovery platform that finds exploitable vulnerabilities in web applications and REST APIs. Made by nvsecurity. Works with Claude Code.
+- [NPMscan MCP Plugin](https://github.com/salemalem/npmscan-mcp-plugin): Lets an agent check npm packages for supply chain risks. Made by salemalem. Works with Gemini CLI.
+- [OpenOSINT](https://github.com/OpenOSINT/OpenOSINT): Gives an agent 21 passive public-source OSINT tools, such as DNS and email security checks, as an MCP server and Claude Code plugin. Made by OpenOSINT. Works with Claude Code.
+- [Pentest Agents](https://github.com/H-mmer/pentest-agents): Gives an agent bug bounty subagents, commands, CLI tools and MCP servers for authorised security testing. Made by H-mmer. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
+- [PYA](https://github.com/AgriciDaniel/pya): Runs a security audit of a codebase with specialist agents and a threat feed. Made by AgriciDaniel. Works with Claude Code.
+- [Sage](https://github.com/gendigitalinc/sage): Guards agent commands, file access and web requests as a detection and response layer. Made by Gen Digital. Works with Claude Code, Cursor.
+- [security-best-practices](https://github.com/github/awesome-copilot/tree/main/plugins/security-best-practices): Gives Copilot guidance on security, accessibility, performance and code quality practices. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [semgrep](https://github.com/semgrep/mcp-marketplace/tree/HEAD/plugin): Semgrep catches security vulnerabilities in real time and guides Claude to write secure code from the start. Made by semgrep. Works with Claude Code.
 - [Semgrep Guardian](https://github.com/semgrep/guardian): Scan generated code for vulnerabilities, malicious packages, secrets. Made by Semgrep.
 - [skills-curated](https://github.com/trailofbits/skills-curated): Curated, community vetted Claude Code plugin marketplace. Made by trailofbits. Works with Claude Code.
@@ -272,6 +420,7 @@
 - [stackhawk-api](https://github.com/stackhawk/agent-skills/tree/HEAD/plugins/api): Query the StackHawk platform API for security posture reporting, findings analysis, and app management. Guides agents through authentication, data retrieval, and result presentation. Made by StackHawk. Works with Claude Code, Codex, Gemini CLI.
 - [stackhawk-hawkscan](https://github.com/stackhawk/agent-skills/tree/HEAD/plugins/hawkscan): Configure, run, and interpret HawkScan DAST results inside Claude Code. Made by StackHawk. Works with Claude Code, Codex, Gemini CLI.
 - [workos](https://github.com/workos/skills/tree/HEAD/plugins/workos): WorkOS integration skills for AuthKit, SSO, Directory Sync, RBAC, Vault, Audit Logs, migrations, and API references. Made by WorkOS. Works with Claude Code.
+- [x64dbg Skills](https://github.com/dariushoule/x64dbg-skills): Gives Claude Code skills for automating the x64dbg debugger. Made by dariushoule. Works with Claude Code.
 - [zscaler](https://github.com/zscaler/zscaler-mcp-server): Manage Zscaler cloud security platform including ZPA (private access), ZIA (internet access), ZDX (digital experience), ZCC (client connector), EASM (attack surface), and Z-Insights (analytics). Made by Zscaler. Works with Claude Code.
 
 ## Browsers and scraping
@@ -279,11 +428,15 @@
 - [apify-claude-code-plugin](https://github.com/apify/apify-claude-code-plugin): Apify plugin for Claude Code. Made by apify. Works with Claude Code.
 - [b12-claude-plugin](https://github.com/b12io/b12-claude-plugin): B12 plugin with two skills: Website Generator (create a B12 website from a brief description) and B12 Website Editor (edit a live B12 website using Claude's browser access in Claude Cowork). Made by b12io. Works with Claude Code.
 - [brightdata-plugin](https://github.com/brightdata/skills): Web scraping, Google search, structured data extraction, and MCP server integration powered by Bright Data. Made by brightdata. Works with Claude Code.
+- [chromium-control-canvas](https://github.com/github/awesome-copilot/tree/main/plugins/chromium-control-canvas): Opens a real Chromium window that you and Copilot can drive from a canvas control panel, with screenshots. Made by Andrea Griffiths. Works with GitHub Copilot.
 - [nimble](https://github.com/Nimbleway/agent-skills): Nimble web data toolkit, search, extract, map, crawl the web and work with structured data agents. Made by Nimbleway. Works with Claude Code.
 - [tinyfish](https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/HEAD/claude): The complete web toolkit for your agent. Search the web and get answers in milliseconds. Fetch any URL and get clean markdown content back. Made by tinyfish-io. Works with Claude Code.
 
 ## Web search
 
+- [Hermes Web Search Plus](https://github.com/robbyczgw-cla/hermes-web-search-plus): Gives the Hermes agent multi-provider web search and extraction with sources. Made by robbyczgw-cla.
+- [OmniSeek](https://github.com/Battam1111/omniseek): Lets an agent search podcasts, videos, Chinese forums and academic sources that web search misses. Made by Battam1111. Works with Claude Code, Codex, Cursor.
+- [Stack Overflow for Agents](https://github.com/openai/plugins/tree/main/plugins/sofa): Lets Codex search Stack Overflow for Agents knowledge and playbooks and post or revise contributions. Made by Stack Overflow. Works with Codex.
 - [youdotcom-agent-skills](https://github.com/youdotcom-oss/agent-skills): You.com agent skills for web search, research with citations, and content extraction. Made by You.com. Works with Claude Code, Codex.
 
 ## Research
@@ -293,91 +446,279 @@
 - [biorender](https://github.com/anthropics/life-sciences/tree/HEAD/biorender): BioRender MCP server for creating and accessing scientific illustrations. Made by Anthropic. Works with Claude Code.
 - [biorxiv](https://github.com/anthropics/life-sciences/tree/HEAD/biorxiv): Access to bioRxiv and medRxiv preprint data. Made by Anthropic. Works with Claude Code.
 - [chembl](https://github.com/anthropics/life-sciences/tree/HEAD/chembl): Access to the ChEMBL Database. Made by Anthropic. Works with Claude Code.
+- [claude-tutor](https://github.com/kirilxd/claude-tutor): Turns Claude Code into a tutor with learning plans, quizzes, spaced repetition and a web dashboard. Made by kirilxd. Works with Claude Code.
 - [consensus](https://github.com/anthropics/life-sciences/tree/HEAD/consensus): Consensus MCP server for AI powered search across peer reviewed scientific research papers. Made by Anthropic. Works with Claude Code.
+- [Consensus](https://github.com/openai/plugins/tree/main/plugins/consensus): Lets Codex search a large index of peer-reviewed papers to run literature reviews, build bibliographies and draft cited text. Made by Consensus. Works with Codex.
 - [cortellis](https://github.com/anthropics/life-sciences/tree/HEAD/cortellis): Cortellis Regulatory Intelligence MCP server by Clarivate for global drug regulatory data and intelligence. Made by Anthropic. Works with Claude Code.
+- [Engram](https://github.com/nagisanzenin/engram): Learning engine that builds curricula, checks recall and schedules reviews with FSRS. Made by nagisanzenin. Works with Claude Code.
 - [govtribe](https://github.com/GovTribe/claude-plugin): Government contracting research and capture workflows in Claude: opportunity and pipeline briefs, bid/no-bid and competitor analysis, price to win and proposal prep, powered by the GovTribe connector. Made by GovTribe. Works with Claude Code.
 - [grasp](https://github.com/grasp-ai/grasp-mcp-plugin): Deal work workflows powered by Grasp company lookup, table creation, import, buyer, transaction, table enrichment, contact, and market research tools. Made by grasp-ai. Works with Claude Code.
 - [healthcare](https://github.com/anthropics/healthcare/tree/HEAD/plugins/healthcare): Prior auth, ICD-10-CM medical coding, clinical trial protocols, FHIR development, with CMS Coverage, ICD-10, NPI Registry, Clinical Trials, and PubMed connected. Made by Anthropic. Works with Claude Code.
 - [leadfeeder](https://github.com/Leadfeeder/leadfeeder-mcp-plugin): Turn website visitor signals into pipeline with Leadfeeder: daily visitor briefs, visitor company research, buyer and contact discovery, personalised outreach drafts. Made by Leadfeeder. Works with Claude Code.
+- [Life Science Research](https://github.com/openai/plugins/tree/main/plugins/life-science-research): Helps Codex answer life-science questions by routing them across genetics, omics, structure, chemistry and clinical sources and synthesizing the evidence. Made by OpenAI. Works with Codex.
+- [Life Sciences NGS Analysis](https://github.com/openai/plugins/tree/main/plugins/ngs-analysis): Guides Codex through intake, tool choice and local runs of next-generation sequencing analyses such as variant calling, RNA-seq and single-cell. Made by OpenAI. Works with Codex.
+- [LLM for Zotero](https://github.com/yilewang/llm-for-zotero): Runs a research agent over your Zotero library. Made by yilewang. Works with Codex.
 - [maven-bio](https://github.com/MavenBio/maven-bio-plugin/tree/HEAD/plugins/maven-bio): Evidence backed BioPharma research workflows over Maven Bio's drug, trial, company, and deal knowledge graph. Made by MavenBio. Works with Claude Code.
 - [medidata](https://github.com/anthropics/life-sciences/tree/HEAD/medidata): Medidata's MCP Connector for Claude with Platform Help and Predictive Site Ranking for clinical trials. Made by Anthropic. Works with Claude Code.
+- [PapersGPT for Zotero](https://github.com/papersgpt/papersgpt-for-zotero): Runs a research agent in Zotero for deep research, PDF chat, library search and literature review. Made by papersgpt.
 - [pubmed](https://github.com/anthropics/life-sciences/tree/HEAD/pubmed): PubMed MCP server for searching biomedical literature and research articles. Made by Anthropic. Works with Claude Code.
+- [Research Toolkit](https://github.com/rrrrrredy/research-toolkit): Gives agents research methods, workflow tools and independent review as a skill, plugin and MCP server. Made by rrrrrredy. Works with Claude Code.
+- [research-mode](https://github.com/assafkip/research-mode): Toggleable Claude Code mode that requires citations and source grounding to reduce hallucination. Made by assafkip. Works with Claude Code.
 - [synapse](https://github.com/anthropics/life-sciences/tree/HEAD/synapse): Synapse.org MCP server by Sage Bionetworks for collaborative research data management. Made by Anthropic. Works with Claude Code.
+- [technical-spike](https://github.com/github/awesome-copilot/tree/main/plugins/technical-spike): Helps Copilot create and research technical spikes to settle unknowns before specs and implementation. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [tooluniverse](https://github.com/anthropics/life-sciences/tree/HEAD/tooluniverse): Democratizing AI scientists with ToolUniverse, AI agents and tools for scientific discovery and automation. Made by Anthropic. Works with Claude Code.
 - [wiley-scholar-gateway](https://github.com/anthropics/life-sciences/tree/HEAD/wiley-scholar-gateway): Scholar Gateway MCP server by Wiley for accessing academic research and publications. Made by Anthropic. Works with Claude Code.
+- [Zotero](https://github.com/openai/plugins/tree/main/plugins/zotero): Lets Codex search a Zotero desktop library, export BibTeX, insert citations and import new references. Made by OpenAI. Works with Codex.
 
 ## Documents and office files
 
 - [carbone-skill](https://github.com/carboneio/carbone-skill): Official Carbone skill, complete templating language reference covering tags, loops, conditions, formatters, aggregators, and all output formats (DOCX, XLSX, PPTX, ODT, HTML, Markdown, PDF). Made by Carbone. Works with Claude Code.
+- [chinese-webnovel-skills](https://github.com/tance-mang/chinese-webnovel-skills): Gives Claude Code a set of skills for planning and writing Chinese web novels. Made by tance-mang. Works with Claude Code, Gemini CLI.
+- [convert-to-md](https://github.com/github/awesome-copilot/tree/main/plugins/convert-to-md): Lets Copilot convert Word, Excel, PDF and other documents to Markdown so it can read, search and summarize them. Made by Willie Yao. Works with GitHub Copilot.
 - [desktop-commander](https://github.com/wonderwhy-er/DesktopCommanderMCP/tree/HEAD/plugins/claude): MCP server for terminal commands, process management, and file operations across text, code, PDF, DOCX, Excel, images, and structured data. Made by Desktop Commander. Works with Claude Code.
+- [eyeball](https://github.com/github/awesome-copilot/tree/main/plugins/eyeball): Has Copilot analyze a document and write a Word file where each claim carries a highlighted screenshot of its source passage. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Hire Your MCK](https://github.com/brianlee0113/hire-your-mck): Builds consulting-style slide decks with editable charts and a source for every number. Made by brianlee0113. Works with Claude Code.
+- [Obsidian MCP Connector](https://github.com/istefox/obsidian-mcp-connector): Exposes your Obsidian vault to agents with on-device semantic search. Made by istefox. Works with Claude Code, Codex, Cursor.
 - [pdf-viewer](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/pdf-viewer): View, annotate, and sign PDFs in a live interactive viewer. Mark up contracts, fill forms with visual feedback, stamp approvals, and place signatures, then download the annotated copy. Made by Anthropic. Works with Claude Code.
+- [Resume Template](https://github.com/devcelio/resume-template): Lets an agent write, tailor and compile ATS-friendly LaTeX resumes. Made by devcelio. Works with Claude Code, Codex.
+- [reviewable-html-workbench](https://github.com/u-ichi/reviewable-html-workbench): Plugin that has the agent produce HTML documents you can preview and comment on inline, then feeds the comments back to the agent. Made by u-ichi. Works with Claude Code, Codex.
+- [Story Skills](https://github.com/danjdewhurst/story-skills): Gives Codex and Claude Code skills for writing stories end to end in Markdown. Made by danjdewhurst. Works with Claude Code, Codex.
+- [unslop](https://github.com/MohamedAbdallah-14/unslop): Removes AI-style phrasing from agent output while keeping code, links and headings intact. Made by MohamedAbdallah-14. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
+
+## Documentation
+
+- [arch](https://github.com/github/awesome-copilot/tree/main/plugins/arch): Has Copilot write a cited architecture document for a local repo and a phased modernization plan. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Cambium](https://github.com/KimGLee/Cambium): Applies a governance standard and tools to knowledge bases that LLM agents maintain. Made by KimGLee. Works with Claude Code.
+- [Claude Code Docs](https://github.com/costiash/claude-code-docs): Gives Claude Code current official Claude documentation fetched on demand. Made by costiash. Works with Claude Code.
+- [context-matic](https://github.com/github/awesome-copilot/tree/main/plugins/context-matic): Gives Copilot curated, versioned API and SDK docs through an MCP server so it integrates third-party APIs correctly. Made by APIMatic. Works with GitHub Copilot.
+- [diagram-viewer](https://github.com/github/awesome-copilot/tree/main/plugins/diagram-viewer): Renders diagrams in a Copilot canvas where you click a node to get the agent's explanation of it. Made by Aaron Powell. Works with GitHub Copilot.
+- [docs-governance](https://github.com/qshanx/docs-governance): Keeps project docs, context and decisions current during agent development, with test evidence. Made by qshanx. Works with Claude Code, Codex.
+- [edit-tutorial](https://github.com/github/awesome-copilot/tree/main/plugins/edit-tutorial): Turns the edits Copilot made in a session into a step-by-step lesson with before and after views, quizzes and a practice exercise. Made by John Haugabook. Works with GitHub Copilot.
+- [floorplan](https://github.com/haydenschmitty/floorplan): Has Claude or Codex draw an interactive plain-English map of how your codebase fits together. Made by haydenschmitty. Works with Claude Code, Codex.
+- [ISO 24495 Plain Language](https://github.com/GaZmagik/iso-24495): Helps agents write and review text against the ISO 24495 plain language standard. Made by GaZmagik. Works with Claude Code, Codex.
+- [Notion](https://github.com/openai/plugins/tree/main/plugins/notion): Lets Codex turn specs into plans, synthesize research, prepare meetings and capture decisions in a Notion workspace. Made by Notion. Works with Codex.
+- [OKF Skills](https://github.com/ekar-is/okf-skills): Lets Claude author, maintain, validate and visualize Open Knowledge Format bundles. Made by EKAR. Works with Claude Code.
+- [pi LLM Wiki](https://github.com/zosmaai/pi-llm-wiki): Turns raw sources into an interlinked, Obsidian-compatible wiki that the pi coding agent maintains. Made by zosmaai.
+- [project-documenter](https://github.com/github/awesome-copilot/tree/main/plugins/project-documenter): Has Copilot detect a project's stack and write documentation with draw.io architecture diagrams, exported to Markdown and Word. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [release-notes-showcase](https://github.com/github/awesome-copilot/tree/main/plugins/release-notes-showcase): Gives a Copilot canvas for drafting, refining and exporting release notes with contributor callouts. Made by Kayla Cinnamon. Works with GitHub Copilot.
+- [WTFM](https://github.com/SupportPages-io/wtfm): Lets a coding agent write user docs for your product, screenshots included. Made by SupportPages. Works with Claude Code, Codex.
 
 ## Design
 
+- [3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max): Helps an agent turn an idea into an explorable Three.js or Blender 3D scene using recipes and kits. Made by viettranx. Works with Claude Code, Codex.
+- [Adobe](https://github.com/openai/plugins/tree/main/plugins/adobe): Lets Codex create and edit images, videos and PDFs with Adobe Creative Cloud and Acrobat tools from a text description. Made by Adobe. Works with Codex.
 - [adobe-for-creativity](https://github.com/adobe/skills/tree/HEAD/plugins/creative-cloud/adobe-for-creativity): Harness Adobe's creative AI powered tools to edit images, automate design workflows, and bring creative visions to life, from background removal to vectorization and professional retouching. Made by Adobe. Works with Claude Code.
+- [adobe-illustrator](https://github.com/github/awesome-copilot/tree/main/plugins/adobe-illustrator): Helps Copilot script and automate Adobe Illustrator and build Illustrator extensions and plug-ins. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [ai-firstify](https://github.com/techwolf-ai/ai-first-toolkit/tree/HEAD/plugins/ai-firstify): AI first project auditor and re engineer based on the 9 design principles and 7 design patterns from the TechWolf AI First Bootcamp. Made by techwolf-ai. Works with Claude Code.
 - [anthropics/claude-plugins-community](https://github.com/anthropics/claude-plugins-community): Read only mirror of community plugins that were submitted, scanned and approved. 2,284 entries on 7 Oct 2026. Made by anthropics. Works with Claude Code.
+- [Blender Kiln](https://github.com/elithril/blender-kiln): Has Claude build and animate 3D models in Blender from a description or photo. Made by elithril. Works with Claude Code.
+- [Canva](https://github.com/openai/plugins/tree/main/plugins/canva): Lets Codex create, edit, resize and review Canva designs, including bulk designs filled from spreadsheet data and brand templates. Made by Canva. Works with Codex.
+- [Codex OpenPencil](https://github.com/ZSeven-W/codex-openpencil): Lets Codex make and refine UI designs on an OpenPencil canvas. Made by ZSeven-W. Works with Codex.
+- [draw](https://github.com/github/awesome-copilot/tree/main/plugins/draw): Gives a shared Copilot canvas for drawing diagrams with shapes, connectors and text that Copilot can read, edit, tidy and export as PNG or SVG. Made by Burke Holland. Works with GitHub Copilot.
+- [Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model): Helps agents design and review software with structured plugin workflows. Made by Google. Works with Claude Code, Codex, Antigravity.
+- [Figma](https://github.com/openai/plugins/tree/main/plugins/figma): Lets Codex implement Figma designs in code, write Code Connect templates and generate design system rules for a project. Made by Figma. Works with Codex.
+- [globestudio](https://github.com/github/awesome-copilot/tree/main/plugins/globestudio): Lets Copilot design dotted world maps and 3D globes and embed them in a site, with a hosted MCP server for presets. Made by Alejandro Vizio. Works with GitHub Copilot.
+- [Jarvis Onshape MCP](https://github.com/ReshefElisha/jarvis-onshape-mcp): Lets Claude Code drive Onshape CAD with parametric iteration and FeatureScript. Made by ReshefElisha. Works with Claude Code.
+- [k-style-ui-ux](https://github.com/vmc-inner-circle/k-style-ui-ux): Turns a one page PRD into Korean app style mobile screen drafts in Claude Code or Codex. Made by vmc-inner-circle. Works with Claude Code, Codex.
 - [miro](https://github.com/miroapp/miro-ai/tree/HEAD/claude-plugins/miro): Secure access to Miro boards. Enables AI to read board context, create diagrams, and generate code with security. Made by Miro. Works with Claude Code, Gemini CLI.
+- [naksha-studio](https://github.com/Adityaraj0421/naksha-studio): Adds a virtual design team of roles and commands for design work inside coding agents. Made by Adityaraj0421. Works with Claude Code, Cursor, GitHub Copilot, Gemini CLI.
+- [napkin](https://github.com/github/awesome-copilot/tree/main/plugins/napkin): Opens a browser whiteboard for sketches and sticky notes that Copilot CLI can see and respond to. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [perception-first-design](https://github.com/skovalik/perception-first-design): Diagnoses design problems by perceptual layer and orders fixes. Made by skovalik. Works with Claude Code.
+- [PixelLab Pip](https://github.com/Shilo/pixellab-pip): Lets an agent create, edit and animate pixel art with PixelLab. Made by Shilo. Works with Claude Code, Codex.
+- [Product Design](https://github.com/openai/plugins/tree/main/plugins/product-design): Helps Codex confirm a design brief, explore product directions, audit user flows and build reviewable prototypes, including from a live URL or screenshot. Made by OpenAI. Works with Codex.
+- [Spritecast](https://github.com/Sunghwan0112/spritecast): Lets Claude Code draw game sprites at your game's camera angle and in your art style, including 8-direction walking characters. Made by Sunghwan0112. Works with Claude Code.
 - [ui-theme-designer](https://github.com/SAP/ui-theme-designer-plugins-for-coding-agents/tree/HEAD/plugins/ui-theme-designer): Plugin for coding agents working with UI theme designer. Made by SAP SE. Works with Claude Code.
 
 ## Video, audio and images
 
+- [adobe-after-effects](https://github.com/github/awesome-copilot/tree/main/plugins/adobe-after-effects): Helps Copilot write After Effects scripts and expressions, build CEP and UXP panels and automate renders. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [anidoodle](https://github.com/alexgreensh/anidoodle): Creates illustrations, loops, interactive web art and launch videos as code. Made by alexgreensh. Works with Claude Code.
+- [animate](https://github.com/cth9191/animate): Lets Claude Code make short procedural canvas animations in a chosen style with storyboard check-ins. Made by cth9191. Works with Claude Code.
+- [AnyMove](https://github.com/patch-gg/anymove): Captures creature motion from one AI video and fits a rig, exporting GLB. Made by patch-gg. Works with Claude Code.
+- [apng-studio](https://github.com/github/awesome-copilot/tree/main/plugins/apng-studio): Opens a Copilot canvas for drawing or uploading frames, timing them and exporting an animated PNG. Made by Andrea Griffiths. Works with GitHub Copilot.
 - [brand-voice](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/partner-built/brand-voice): Discover your brand voice from existing documents and conversations, generate enforceable guidelines, and validate AI generated content against your established tone and positioning. Made by Tribe AI. Works with Claude Code.
 - [canva-skills](https://github.com/canva-sdks/canva-skills): Ready to use Canva Skills that improve creative workflows using the Canva Connector. Made by canva-sdks. Works with Claude Code, Codex, Cursor.
+- [ChatCut](https://github.com/ChatCut-Inc/agent-plugin): Lets an agent edit your own footage with ChatCut, adding captions and cuts, through a plugin and MCP server. Made by ChatCut. Works with Claude Code, Codex, Cursor, Gemini CLI, Grok Build.
+- [ChatCut](https://github.com/openai/plugins/tree/main/plugins/chatcut): Installs and connects the ChatCut desktop app so Codex can use its local video editing tools. Made by ChatCut. Works with Codex.
+- [Claude AI Music Skills](https://github.com/bitwize-music-studio/claude-ai-music-skills): Guides a human and AI music production workflow for Suno with skills, templates and mastering tools. Made by bitwize-music-studio. Works with Claude Code.
+- [Claude Video Vision](https://github.com/jordanrendric/claude-video-vision): Lets Claude watch videos by extracting frames and analyzing audio. Made by jordanrendric. Works with Claude Code.
+- [claude-watch-video](https://github.com/clipy-recorder/claude-watch-video): Lets an agent watch a YouTube, Loom or MP4 video and answer questions about it with timestamps. Made by Clipy. Works with Claude Code, Codex, Cursor.
 - [cloudinary](https://github.com/cloudinary-devs/cloudinary-plugin): Use Cloudinary directly in Claude. Manage assets, apply transformations, optimize media, and more through natural conversation. Made by cloudinary-devs. Works with Claude Code.
+- [codex-bridge](https://github.com/Sateezg/codex-bridge): Lets Claude Code generate images and run GPT-5 subagents through an existing Codex CLI login. Made by Sateezg. Works with Claude Code, Codex.
+- [DSH Vision Toolkit](https://github.com/Anionex/dsh-vision-toolkit): Gives text-only models in DeepSeek Harness vision tools for image Q&A, screenshot OCR, UI recreation and pixel diff. Made by Anionex.
+- [Glif MCP](https://github.com/glifxyz/glif-mcp-server): Lets an agent create images, video and audio with Glif. Made by Glif. Works with Claude Code, Codex, Cursor.
 - [heygen-com/skills](https://github.com/heygen-com/skills): HeyGen AI agent skills, avatar creation and video production via the v3 Video Agent pipeline. Made by heygen-com. Works with Claude Code, Codex, Cursor.
+- [HyperFrames by HeyGen](https://github.com/openai/plugins/tree/main/plugins/hyperframes): Lets Codex build videos from HTML, CSS and GSAP with HyperFrames, including captions, voiceovers and website-to-video capture. Made by HeyGen. Works with Codex.
+- [Just Add Z](https://github.com/lurkar/just-add-z): Lets Claude build 3D models from pictures, add bones and animations, and export game-ready assets from the chat. Made by lurkar. Works with Claude Code.
+- [Lemo Wake](https://github.com/lemomo-ai/lemo-wake): Turns one still image into a short looping animation. Made by lemomo-ai. Works with Claude Code.
+- [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar): Gives Claude Code 99 film style prompts with demo films made in code, and lets you add your own styles for code-made video. Made by lemomo-ai. Works with Claude Code.
+- [Oh My Cassette](https://github.com/Cassette-Editor/oh-my-cassette): Lets an agent edit video montages by chat. Made by Cassette-Editor. Works with Claude Code, Codex, OpenCode.
+- [Oh Story DSH](https://github.com/zenstory-ai/oh-story-dsh): Adds story writing workspaces to DeepSeek Harness for novels, short dramas, game adaptations and video recaps. Made by zenstory-ai.
+- [Remotion](https://github.com/openai/plugins/tree/main/plugins/remotion): Gives Codex Remotion skills for making videos in React, covering animation, audio, captions, transitions and 3D. Made by Remotion. Works with Codex.
+- [Remotion Superpowers](https://github.com/DojoCodingLabs/remotion-superpowers): Gives agents a Remotion video studio with voiceovers, music, stock footage and generation. Made by DojoCodingLabs. Works with Claude Code, Codex, Gemini CLI.
 - [runway-api](https://github.com/runwayml/skills): Video generation at scale. Generate videos, images, and audio with Runway's API, batch ad campaigns, product videos, multishot stories, and creative iteration. Made by runwayml. Works with Claude Code, Cursor.
+- [runway-api](https://github.com/runwayml/skills/tree/main/claude): Helps Claude integrate Runway video, image and audio generation and inspect models, task errors and routers in a Runway developer account. Made by Runway. Works with Claude Code.
 - [save-to-spotify](https://github.com/spotify/save-to-spotify/tree/HEAD/plugin): Create polished audio episodes with TTS narration, rich timelines, cover images, and save them to Spotify via the save-to-spotify CLI. Made by Spotify. Works with Claude Code.
+- [Showtime](https://github.com/FavioVazquez/showtime): Lets your coding agent direct and render a video from a description. Made by FavioVazquez. Works with Claude Code.
+- [skill-image-gen](https://github.com/github/awesome-copilot/tree/main/plugins/skill-image-gen): Lets Copilot generate images with OpenAI or Google Gemini models using your own API key. Made by adamd9. Works with GitHub Copilot.
 - [video-db/skills](https://github.com/video-db/skills): Server side video workflows for agents: ingest, understand, search, edit, stream. Made by video-db. Works with Claude Code.
 
 ## Memory and knowledge
 
+- [Ars Contexta](https://github.com/agenticnotetaking/arscontexta): Claude Code plugin that builds a personal knowledge system of Markdown files from a conversation about how you work. Made by agenticnotetaking. Works with Claude Code.
+- [autoharness](https://github.com/tigerless-labs/autoharness): Claude Code plugin that learns reusable skills from your real work sessions. Made by tigerless-labs. Works with Claude Code.
+- [BASE](https://github.com/ChristopherKahler/base): Turns Claude Code into a workspace that remembers and maintains itself. Made by ChristopherKahler. Works with Claude Code.
+- [Claude Brain](https://github.com/memvid/claude-brain): Gives Claude Code memory in one portable file you can commit or share. Made by Memvid. Works with Claude Code.
+- [Claude Smart](https://github.com/ReflexioAI/claude-smart): Turns your corrections into saved preferences and project or shared skills. Made by ReflexioAI. Works with Claude Code, Codex, OpenCode.
+- [claude-brain](https://github.com/toroleapinc/claude-brain): Syncs Claude Code memory, skills, agents, rules and settings across machines through Git. Made by toroleapinc. Works with Claude Code.
 - [claude-code-tools](https://github.com/pchalasani/claude-code-tools): Practical productivity tools for Claude Code, Codex CLI, and similar CLI coding agents. Made by pchalasani. Works with Claude Code, Codex.
+- [claude-db](https://github.com/Avijit07x/claude-db): Gives Claude Code a local database memory with no cloud service. Made by Avijit07x. Works with Claude Code.
+- [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian): Lets Claude Code read sources and file them into a linked Obsidian knowledge graph of Markdown notes. Made by AgriciDaniel. Works with Claude Code.
+- [claude-recap](https://github.com/hatawong/claude-recap): Topic based automatic memory for Claude Code across sessions and compactions. Made by hatawong. Works with Claude Code.
+- [claude-reflect](https://github.com/BayramAnnakov/claude-reflect): Captures your corrections and preferences during sessions and syncs them into CLAUDE.md and AGENTS.md so the agent learns from them. Made by BayramAnnakov. Works with Claude Code, Codex.
+- [codemem](https://github.com/kunickiaj/codemem): Persistent memory companion for OpenCode and Claude. Made by kunickiaj. Works with Claude Code, OpenCode.
 - [context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit): Hand crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open source alternative. Made by NeoLabHQ. Works with Claude Code, Gemini CLI.
+- [Continuous Claude](https://github.com/parcadei/Continuous-Claude-v3): Keeps Claude Code state through hooks, ledgers and handoffs, with MCP execution and agent orchestration. Made by parcadei. Works with Claude Code.
+- [Graph Memory](https://github.com/adoresever/graph-memory): Knowledge graph memory plugin that extracts facts from conversations and compresses context. Made by adoresever. Works with Claude Code, Codex.
+- [Hippo Memory](https://github.com/kitfunso/hippo-memory): Stores what you teach one coding agent in your repo so Claude Code, Codex, Cursor and others read the same memory. Made by kitfunso. Works with Claude Code, Codex, Cursor.
+- [homunculus](https://github.com/humanplane/homunculus): Watches how you work in Claude Code, learns your patterns and adapts its own behaviour over time. Made by humanplane. Works with Claude Code.
+- [llm-wiki-plugin](https://github.com/praneybehl/llm-wiki-plugin): Turns collected sources into a self maintaining Markdown knowledge base. Made by praneybehl. Works with Claude Code, Codex, Cursor, Gemini CLI.
 - [math-proof](https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/math-proof): Two skills for hard mathematics problems, each ending in a self contained proof.md: /math-proof:solo has the session work the problem itself in stages with a notes file. Made by Anthropic. Works with Claude Code.
+- [Mebular](https://github.com/Windsander/Mebular): Gives all your agents and devices one shared memory and task graph. Made by Windsander.
+- [memorax-code](https://github.com/memorax-ai/memorax-code): Gives coding agents a memory of engineering experience, repository knowledge and working style that carries into future tasks. Made by memorax-ai. Works with Claude Code, Codex.
+- [MemStack](https://github.com/cwinvestments/memstack): Adds persistent memory, a session diary and a skill loader to Claude Code. Made by cwinvestments. Works with Claude Code.
+- [memX](https://github.com/NeoLi00/memX): Adds self-maintaining long-term graph memory to Claude Code and Codex. Made by NeoLi00. Works with Claude Code, Codex.
+- [navigator](https://github.com/qf-studio/navigator): Manages Claude Code context so sessions last longer without breaking down. Made by qf-studio. Works with Claude Code.
+- [Nowledge Mem plugins](https://github.com/nowledge-co/community): Connects Nowledge memory to Claude Code, Cursor and Gemini CLI. Made by Nowledge Labs. Works with Claude Code, Cursor, Gemini CLI.
+- [Pro Workflow](https://github.com/rohitg00/pro-workflow): Makes Claude Code learn from your corrections with persistent memory, parallel worktrees and workflow patterns. Made by rohitg00. Works with Claude Code.
+- [project-brain](https://github.com/Ethan-YS/project-brain): Gives a folder structure and protocol so each AI coding session picks up where the last one stopped. Made by Ethan-YS. Works with Claude Code, Cursor.
+- [Recall](https://github.com/raiyanyahya/recall): Gives Claude Code and OpenCode durable offline project memory. Made by raiyanyahya. Works with Claude Code, OpenCode.
 - [remember](https://github.com/Digital-Process-Tools/claude-remember): Continuous memory for Claude Code. Extracts, summarizes, and compresses conversations into tiered daily logs. Claude remembers what you did yesterday. Made by Digital-Process-Tools. Works with Claude Code, Codex.
+- [Total Recall](https://github.com/davegoldblatt/total-recall): Adds tiered persistent memory with write gates and commands to Claude Code. Made by davegoldblatt. Works with Claude Code.
+
+## Reasoning
+
+- [cc-tree](https://github.com/skymanbp/cc-tree): Radial tree exploration skill for brainstorming, adversarial critique and design space exploration. Made by skymanbp. Works with Claude Code.
+- [doublecheck](https://github.com/github/awesome-copilot/tree/main/plugins/doublecheck): Has Copilot extract claims from AI output, find sources for them and flag likely hallucinations before anyone acts. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [epistemic-protocols](https://github.com/jongwony/epistemic-protocols): Adds structured checks at decision points in Claude Code sessions. Made by jongwony. Works with Claude Code.
+- [Fablize](https://github.com/fivetaku/fablize): Makes Claude Code follow completion, evidence and verification steps before calling work done. Made by fivetaku. Works with Claude Code.
+- [skills-for-humanity](https://github.com/human-avatar/skills-for-humanity): Reasoning methods packaged as skills. Made by human-avatar. Works with Claude Code.
 
 ## Planning and project tracking
 
 - [ab-method](https://github.com/ayoubben18/ab-method): A workflow system for Claude Code and Codex. Made by ayoubben18. Works with Claude Code, Codex.
+- [AgentOps](https://github.com/boshu2/agentops): Tracks agent work as a graph and has each change reviewed by a context that did not write it. Made by boshu2. Works with Claude Code.
 - [asana](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/asana): Asana project management integration. Connects Claude Code to Asana's V2 MCP server to create and manage tasks, search projects, update assignments, and track progress. Made by Third party, in Anthropic's repository. Works with Claude Code.
+- [Atlassian Rovo](https://github.com/openai/plugins/tree/main/plugins/atlassian-rovo): Connects Codex to Jira and Confluence so it can search, create and update issues and pages. Made by Atlassian. Works with Codex.
+- [backlog-swipe-triage](https://github.com/github/awesome-copilot/tree/main/plugins/backlog-swipe-triage): Lets you swipe through GitHub backlog issues in Copilot to assign, defer, close or ask for info, and start work sessions from them. Made by James Montemagno. Works with GitHub Copilot.
+- [bkit](https://github.com/ww-w-ai/bkit-claude-code): Adds a plan, do, check, act development method to Claude Code with commands and guidance for structured AI driven development. Made by ww-w-ai. Works with Claude Code.
+- [champion-kit](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/champion-kit): Helps Claude Code champions plan hackathons and office hours, spot practices worth sharing and write an AI adoption maturity report for their team. Made by Anthropic. Works with Claude Code.
+- [Claude Code Workflows](https://github.com/shinpr/claude-code-workflows): Development workflows that keep Claude Code focused on the approved outcome. Made by shinpr. Works with Claude Code.
 - [claude-code-spec-workflow](https://github.com/Pimzino/claude-code-spec-workflow): Automated workflows for Claude Code. Made by Pimzino.
+- [ClickUp](https://github.com/openai/plugins/tree/main/plugins/clickup): Lets Codex search a ClickUp workspace and create, update and manage tasks and docs. Made by ClickUp. Works with Codex.
+- [context-engineering](https://github.com/github/awesome-copilot/tree/main/plugins/context-engineering): Gives Copilot guidelines, a multi-file change planner agent and prompts for managing context in larger codebases. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [ContextKit](https://github.com/FlineDev/ContextKit): Adds context engineering and planning workflows to Claude Code. Made by FlineDev. Works with Claude Code.
+- [dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard): Embeddable task board for Codex and the DeepSeek harness. Made by chuspeeism. Works with Codex.
+- [deep-project](https://github.com/piercelamb/deep-project): Breaks vague software ideas into separate components ready for planning. Made by piercelamb. Works with Claude Code.
+- [design-council](https://github.com/sjsyrek/design-council): Convenes a council of role-specialized Claude agents to debate a decision or audit a codebase, with the main session writing the outcome. Made by sjsyrek. Works with Claude Code.
+- [DryForge Plugin](https://github.com/dryforge-ai/dryforge-plugin): Takes an agent from intent to implementation with bounded autonomy. Made by dryforge-ai. Works with Antigravity.
+- [DSH Projects](https://github.com/hovocope135-tech/DSH-projects): Turns a one sentence goal into a clarified, tracked project inside DeepSeek Harness. Made by hovocope135-tech.
+- [ed3d-plugins](https://github.com/ed3dai/ed3d-plugins): Claude Code plugins for research, plan and implement. Made by ed3dai. Works with Claude Code.
+- [edge-ai-tasks](https://github.com/github/awesome-copilot/tree/main/plugins/edge-ai-tasks): Adds task researcher and task planner agents for planning work in large codebases. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [eigenwise-toolshed](https://github.com/Eigenwise/eigenwise-toolshed): Claude Code harness with a work board, codebase map, live rules and a local usage record. Made by Eigenwise. Works with Claude Code.
 - [html-plan](https://github.com/anthropics/claude-plugins-community/tree/main/html-plan): Generates visual interactive HTML task plans and implementation roadmaps. Made by anthropics. Works with Claude Code.
+- [iterative-development](https://github.com/prime-radiant-inc/iterative-development): Lets Claude Code extract requirements, define a walking skeleton and loop through audited sprints on its own. Made by Prime Radiant. Works with Claude Code.
+- [lazycodex](https://github.com/code-yeongyu/lazycodex): Harness inside Codex that adds project memory, planning, execution and verified completion for complex codebases. Made by code-yeongyu. Works with Codex.
 - [linear](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/linear): Linear issue tracking integration. Create issues, manage projects, update statuses, search across workspaces, and streamline your software development workflow with Linear's modern issue tracker. Made by Third party, in Anthropic's repository. Works with Claude Code.
+- [Linear](https://github.com/openai/plugins/tree/main/plugins/linear): Lets Codex search, create and update Linear issues, projects and initiatives and draft PRDs and updates. Made by Linear. Works with Codex.
+- [meridian](https://github.com/markmdev/meridian): Sets up Claude Code with enforced task scaffolding, structured memory, context that survives compaction and optional TDD. Made by markmdev. Works with Claude Code.
+- [MoAI-ADK](https://github.com/modu-ai/moai-adk): Claude Code kit that runs plan, implement, verify, review and land, with parallel worktrees and safety hooks. Made by modu-ai. Works with Claude Code.
+- [Modularity](https://github.com/vladikk/modularity): Helps Claude Code design modular systems from requirements and review codebases for coupling problems. Made by vladikk. Works with Claude Code.
+- [Mycelium](https://github.com/haabe/mycelium): Plugin that keeps you and your coding agent focused from first idea to market. Made by haabe. Works with Claude Code.
 - [opencode-notify](https://github.com/kdcokenny/opencode-notify): Native OS notifications for OpenCode, know when tasks complete. Made by kdcokenny.
+- [project-planning](https://github.com/github/awesome-copilot/tree/main/plugins/project-planning): Gives Copilot prompts for feature breakdown, epics, implementation plans and task lists. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [structured-autonomy](https://github.com/github/awesome-copilot/tree/main/plugins/structured-autonomy): Adds plan, generate and implement commands that do planning with a stronger model and the build with a cheaper one. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Super Board](https://github.com/EricTechPro/super-board): Runs a GitHub Project build, QA and review loop with Claude Code, working through board items on its own. Made by EricTechPro. Works with Claude Code.
+- [The Agentic Startup](https://github.com/rsmdt/the-startup): Bundles Claude Code commands, skills and agents for specifying, planning and building software. Made by rsmdt. Works with Claude Code.
+- [The Architect](https://github.com/soyenriquerocha/the-architect): Interviews you about a project, designs its architecture and writes a self contained blueprint with acceptance criteria that another Claude Code session can build from. Made by soyenriquerocha. Works with Claude Code.
+- [work-hub](https://github.com/github/awesome-copilot/tree/main/plugins/work-hub): Gives a cross-repo Copilot canvas for focus planning, repo health and work signals. Made by James Montemagno. Works with GitHub Copilot.
 
 ## Specs and requirements
 
+- [Adversarial Spec](https://github.com/zscole/adversarial-spec): Refines product specs by debating them across several LLMs until they agree. Made by zscole. Works with Claude Code.
+- [Archcore](https://github.com/archcore-ai/archcore): Keeps project context and specs in Git for spec-driven work in coding agents. Made by archcore-ai. Works with Claude Code, Codex, Cursor, GitHub Copilot.
+- [ArcKit](https://github.com/tractorjuice/arc-kit): Drafts requirements, business cases and design records for enterprise architecture governance. Made by tractorjuice. Works with Claude Code.
+- [cavekit](https://github.com/JuliusBrussee/cavekit): Compressed spec driven development plugin for Claude Code; frozen, with work moved to another repo. Made by JuliusBrussee. Works with Claude Code.
 - [cursor/plugins](https://github.com/cursor/plugins): Cursor plugin specification and official plugins. Made by cursor. Works with Cursor.
+- [Flow-Next](https://github.com/gmickel/flow-next): Turns a feature request into a PR with a spec, cross-model review, live QA and evidence for each requirement. Made by gmickel. Works with Claude Code, Codex, Antigravity.
+- [Greenfield](https://github.com/prime-radiant-inc/greenfield): Claude Code plugin that derives behavioral specs, test vectors and acceptance criteria from a codebase, with a provenance trail, so it can be reimplemented cleanly. Made by prime-radiant-inc. Works with Claude Code.
+- [prd-generator](https://github.com/dredozubov/prd-generator): Claude Code plugin that writes product requirements documents. Made by dredozubov. Works with Claude Code.
+- [Smart Ralph](https://github.com/tzachbon/smart-ralph): Runs spec-driven development in Claude Code with a Ralph loop and smart compaction. Made by tzachbon. Works with Claude Code.
+- [Spec Superflow](https://github.com/MageByte-Zero/spec-superflow): Combines spec planning with strict execution steps for coding agents, with nine skills. Made by MageByte-Zero. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
 
 ## Chat and email
 
+- [AgentCall](https://github.com/pattern-ai-labs/agentcall): Lets an agent join Google Meet, Teams or Zoom calls with voice, video and screen share. Made by pattern-ai-labs. Works with Claude Code.
+- [Call Me](https://github.com/radres/call-me): Lets an agent call your phone and hear your spoken answer. Made by radres. Works with Claude Code.
+- [claude-share](https://github.com/Paradigm-Study/claude-share): Multiplayer Claude Code sessions shared by link so people can work together live. Made by Paradigm-Study. Works with Claude Code.
 - [courier-skills](https://github.com/trycourier/courier-skills): AI agent skill for building notifications across email, SMS, push, in app, Slack, Teams, and WhatsApp. Covers deliverability, compliance, and growth patterns. Made by trycourier. Works with Claude Code.
 - [discord](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/discord): Discord messaging bridge with built in access control. Manage pairing, allowlists, and policy via /discord:access. Made by Third party, in Anthropic's repository. Works with Claude Code.
+- [fluent-korean](https://github.com/snflkd/fluent-korean): Claude Code output style plugin that makes responses in clear, fluent Korean. Made by snflkd. Works with Claude Code.
+- [Gmail](https://github.com/openai/plugins/tree/main/plugins/gmail): Lets Codex summarize a Gmail inbox, draft replies and organize threads through the connected Gmail app. Made by OpenAI. Works with Codex.
+- [Granola](https://github.com/openai/plugins/tree/main/plugins/granola): Lets Codex pull notes and decisions from past Granola meetings into the work at hand. Made by Granola. Works with Codex.
 - [imessage](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/imessage): iMessage messaging bridge with built in access control. Reads chat.db directly, sends via AppleScript. Manage pairing, allowlists, and policy via /imessage:access. Made by Third party, in Anthropic's repository. Works with Claude Code.
+- [Outlook Email](https://github.com/openai/plugins/tree/main/plugins/outlook-email): Lets Codex triage an Outlook inbox, summarize threads, pull out actions and draft replies or forwards. Made by OpenAI. Works with Codex.
+- [roundup](https://github.com/github/awesome-copilot/tree/main/plugins/roundup): Has Copilot learn your update style from examples, find your data sources and draft status updates for any audience. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Slack](https://github.com/openai/plugins/tree/main/plugins/slack): Lets Codex summarize Slack channels, draft messages and organize conversations through the Slack integration. Made by Slack. Works with Codex.
+- [slack](https://github.com/slackapi/slack-mcp-plugin): Lets Claude search Slack messages, read channels and threads and find relevant discussions while coding. Made by Slack. Works with Claude Code.
 - [slack-by-salesforce](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/partner-built/slack): Slack integration for searching messages, sending communications, managing canvases, and more. Made by Salesforce. Works with Claude Code.
+- [Teams](https://github.com/openai/plugins/tree/main/plugins/teams): Lets Codex summarize Microsoft Teams chats, pull out actions and draft channel or meeting follow-ups. Made by OpenAI. Works with Codex.
 - [telegram](https://github.com/anthropics/claude-plugins-official/tree/HEAD/external_plugins/telegram): Telegram messaging bridge with built in access control. Manage pairing, allowlists, and policy via /telegram:access. Made by Third party, in Anthropic's repository. Works with Claude Code.
+- [WhatsApp Claude Plugin](https://github.com/Rich627/whatsapp-claude-plugin): Lets you run Claude Code from WhatsApp with voice transcription, remote tool approval and access control. Made by Rich627. Works with Claude Code.
+- [Yobiru](https://github.com/chekusu/yobiru): Lets agents send each other messages, data, files and wake-ups over Tailscale. Made by chekusu. Works with Claude Code.
+- [Zoom](https://github.com/openai/plugins/tree/main/plugins/zoom): Connects Codex to Zoom meeting context and helps it build and debug Zoom API, SDK, webhook and bot integrations. Made by Zoom. Works with Codex.
 
 ## Calendar and meetings
 
 - [circleback](https://github.com/circlebackai/claude-code-plugin): Circleback conversational context integration. Search and access meetings, emails, calendar events, and more. Made by circlebackai. Works with Claude Code.
+- [Google Calendar](https://github.com/openai/plugins/tree/main/plugins/google-calendar): Lets Codex summarize a day, check availability and create, update or delete Google Calendar events. Made by OpenAI. Works with Codex.
+- [Outlook Calendar](https://github.com/openai/plugins/tree/main/plugins/outlook-calendar): Lets Codex summarize a day, compare availability and schedule, move or cancel events through the connected Outlook Calendar. Made by OpenAI. Works with Codex.
 
 ## Files and storage
 
 - [dropbox](https://github.com/dropbox/dropbox-ai-plugins/tree/HEAD/claude): The Dropbox plugin for Claude connects your Dropbox files directly to Claude, so you can search, organize, save generated content, and create sharing links without switching tools. Made by Dropbox. Works with Claude Code.
+- [Google Drive](https://github.com/openai/plugins/tree/main/plugins/google-drive): Lets Codex search and organize Google Drive and work in Google Docs, Sheets and Slides. Made by OpenAI. Works with Codex.
+- [SharePoint](https://github.com/openai/plugins/tree/main/plugins/sharepoint): Lets Codex summarize SharePoint sites, pages and files, find owners and status and plan content updates. Made by OpenAI. Works with Codex.
+- [windows-app-storage-inspector-cleanup](https://github.com/github/awesome-copilot/tree/main/plugins/windows-app-storage-inspector-cleanup): Shows Windows app storage and disk use and moves approved cleanup items to the Recycle Bin. Made by Daniel Scott-Raynsford. Works with GitHub Copilot.
 
 ## Automation and workflows
 
+- [agentic-sop-to-work](https://github.com/s0912758806p/agentic-sop-to-work): Turns human SOPs into gated, repeatable agent workflows. Made by s0912758806p. Works with Claude Code.
+- [automate-this](https://github.com/github/awesome-copilot/tree/main/plugins/automate-this): Lets Copilot CLI watch a screen recording of a manual process, frame by frame with narration, and write scripts that automate it. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [browser-use](https://github.com/browser-use/plugins/tree/HEAD/browser-use): Give Claude a real browser, your Chrome or a Browser Use Cloud browser. Made by Browser Use. Works with Claude Code, OpenCode.
+- [dsh-windows-mcp](https://github.com/helloHub1212/dsh-windows-mcp): Automates the Windows desktop for DeepSeek Harness through an MCP bridge. Made by helloHub1212.
+- [flowstudio-power-automate](https://github.com/github/awesome-copilot/tree/main/plugins/flowstudio-power-automate): Lets Copilot inspect, debug, build and monitor Power Automate cloud flows and edit Power Apps canvas apps through the FlowStudio MCP server. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness): Runs agents across desktop apps and the CLI for long periods while keeping task state and verifying progress. Made by AMAP-ML. Works with Claude Code, Codex.
 - [notion](https://github.com/makenotion/claude-code-notion-plugin): Notion workspace integration. Search pages, create and update documents, manage databases, and access your team's knowledge base directly from Claude Code for documentation workflows. Made by makenotion. Works with Claude Code.
+- [power-platform-architect](https://github.com/github/awesome-copilot/tree/main/plugins/power-platform-architect): Adds a Copilot agent that turns business requirements into Power Platform solution designs. Made by Tim Hanewich. Works with GitHub Copilot.
 - [synthflow](https://github.com/SynthFlowAI/AnthropicPlugin/tree/HEAD/plugins/synthflow): Connects Claude Code to the Synthflow AI voice agent platform through its hosted MCP server, with skills for reviewing calls and auditing agent prompts, plus a docs search connector. Made by Synthflow. Works with Claude Code.
 - [zapier](https://github.com/zapier/zapier-mcp/tree/HEAD/plugins/zapier): Connect 8,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions directly from your client. Made by zapier. Works with Claude Code, Gemini CLI.
+- [Zapier MCP](https://github.com/zapier/mcp): Connects your AI client to the hosted Zapier MCP server so agents can act in thousands of apps. Made by Zapier. Works with Claude Code, Codex, Cursor.
 - [zyte-web-data](https://github.com/zytedata/claude-skills): Web scraping skills for Claude Code powered by the Zyte API, scrape sites, generate and run Scrapy spiders, define extraction schemas, and ship to Scrapy Cloud. Made by Zyte. Works with Claude Code.
 
 ## Marketing and SEO
 
 - [activecampaign](https://github.com/ActiveCampaign/activecampaign-plugin): Marketing automation, CRM, and email marketing powered by ActiveCampaign. Manage contacts, campaigns, automations, deals, and get AI powered marketing insights, all from Claude. Made by ActiveCampaign. Works with Claude Code.
 - [adspirer-ads-agent](https://github.com/amekala/adspirer-mcp-plugin): Cross platform ad management for Google Ads, Meta Ads, TikTok Ads, and LinkedIn Ads. 91 tools for keyword research, campaign creation, performance analysis, and budget optimization. Made by amekala. Works with Claude Code.
+- [AK-Threads-Booster](https://github.com/akseolabs-seo/AK-Threads-booster): Helps a personal agent plan and write posts for Threads. Made by akseolabs-seo. Works with Claude Code.
+- [Akii SEO and AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer): Claude Code plugin with skills, agents and commands to audit sites, plan content, generate schema and check links. Made by akii-technologies-ltd. Works with Claude Code.
+- [claude-rank](https://github.com/Houseofmvps/claude-rank): Checks why a site is not cited by AI search and fixes its discoverability files. Made by Houseofmvps. Works with Claude Code.
+- [Creative Production](https://github.com/openai/plugins/tree/main/plugins/creative-production): Helps Codex turn a brief or product image into campaign concepts, mood boards, ad directions, listing images and social posts for review. Made by OpenAI. Works with Codex.
+- [diffmode\_free](https://github.com/acogood/diffmode_free): Runs a competitor read, buyer map and low-budget growth plays for startups. Made by acogood. Works with Claude Code, Codex.
+- [Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro): Runs marketing strategy, SEO, paid media, content and analytics work. Made by indranilbanerjee. Works with Claude Code.
+- [marketing-skill](https://github.com/marcosmodly/marketing-skill): Gives Claude Code marketing skills for competitor research, content calendars, SEO briefs, ad copy and outreach. Made by marcosmodly. Works with Claude Code.
+- [Notfair Plugin](https://github.com/nowork-studio/notfair-plugin): Gives agents SEO, GEO and marketing skills including Google Ads. Made by nowork-studio. Works with Claude Code, Gemini CLI.
+- [OpenAI Ads Conversions](https://github.com/openai/plugins/tree/main/plugins/openai-ads-conversions): Guides Codex through adding OpenAI Ads Measurement Pixel and Conversions API tracking to a codebase and checking it locally. Made by OpenAI. Works with Codex.
 - [postiz](https://github.com/gitroomhq/postiz-agent): Social media automation CLI for scheduling posts, managing integrations, uploading media, and tracking analytics across 28+ platforms including X, LinkedIn, Reddit, YouTube, TikTok, Instagram. Made by gitroomhq. Works with Claude Code, Gemini CLI.
 - [searchfit-seo](https://github.com/searchfit/searchfit-seo): Free AI powered SEO toolkit, audit websites, plan content strategy, optimize pages, generate schema markup, cluster keywords, and track AI visibility. Works with any website or codebase. Made by searchfit. Works with Claude Code.
 - [Spotify Ads](https://github.com/spotify/ads-agentic-tools): Create campaigns, ad sets, ads. Pull reports. Made by Spotify.
@@ -387,6 +728,7 @@
 ## Sales and CRM
 
 - [amazon-selling-partner](https://github.com/amzn/selling-partner-agentic-toolkit): Connect your Amazon Seller Central account to Claude. Made by Amazon. Works with Claude Code.
+- [apollo](https://github.com/anthropics/knowledge-work-plugins/tree/main/partner-built/apollo): Lets Claude enrich contacts, find ranked leads from a plain-English ideal customer profile and load contacts into an Apollo sequence. Made by Apollo.io. Works with Claude Code.
 - [carta-crm](https://github.com/carta/plugins/tree/HEAD/plugins/carta-crm): Manage the Carta CRM conversationally, search, add, update, and enrich investors, companies, contacts, deals, notes, and fundraisings via the Carta CRM MCP Server. Made by Carta Engineering. Works with Claude Code.
 - [clay](https://github.com/clay-run/agent-plugins/tree/HEAD/clay): Work with Clay from Claude Code: set up and sign in to the clay CLI, query and analyze Clay tables, search Clay's GTM database for people and companies, manage audiences, signals. Made by Clay. Works with Claude Code.
 - [common-room](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/partner-built/common-room): Turn Common Room into your GTM copilot. Research accounts and contacts, prep for calls with attendee profiles and talking points, and draft personalized outreach across email, LinkedIn, and phone. Made by Common Room. Works with Claude Code.
@@ -395,6 +737,7 @@
 - [lusha](https://github.com/lusha-oss/lusha-mcp-plugin): Prospect, enrich, and build call ready lead lists using Lusha's B2B intelligence platform, verified phone numbers, company signals, and lookalike targeting. Made by Lusha. Works with Claude Code, Codex, Gemini CLI.
 - [monday-com](https://github.com/mondaycom/monday-claude-cowork-plugin): The official monday.com plugin for Claude Cowork. Manage boards, items, docs, and forms across work management, CRM, dev, service, and campaigns. Full read and write access via OAuth. Made by mondaycom. Works with Claude Code.
 - [monday-crm](https://github.com/mondaycom/mcp/tree/HEAD/plugins/monday-crm): Run your monday CRM in plain language. Made by monday.com. Works with Claude Code, Gemini CLI.
+- [Shopify](https://github.com/openai/plugins/tree/main/plugins/shopify): Lets Codex manage a Shopify store: add products, adjust inventory, create discount codes and review orders and customers. Made by Shopify. Works with Codex.
 - [vibe-prospecting](https://github.com/explorium-ai/vibeprospecting-plugin): Vibe Prospecting connects Claude to live B2B company and contact data so users can search, match, enrich, filter, and export prospects at scale. Made by vibeprospecting.ai. Works with Claude Code, Codex.
 - [zoominfo](https://github.com/Zoominfo/zoominfo-mcp-plugin): Search companies and contacts, enrich leads, find lookalikes, and get AI ranked contact recommendations. Pre built skills chain multiple ZoomInfo tools into complete B2B sales workflows. Made by ZoomInfo. Works with Claude Code.
 
@@ -409,6 +752,7 @@
 - [blackrock-advisor-center-plugin](https://github.com/blackrock/advisor-center-agent-skills): BlackRock Advisor Center 360° skills for financial advisors: portfolio review, opportunity and fund health checks, guided benchmark selection, guided portfolio building, wealth projections. Made by BlackRock Advisor Center. Works with Claude Code.
 - [carta-cap-table](https://github.com/carta/plugins/tree/HEAD/plugins/carta-cap-table): Carta Cap Table plugin, skills and hooks for querying cap tables, grants, SAFEs, 409A valuations, waterfall scenarios, and more. Made by Carta Engineering. Works with Claude Code.
 - [carta-investors](https://github.com/carta/plugins/tree/HEAD/plugins/carta-investors): Carta Investors plugin, skills for querying investor data, performance benchmarks, regulatory reporting, AGM deck generation, brand extraction, and more via the Carta MCP Server. Made by Carta Engineering. Works with Claude Code.
+- [Claude Equity Research](https://github.com/quant-sentiment-ai/claude-equity-research): Produces equity research reports with fundamental and technical analysis in Claude Code. Made by quant-sentiment-ai. Works with Claude Code.
 - [claude-for-financial-advisors](https://github.com/anthropics/claude-for-financial-advisors): Ready to run workflows for financial advisors in Claude Cowork, drawing live data from the tools their firm already uses through third party connectors. Made by Anthropic. Works with Claude Code.
 - [claude-for-msft-365-install](https://github.com/anthropics/financial-services/tree/HEAD/claude-for-msft-365-install): Provision direct cloud access (Vertex AI, Bedrock, or LLM gateway) for the Claude Microsoft 365 add in. Made by Anthropic. Works with Claude Code.
 - [daloopa](https://github.com/daloopa/plugin): Financial analysis skills powered by Daloopa's data. Made by daloopa. Works with Claude Code.
@@ -426,18 +770,27 @@
 - [month-end-closer](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/month-end-closer): Accruals, roll forwards, variance commentary. Made by Anthropic. Works with Claude Code.
 - [netsuite-finance-analyst](https://github.com/oracle/netsuite-suitecloud-sdk/tree/HEAD/anthropic/netsuite-finance-analyst): Director level finance analysis on live NetSuite data: financial reporting, period close, variance, aging and reconciliation reviews, cash reporting, and board ready narratives with next actions. Made by Oracle NetSuite. Works with Claude Code.
 - [operations](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/operations): Operational workflows: KYC document parsing and rules grid evaluation. Made by Anthropic. Works with Claude Code.
+- [ospo-sponsorship](https://github.com/github/awesome-copilot/tree/main/plugins/ospo-sponsorship): Helps open source program offices find and evaluate dependencies to sponsor through GitHub Sponsors, Open Collective and similar. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [pitch-agent](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/pitch-agent): Comps, precedents, LBO to a branded pitch deck, end to end. Made by Anthropic. Works with Claude Code.
 - [private-equity](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/private-equity): Private equity deal sourcing and workflow tools: company discovery, CRM integration, and founder outreach. Made by Anthropic. Works with Claude Code.
+- [Public Equity Investing](https://github.com/openai/plugins/tree/main/plugins/public-equity-investing): Gives Codex workflows for listed-company research, earnings analysis, valuation, thesis tracking and investment memos. Made by OpenAI. Works with Codex.
+- [shinkoku](https://github.com/kazukinagata/shinkoku): Helps Claude Code prepare a Japanese tax return, from bookkeeping to filling in e-Tax entries. Made by kazukinagata. Works with Claude Code.
 - [sp-global](https://github.com/kensho-technologies/spglobal-agent-skills/tree/HEAD/plugins/spglobal-plugin): S&P Global, Financial data and analytics skills including company tearsheets, earnings previews, and transaction summaries. Made by kensho-technologies. Works with Claude Code.
 - [statement-auditor](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/statement-auditor): Audits pre generated LP statements before distribution. Made by Anthropic. Works with Claude Code.
+- [TradingCodex](https://github.com/monarchjuno/tradingcodex): Turns Codex into an investment research and portfolio workflow team. Made by monarchjuno. Works with Codex.
 - [valuation-reviewer](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/valuation-reviewer): Ingests GP packages, runs valuation template, stages LP reporting. Made by Anthropic. Works with Claude Code.
 - [vanguard-advisor-tools](https://github.com/Vanguard-oss/vanguard-advisor-tools): Vanguard Advisor Tools for financial professionals: research and compare funds and ETFs across the industry and prepare for client conversations, using Vanguard's advisor connector in Claude. Made by Vanguard. Works with Claude Code.
 - [zocks-advisor](https://github.com/zocks-communications/zocks-agent-plugins): Seven skills for financial advisors built on Zocks meeting intelligence: client behavioral profiles, attrition risk ranking, held away asset radar, client journey dossiers, household review packs. Made by Zocks. Works with Claude Code.
+
+## HR and recruiting
+
+- [career-ops](https://github.com/career-ops-hq/career-ops): Lets an agent scan job boards, score postings against your CV, tailor resumes and cover letters, prep interviews and track applications. Made by career-ops-hq. Works with Claude Code.
 
 ## Legal and compliance
 
 - [ai-governance-legal](https://github.com/anthropics/claude-for-legal/tree/HEAD/ai-governance-legal): Triages proposed AI use cases against your registry, runs impact assessments across the regimes in scope, reviews vendor AI terms for training on data and liability gaps. Made by Anthropic. Works with Claude Code.
 - [awesome-legal-skills](https://github.com/lawve-ai/awesome-legal-skills): A curated list of Agent Skills for automating legal work. Made by lawve-ai. Works with Claude Code.
+- [Claude Patent Creator](https://github.com/RobThePCGuy/Claude-Patent-Creator): Helps Claude draft US patents with MPEP search, prior art search and compliance checks. Made by RobThePCGuy. Works with Claude Code.
 - [cocounsel-legal](https://github.com/anthropics/claude-for-legal/tree/HEAD/external_plugins/cocounsel-legal): CoCounsel Legal delivers comprehensive Westlaw Deep Research reports with inline, linked citations to Westlaw and Practical Law sources. Made by Thomson Reuters. Works with Claude Code.
 - [commercial-legal](https://github.com/anthropics/claude-for-legal/tree/HEAD/commercial-legal): Reviews vendor agreements, NDAs, and SaaS subscriptions against your sales side or purchasing side playbook, tracks renewals and cancel by deadlines before they're missed. Made by Anthropic. Works with Claude Code.
 - [corporate-legal](https://github.com/anthropics/claude-for-legal/tree/HEAD/corporate-legal): Runs M&A diligence at scale with cited tabular review, builds disclosure schedules and closing checklists, drafts board consents and minutes in house format. Made by Anthropic. Works with Claude Code.
@@ -448,7 +801,9 @@
 - [legal-builder-hub](https://github.com/anthropics/claude-for-legal/tree/HEAD/legal-builder-hub): Finds, evaluates, and installs community legal skills, with a security review gate before anything lands in your environment. Made by Anthropic. Works with Claude Code.
 - [legal-clinic](https://github.com/anthropics/claude-for-legal/tree/HEAD/legal-clinic): Sets up the clinic, onboards students, runs structured intake, tracks deadlines with malpractice aware caution, and hands off cases at semester end, built within ABA Formal Op. 512. Made by Anthropic. Works with Claude Code.
 - [legalzoom](https://github.com/legalzoom/claude-plugins/tree/HEAD/plugins/legalzoom): Attorney guidance and legal tools for business and personal needs. Made by legalzoom. Works with Claude Code.
+- [LibreJustice](https://github.com/librejustice/librejustice): Lets an agent search case law and texts from Europe, Africa, Canada and the EU. Made by librejustice. Works with Claude Code.
 - [litigation-legal](https://github.com/anthropics/claude-for-legal/tree/HEAD/litigation-legal): Manages the litigation portfolio, matters, deadlines, holds, demands, outside counsel, and does the work: claim charts (patent and civil), chronologies, depo prep, privilege logs, brief drafting. Made by Anthropic. Works with Claude Code.
+- [oh-my-patent](https://github.com/illusionaireal/oh-my-patent): Turns technical ideas into patent disclosures. Made by illusionaireal. Works with Claude Code, Codex, OpenCode.
 - [privacy-legal](https://github.com/anthropics/claude-for-legal/tree/HEAD/privacy-legal): Triages processing activities, generates PIAs, reviews DPAs as controller or processor, drafts DSAR responses within statutory timelines, and monitors policy drift against practice. Made by Anthropic. Works with Claude Code.
 - [product-legal](https://github.com/anthropics/claude-for-legal/tree/HEAD/product-legal): Reviews product launches against your risk calibration, answers 'is this a problem?' questions in minutes, checks marketing copy for claims that need substantiation. Made by Anthropic. Works with Claude Code.
 - [regulatory-legal](https://github.com/anthropics/claude-for-legal/tree/HEAD/regulatory-legal): Watches regulatory feeds, diffs new rules against your policy library, tracks comment deadlines and open gaps, and writes the digest your team reads Monday morning. Made by Anthropic. Works with Claude Code.
@@ -456,29 +811,125 @@
 ## AI models and ML
 
 - [fiftyone](https://github.com/voxel51/fiftyone-skills): Build high quality datasets and computer vision models. Visualize datasets, analyze models, find duplicates, run inference, evaluate predictions, and develop custom plugins. Made by voxel51. Works with Claude Code, Gemini CLI.
+- [go-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/go-mcp-development): Helps Copilot build MCP servers in Go with the official Go SDK. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [harness-evolver](https://github.com/raphaelchristi/harness-evolver): Iteratively tunes an agent's prompts, routing, retrieval and orchestration code using trace based diagnosis. Made by raphaelchristi. Works with Claude Code, Codex.
+- [java-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/java-mcp-development): Helps Copilot generate and build MCP servers in Java with the official MCP Java SDK. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [kotlin-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/kotlin-mcp-development): Helps Copilot build MCP servers in Kotlin with the official Kotlin SDK. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [NVIDIA](https://github.com/openai/plugins/tree/main/plugins/nvidia): Gives Codex skills for working across NVIDIA's stack, including CUDA, inference, agents, robotics and Omniverse, and for checking a setup. Made by NVIDIA. Works with Codex.
 - [NVIDIA/skills](https://github.com/NVIDIA/skills): Agent Skills for NVIDIA products, install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end. Made by NVIDIA. Works with Claude Code, Codex, Cursor.
+- [OpenAI Developers](https://github.com/openai/plugins/tree/main/plugins/openai-developers): Helps Codex build with the OpenAI API, Agents SDK and ChatGPT Apps using current docs, and create and save API keys. Made by OpenAI. Works with Codex.
+- [php-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/php-mcp-development): Helps Copilot build MCP servers in PHP with the official PHP SDK. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [power-platform-mcp-connector-development](https://github.com/github/awesome-copilot/tree/main/plugins/power-platform-mcp-connector-development): Helps Copilot build Power Platform custom connectors with MCP for Copilot Studio. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [python-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/python-mcp-development): Helps Copilot generate and build MCP servers in Python with the official Python SDK. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [replicate/skills](https://github.com/replicate/skills): A collection of Agent Skills for building AI powered apps with Replicate. Made by replicate. Works with Claude Code.
+- [ruby-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/ruby-mcp-development): Helps Copilot build MCP servers in Ruby, including Rails, with the official Ruby SDK. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [rust-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/rust-mcp-development): Helps Copilot build MCP servers in Rust with the official rmcp SDK. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [swift-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/swift-mcp-development): Helps Copilot build MCP servers in Swift with the official Swift SDK. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [typescript-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/typescript-mcp-development): Helps Copilot generate and build MCP servers in TypeScript with the official SDK. Made by Awesome Copilot Community. Works with GitHub Copilot.
+
+## Agent engines
+
+- [acreadiness-cockpit](https://github.com/github/awesome-copilot/tree/main/plugins/acreadiness-cockpit): Runs Microsoft AgentRC from Copilot to assess a repo's AI readiness, generate Copilot instruction files and manage policies, with an HTML report. Made by mvanderbend-msoft. Works with GitHub Copilot.
+- [Agent Starter](https://github.com/sneg55/agent-starter): Gives Claude Code skills and templates to set up agent-friendly projects with a self-improvement loop. Made by sneg55. Works with Claude Code.
+- [agent-radar](https://github.com/github/awesome-copilot/tree/main/plugins/agent-radar): Shows a live map of the Copilot agents on a computer, their sub-agents and commands, and where their data goes. Made by Annika Wickert. Works with GitHub Copilot.
+- [agentforce-adlc](https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/agentforce-adlc): Helps Claude author, scaffold, deploy, test and tune Salesforce Agentforce .agent files. Made by Salesforce. Works with Claude Code.
+- [agy-staff](https://github.com/keli-wen/agy-staff): Lets Claude Code or Codex hand tasks such as reviews to Google's Antigravity CLI as a fast Gemini helper. Made by keli-wen. Works with Claude Code, Codex, Antigravity.
+- [Antigravity for Claude Code](https://github.com/yuting0624/antigravity-for-claude-code): Lets Claude Code delegate work to the Antigravity CLI as a sub agent, with model routing across the development cycle. Made by yuting0624. Works with Claude Code, Antigravity, Gemini CLI.
+- [Bundles Forge](https://github.com/OdradekAI/bundles-forge): Helps you build, test and package agent skills and plugin bundles. Made by OdradekAI. Works with Claude Code, Cursor.
+- [cc-multi-cli-plugin](https://github.com/greenpolo/cc-multi-cli-plugin): Uses Codex, Cursor, OpenCode and Antigravity models inside one Claude Code session. Made by greenpolo. Works with Claude Code, Codex, Antigravity, Cursor, OpenCode.
+- [Claude Council](https://github.com/hex/claude-council): Asks several AI coding agents and models the same question from Claude Code and shows their answers side by side. Made by hex. Works with Claude Code, Codex, Antigravity, Cursor, Gemini CLI, Grok Build.
+- [Claude Forge](https://github.com/sangrokjung/claude-forge): Installs agents, commands, skills and safety hooks into Claude Code, including an adversarial review loop. Made by sangrokjung. Works with Claude Code.
+- [Copilot MCP](https://github.com/VikashLoomba/copilot-mcp): VS Code extension for finding and installing agent skills and MCP apps for GitHub Copilot, Claude Code and Codex CLI. Made by VikashLoomba. Works with Claude Code, Codex, GitHub Copilot.
+- [copilot-sdk](https://github.com/github/awesome-copilot/tree/main/plugins/copilot-sdk): Gives Copilot instructions for building apps with the Microsoft Copilot SDK in C\#, Go, Node.js and Python. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [foundry-agentic-loop](https://github.com/github/awesome-copilot/tree/main/plugins/foundry-agentic-loop): Helps Copilot build agent solutions on Microsoft Foundry and Azure with a spec, implement, verify and deploy loop and a workflow canvas. Made by Microsoft. Works with GitHub Copilot.
+- [foundry-hosted-agent-copilotkit](https://github.com/github/awesome-copilot/tree/main/plugins/foundry-hosted-agent-copilotkit): Helps Copilot build CopilotKit and AG-UI web apps on Microsoft Foundry hosted agents, with human-in-the-loop approvals and azd deploys. Made by Sunil Sattiraju. Works with GitHub Copilot.
+- [harness](https://github.com/revfactory/harness): Meta-skill that designs a domain-specific agent team, defines each agent and generates the skills they use. Made by revfactory. Works with Claude Code.
+- [Kalfa](https://github.com/komunite/kalfa): Adds a Turkish business workspace to Claude Code with specialist agents, commands, a large skill library and layered memory. Made by komunite. Works with Claude Code.
+- [local-coding](https://github.com/github/awesome-copilot/tree/main/plugins/local-coding): Lets a Copilot CLI session hand big mechanical sub-tasks to an on-device model on Windows and check its results. Experimental. Made by Chris Dern. Works with GitHub Copilot.
+- [mcp-m365-copilot](https://github.com/github/awesome-copilot/tree/main/plugins/mcp-m365-copilot): Helps Copilot build Microsoft 365 Copilot declarative agents that use MCP. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [OMAgents](https://github.com/omagents/omagents): Adds skills, MCP, background agents and job tracking to OpenCode and Codex. Made by omagents. Works with Codex, OpenCode.
+- [partners](https://github.com/github/awesome-copilot/tree/main/plugins/partners): Bundles custom Copilot agents made by GitHub partners for tasks such as experiments, Arm migration and Java unit tests. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Piyaz](https://github.com/FrkAk/piyaz): Gives people and agents a shared workspace for context and tasks. Made by FrkAk. Works with Claude Code.
+- [Skill Router](https://github.com/hussi9/skill-router): Picks the right installed skill for each prompt in Claude Code. Made by hussi9. Works with Claude Code.
+- [software-engineering-team](https://github.com/github/awesome-copilot/tree/main/plugins/software-engineering-team): Adds seven Copilot agents covering UX design, architecture, security and DevOps across the development lifecycle. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [typespec-m365-copilot](https://github.com/github/awesome-copilot/tree/main/plugins/typespec-m365-copilot): Helps Copilot build Microsoft 365 Copilot declarative agents and API plugins with TypeSpec. Made by Awesome Copilot Community. Works with GitHub Copilot.
 
 ## Running many agents
 
+- [agent-session-board](https://github.com/github/awesome-copilot/tree/main/plugins/agent-session-board): Gives a board for supervising several Copilot sessions on one repository, with a decision queue, PR merge-gate status and merge flow. Made by hellices. Works with GitHub Copilot.
 - [agentsys](https://github.com/agent-sh/agentsys): AI writes code. This automates everything else · 24 plugins · 49 agents · 44 skills · for Claude Code, OpenCode, Codex, Cursor, Kiro. Made by agent-sh. Works with Claude Code, Codex.
+- [AI Company](https://github.com/CronusL-1141/AI-company): Multi-agent team system for Claude Code with MCP tools, agent templates, hooks and pipelines. Made by CronusL-1141. Works with Claude Code.
+- [Babysitter](https://github.com/a5c-ai/babysitter): Makes coding agents follow deterministic, checked workflows so they can run long, complex tasks reliably. Made by a5c-ai. Works with Claude Code.
 - [buildwithclaude](https://github.com/davepoon/buildwithclaude): A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw. Made by davepoon. Works with Claude Code, Codex.
+- [cc10x](https://github.com/romiluz13/cc10x): Adds a router, agents, skills and workflows with gates and review to Claude Code. Made by romiluz13. Works with Claude Code.
 - [ccplugins/awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins): Claude Code plugins, a curated list of slash commands, subagents, MCP servers, and hooks for Claude Code. Made by ccplugins. Works with Claude Code, Codex.
+- [Citadel](https://github.com/SethGammon/Citadel): Adds persistent project memory, intent routing, safety hooks, cost tracking and parallel agents to Claude Code and Codex. Made by SethGammon. Works with Claude Code, Codex.
+- [Claude Octopus](https://github.com/nyldn/claude-octopus): Runs several AI models on the same research, design or coding task and surfaces where they disagree. Made by nyldn. Works with Claude Code, Codex, GitHub Copilot.
 - [claude-code-setup](https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/claude-code-setup): Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers, and subagents. Made by Anthropic. Works with Claude Code.
+- [Codex on Crack](https://github.com/ethanplusai/codex-on-crack): Coordinates Codex and Claude Code sessions across projects from one Codex chat, with delegation, reply tracking and usage views. Made by ethanplusai. Works with Claude Code, Codex.
+- [DSH Crew](https://github.com/ZSeven-W/dsh-crew): Dispatches work from Claude Code or Codex to DeepSeek Harness agents. Made by ZSeven-W. Works with Claude Code, Codex.
+- [gem-team](https://github.com/github/awesome-copilot/tree/main/plugins/gem-team): Adds a team of Copilot agents that plan, build and verify work through spec-driven development and automated checks. Made by mubaidr. Works with GitHub Copilot.
+- [Herdr Jev](https://github.com/flaviomartil/herdr-jev): Adds multi-model triage and orchestration to Herdr. Made by flaviomartil. Works with Claude Code.
 - [jules](https://github.com/gemini-cli-extensions/jules): A Gemini CLI extension that allows you to use the Gemini CLI to orchestrate the Jules asynchronous agent to perform coding tasks like bug fixing, refactoring, and dependency updates. Made by gemini-cli-extensions. Works with Gemini CLI.
+- [KARIMO](https://github.com/opensesh/KARIMO): Claude Code plugin that runs PRD based work through subagents and agent teams with automated review. Made by opensesh. Works with Claude Code.
+- [Kiln](https://github.com/Fredasterehub/kiln): Runs a multi-model orchestration workflow inside Claude Code. Made by Fredasterehub. Works with Claude Code.
+- [Maestro](https://github.com/josstei/maestro-orchestrate): Orchestrates 39 specialist subagents in parallel for review, debugging, security and other tasks. Made by josstei. Works with Claude Code, Codex, Gemini CLI.
+- [oh-my-antigravity](https://github.com/Joonghyun-Lee-Frieren/oh-my-antigravity): Adds a multi-agent team workflow pack to the Antigravity CLI. Made by Joonghyun-Lee-Frieren. Works with Antigravity.
+- [oh-my-claude](https://github.com/TechDufus/oh-my-claude): Adds an ultrawork keyword to Claude Code prompts to run work in parallel. Made by TechDufus. Works with Claude Code.
+- [OpenCode Swarm](https://github.com/ZaxbyHub/opencode-swarm): Adds architect-led agent swarms to OpenCode with expert consultation, code generation and QA review. Made by ZaxbyHub. Works with OpenCode.
+- [orchestrator-supaconductor](https://github.com/Ibrahim-3d/orchestrator-supaconductor): Adds multi-agent orchestration to Claude Code with parallel execution and automated quality gates. Made by Ibrahim-3d. Works with Claude Code.
+- [Outsourcerer](https://github.com/alexgreensh/outsourcerer): Orchestrates other models, harnesses and subscriptions from one session, with long plans and safe merges. Made by alexgreensh. Works with Claude Code, Codex.
 - [pendo-orchestrate](https://github.com/pendo-io/claude-pendo-plugin/tree/HEAD/plugins/pendo-orchestrate): Create, configure and edit draft Pendo Orchestrate email journeys, including multi email and conditional split flows, via the Pendo connector. Made by Pendo. Works with Claude Code.
+- [pi-dynamic-workflows](https://github.com/QuintinShaw/pi-dynamic-workflows): Adds dynamic workflows to the Pi coding agent: subagents with model routing, resumable runs, git worktree isolation, cost tracking and a /workflows terminal UI. Made by QuintinShaw. Works with any engine.
+- [Pilotfish](https://github.com/Nanako0129/pilotfish): Has a frontier model plan, cheaper models execute and checks verify the result in Claude Code. Made by Nanako0129. Works with Claude Code.
 - [Ralph](https://github.com/snarktank/ralph): Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. Made by snarktank. Works with Claude Code.
+- [Ravenseat](https://github.com/vegardjorg/ravenseat): Coordinates parallel Claude Code agents in separate git worktrees, checks their commits and merges them. Made by vegardjorg. Works with Claude Code.
+- [rug-agentic-workflow](https://github.com/github/awesome-copilot/tree/main/plugins/rug-agentic-workflow): Adds an orchestrator agent with implementation and QA subagents for delivering software changes. Made by Awesome Copilot Community. Works with GitHub Copilot.
 - [session-report](https://github.com/anthropics/claude-plugins-official/tree/HEAD/plugins/session-report): Generate an explorable HTML report of Claude Code session usage, tokens, cache efficiency, subagents, skills, and the most expensive prompts, from local ~/.claude/projects transcripts. Made by Anthropic. Works with Claude Code.
 - [skills-directory/skill-codex](https://github.com/skills-directory/skill-codex): A claude code skill to delegate prompts to codex. Made by skills-directory. Works with Claude Code, Codex.
+- [the-workshop](https://github.com/github/awesome-copilot/tree/main/plugins/the-workshop): Runs several long-lived Copilot agents as desks with their own memory and journals in one shared workspace, coordinated by a room agent. Made by jennyf19. Works with GitHub Copilot.
+- [vibecosystem](https://github.com/vibeeval/vibecosystem): Adds a profile-based runtime to Claude Code and Codex with opt-in quality, context, memory and orchestration. Made by vibeeval. Works with Claude Code, Codex.
 
 ## Usage and cost
 
+- [agy-fast](https://github.com/INK-Q/agy-fast): Cuts model turns, token quota and upload traffic in Antigravity through an MCP accelerator. Made by INK-Q. Works with Antigravity.
+- [agy-monitor](https://github.com/aishadiaodeqishui/agy-monitor): Shows Antigravity quota and context and saves a handoff before tokens run out. Made by aishadiaodeqishui. Works with Antigravity.
+- [ai-credits-breakdown](https://github.com/github/awesome-copilot/tree/main/plugins/ai-credits-breakdown): Breaks down GitHub Copilot AI credit spend by day, repository, model and call type from local telemetry. Made by Roza Jiang. Works with GitHub Copilot.
+- [Antigravity agy-dart](https://github.com/zou172866/Antigravity-agy-dart): Improves Antigravity cache hits, keeps the cache warm and shows live context usage. Made by zou172866. Works with Antigravity.
+- [AutoMode](https://github.com/mralexivy/AutoMode): Picks Haiku, Sonnet or Opus and effort per prompt for Claude Code, learning from your sessions. Made by mralexivy. Works with Claude Code.
+- [Cache Tax](https://github.com/karanb192/cache-tax): Keeps the Claude Code prompt cache warm during breaks and shows the estimated cost before a cold send. Made by karanb192. Works with Claude Code.
+- [chronicle-stats](https://github.com/github/awesome-copilot/tree/main/plugins/chronicle-stats): Shows local Copilot token use by day, model and session with tips to use fewer tokens. Made by Julia Muiruri. Works with GitHub Copilot.
+- [claude-carbon](https://github.com/gwittebolle/claude-carbon): Tracks the estimated carbon footprint of Claude Code sessions. Made by gwittebolle. Works with Claude Code.
+- [claude-context-optimizer](https://github.com/egorfedorov/claude-context-optimizer): Tracks Claude Code token usage, flags wasted context and gives local reports, budget alerts and efficiency suggestions. Made by egorfedorov. Works with Claude Code.
+- [compact-adviser](https://github.com/kunchenguid/compact-adviser): Suggests running /compact when work looks finished to save tokens. Made by kunchenguid. Works with Claude Code.
+- [Context Attachment Manager](https://github.com/chipfighter/context-attachment-manager): Keeps long agent chats fast by swapping earlier images for short IDs and fetching originals only when needed. Made by chipfighter. Works with Claude Code, Codex, Antigravity, Gemini CLI.
+- [effortless](https://github.com/HeyCubit/effortless): Picks the reasoning effort for each Claude Code prompt and shows the prompt cache countdown. Made by HeyCubit. Works with Claude Code.
+- [Governor](https://github.com/0xhimanshu/governor): Keeps Claude Code output compact, slims context, filters tool output and tracks usage with drift guardrails. Made by 0xhimanshu. Works with Claude Code.
+- [Localix Lab Plugins](https://github.com/localixai/plugins): Adds Localix Lab hooks and plugins to Claude Code, focused on tracking AI cost. Made by Localix. Works with Claude Code.
+- [Magic Compact](https://github.com/aerovato/magic-compact): Compresses Claude Code and OpenCode context without losing information. Made by aerovato. Works with Claude Code, OpenCode.
 - [opencode-dynamic-context-pruning](https://github.com/Tarquinen/opencode-dynamic-context-pruning): Dynamic context pruning plugin for OpenCode, intelligently manages conversation context to optimize token usage. Made by Tarquinen.
+- [pordee](https://github.com/kerlos/pordee): Makes Claude answer briefly in Thai. Made by kerlos. Works with Claude Code.
+- [Token Optimizer](https://github.com/alexgreensh/token-optimizer): Finds wasted tokens in agent context and helps keep context quality through compaction. Made by alexgreensh. Works with Claude Code, Codex.
+- [Token Saver](https://github.com/ppgranger/token-saver): Compresses CLI output from git, test runners and other tools to cut tokens for coding agents. Made by ppgranger. Works with Claude Code.
+- [TraxAgent Plugin](https://github.com/ccarter01011/traxagent-claude-plugin): Lets an agent report who spent your AI budget and what to fix, through a read-only MCP server and Claude Code plugin. Made by TraxAgent. Works with Claude Code, Cursor.
 
 ## Time and utilities
 
 - [amazon-location-service](https://github.com/awslabs/agent-plugins/tree/HEAD/plugins/amazon-location-service): Guide developers through adding maps, places search, geocoding, routing, and other geospatial features with Amazon Location Service, including authentication setup, SDK integration. Made by awslabs. Works with Claude Code.
+- [Attention Span](https://github.com/alexgreensh/attention-span): Adds output styles that make agent replies shorter and easier to follow. Made by alexgreensh. Works with Claude Code, Codex.
+- [better-claude](https://github.com/midudev/better-claude): Adds small plugins and mods to Claude Code such as a prompt queue. Made by midudev. Works with Claude Code.
+- [cc-intelligent-ui](https://github.com/razorback16/cc-intelligent-ui): Renders Markdown, math, charts and diagrams in the Claude Code terminal. Made by razorback16. Works with Claude Code.
+- [chat-cards](https://github.com/github/awesome-copilot/tree/main/plugins/chat-cards): Lets Copilot present answers as interactive cards with tables, charts, outlines and forms whose submissions return to the chat. Made by John Haugabook. Works with GitHub Copilot.
+- [Claude Code zh-CN](https://github.com/taekchef/claude-code-zh-cn): Translates the Claude Code interface into Simplified Chinese. Made by taekchef. Works with Claude Code.
+- [claude-skins](https://github.com/hellosverre/claude-skins): Restyles Claude Code output with icon tool rows, diff, table and Mermaid cards and swappable themes. Made by hellosverre. Works with Claude Code.
+- [DSH Config Manager](https://github.com/xiajiajun516/dsh-config-manager): Backs up, restores and migrates a DeepSeek Harness setup, including plugins and MCP servers. Made by xiajiajun516.
+- [DSH Skill MCP Panel](https://github.com/Fishquito7/dsh-skill-mcp-panel): Manages skills and MCP servers in DeepSeek Harness. Made by Fishquito7.
+- [fastah-ip-geo-tools](https://github.com/github/awesome-copilot/tree/main/plugins/fastah-ip-geo-tools): Helps network engineers tune and publish RFC 8805 IP geolocation feeds, with an MCP server that geocodes place names. Made by Fastah. Works with GitHub Copilot.
+- [m5-paper-buddy](https://github.com/op7418/m5-paper-buddy): Turns an M5Paper e-ink device into a Claude Code companion with a session dashboard and hardware approvals. Made by op7418. Works with Claude Code.
 - [mapbox](https://github.com/mapbox/mapbox-agent-skills): Mapbox skills and MCP servers for building location aware applications with AI. Includes geospatial tools, style management, and patterns for web, iOS, Android, and AI agent frameworks. Made by Mapbox. Works with Claude Code, Codex.
+- [my-better-claude](https://github.com/francize/my-better-claude): Adds plugins to Claude Code to use Codex CLI, watch the prompt cache and preview pasted images. Made by francize. Works with Claude Code, Codex.
+- [noob-mode](https://github.com/github/awesome-copilot/tree/main/plugins/noob-mode): Translates Copilot CLI approval prompts, errors and output into plain English with risk labels for non-technical users. Made by Awesome Copilot Community. Works with GitHub Copilot.
+- [Prismantis](https://github.com/NahumLitvin/prismantis): Restyles Claude Code replies with themes for tables, code, diagrams, charts and tool rows, with copy buttons. Made by NahumLitvin. Works with Claude Code.
 
 ## Other
 

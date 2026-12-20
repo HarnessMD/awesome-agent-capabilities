@@ -12579,6 +12579,60 @@
    }
   },
   {
+   "id": "sculta",
+   "name": "Sculta",
+   "kind": "tool",
+   "purposes": [
+    "design",
+    "media"
+   ],
+   "maker": "wrong-nebula",
+   "tier": "community",
+   "source": "https://github.com/wrong-nebula/sculta",
+   "what": "Builds 3D objects (props, parts, 3D text) from a short text script on the CPU and saves them as GLB and other 3D files with a PNG preview. Objects only: no animation, no video.",
+   "wave": 2,
+   "worksWith": [
+    "any"
+   ],
+   "licence": "GPL-3.0",
+   "signIn": {
+    "kind": "none",
+    "secretNames": []
+   },
+   "can": {
+    "reads": true,
+    "writes": true,
+    "sends": false,
+    "spends": false,
+    "deletes": false
+   },
+   "canChecked": true,
+   "ships": "binary",
+   "health": {
+    "archived": false,
+    "lastRelease": "v0.4.7",
+    "lastReleaseAt": "2026-12-14T08:53:40Z",
+    "lastPushAt": "2026-12-14T15:15:39Z"
+   },
+   "pinned": "v0.4.7",
+   "checkedAt": "2026-12-14",
+   "riskNote": "New (first release 2 Dec 2026) and changes every few days, so it is pinned to v0.4.7 and its download checked by SHA-256.",
+   "install": {
+    "door": "none",
+    "manual": [
+     "Download the v0.4.7 file for your system from https://github.com/wrong-nebula/sculta/releases/tag/v0.4.7. Do not use the project's curl into sh installer or its paste into your agent setup line.",
+     "Check the file's SHA-256 (shasum -a 256 <file>) against the sha256 value below before you unpack it. If it differs, stop.",
+     "macOS Apple silicon, sculta-macos-aarch64.tar.gz sha256:5dad2c36edd2341759995ee164d1462e0f54d67aeedbf73d1cc2a4467e7ae554",
+     "macOS Intel, sculta-macos-x86_64.tar.gz sha256:df10df3d161469af1540b35d14dcd3450871097845d17a4dda5904c4a93af9cc",
+     "Linux x86_64, sculta-linux-x86_64-musl.tar.gz sha256:6372c368ff2fd2c5525d400ef1746ea8765617c0c0f701809933027d6d107f29",
+     "Linux arm64, sculta-linux-aarch64-musl.tar.gz sha256:214a9b47ebfdcca1d7e2f16b012c8f73300663c81f85b783384d12f1ae4e532d",
+     "Windows x86_64, sculta-windows-x86_64.zip sha256:e3219806d314595138a8cba5ab9cbee6c8dc3f2d212ceaa5bbff75808eb30eea",
+     "Unpack it. The archive holds two programs: sculta, the command line tool, and sculta-mcp, the MCP server. Put them on your PATH and run sculta spec to see the script format.",
+     "The HTTP server is a separate sculta-server file in the same release. The release has no .sha256 file for it, so check it against the sha256 digest GitHub shows next to that file on the release page."
+    ]
+   }
+  },
+  {
    "id": "semgrep-skills",
    "name": "Semgrep skills",
    "kind": "skill-pack",

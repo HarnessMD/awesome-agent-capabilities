@@ -1,6 +1,6 @@
 # Awesome agent capabilities
 
-MCP servers, skills, plugins and tools you can give an AI agent: Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, OpenCode, Gemini CLI and Grok Build. 2347 items, 622 of them reviewed by us.
+MCP servers, skills, plugins and tools you can give an AI agent: Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, OpenCode, Gemini CLI and Grok Build. 7107 items, 623 of them reviewed by us.
 
 This list is what the Capabilities screen of [Munder Difflin](https://harnessmd.com) shows. The app reads it from this repository, so a change merged here reaches people with no new release of the app.
 
@@ -24,20 +24,20 @@ This list is what the Capabilities screen of [Munder Difflin](https://harnessmd.
 - [Subagent sets](#subagent-sets) (4)
 - [Hook packs](#hook-packs) (6)
 - [Status lines](#status-lines) (3)
-- [Tools](#tools) (93)
+- [Tools](#tools) (94)
 - [Agents](#agents) (14)
 - [Apps](#apps) (11)
-- [Listed, not reviewed by us](#listed-not-reviewed-by-us) (1725)
-  - [MCP servers](listed/mcp-server.md) (701)
-  - [Skills](listed/skill.md) (61)
-  - [Skill packs](listed/skill-pack.md) (57)
-  - [Plugins](listed/plugin.md) (401)
-  - [Subagent sets](listed/subagent-set.md) (16)
-  - [Hook packs](listed/hook-pack.md) (12)
-  - [Status lines](listed/status-line.md) (3)
-  - [Tools](listed/tool.md) (328)
-  - [Agents](listed/agent.md) (45)
-  - [Apps](listed/app.md) (101)
+- [Listed, not reviewed by us](#listed-not-reviewed-by-us) (6484)
+  - [MCP servers](listed/mcp-server.md) (2051)
+  - [Skills](listed/skill.md) (611)
+  - [Skill packs](listed/skill-pack.md) (613)
+  - [Plugins](listed/plugin.md) (837)
+  - [Subagent sets](listed/subagent-set.md) (41)
+  - [Hook packs](listed/hook-pack.md) (28)
+  - [Status lines](listed/status-line.md) (15)
+  - [Tools](listed/tool.md) (1351)
+  - [Agents](listed/agent.md) (209)
+  - [Apps](listed/app.md) (728)
 
 ## MCP servers
 
@@ -1006,6 +1006,7 @@ This list is what the Capabilities screen of [Munder Difflin](https://harnessmd.
 ### Design
 
 - [DESIGN.md](https://github.com/google-labs-code/design.md): A file format that tells a coding agent a product's visual identity: colours, type, spacing, components. The command line checks a DESIGN.md file and compares two versions. Made by Google Labs. Works with any engine.
+- [Sculta](https://github.com/wrong-nebula/sculta): Builds 3D objects (props, parts, 3D text) from a short text script on the CPU and saves them as GLB and other 3D files with a PNG preview. Objects only: no animation, no video. Made by wrong-nebula. Works with any engine.
 
 ### Video, audio and images
 
@@ -1115,18 +1116,18 @@ This list is what the Capabilities screen of [Munder Difflin](https://harnessmd.
 
 ## Listed, not reviewed by us
 
-1725 more items, found in public directories and listed as written there. Nobody here has opened these; read the source before you install one. One page a kind:
+6484 more items, found in public directories and listed as written there. Nobody here has opened these; read the source before you install one. One page a kind:
 
-- [MCP servers](listed/mcp-server.md) (701)
-- [Skills](listed/skill.md) (61)
-- [Skill packs](listed/skill-pack.md) (57)
-- [Plugins](listed/plugin.md) (401)
-- [Subagent sets](listed/subagent-set.md) (16)
-- [Hook packs](listed/hook-pack.md) (12)
-- [Status lines](listed/status-line.md) (3)
-- [Tools](listed/tool.md) (328)
-- [Agents](listed/agent.md) (45)
-- [Apps](listed/app.md) (101)
+- [MCP servers](listed/mcp-server.md) (2051)
+- [Skills](listed/skill.md) (611)
+- [Skill packs](listed/skill-pack.md) (613)
+- [Plugins](listed/plugin.md) (837)
+- [Subagent sets](listed/subagent-set.md) (41)
+- [Hook packs](listed/hook-pack.md) (28)
+- [Status lines](listed/status-line.md) (15)
+- [Tools](listed/tool.md) (1351)
+- [Agents](listed/agent.md) (209)
+- [Apps](listed/app.md) (728)
 
 ## Contributing
 

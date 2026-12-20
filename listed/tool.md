@@ -1,27 +1,103 @@
 # Tools: listed, not reviewed by us
 
-328 items, found in public directories and listed as written there. Nobody here has opened these; read the source before you install one. The reviewed ones are in the [README](../README.md).
+1351 items, found in public directories and listed as written there. Nobody here has opened these; read the source before you install one. The reviewed ones are in the [README](../README.md).
 
 ## Source control and CI
 
+- [Atlas](https://github.com/tryatlas/atlas): Tracks the changes of multiple coding agents and lets you query them in one place. Made by tryatlas. Works with Claude Code, Codex.
+- [bitbucket-cli](https://github.com/avivsinai/bitbucket-cli): Bitbucket CLI with gh style commands, usable by agents. Made by avivsinai. Works with Claude Code.
+- [Branchlet](https://github.com/raghavpillai/branchlet): Creates and manages git worktrees from a simple CLI. Made by raghavpillai. Works with any engine.
 - [claude-code-base-action](https://github.com/anthropics/claude-code-base-action): This repo is a mirror of the contents of base action in. Made by anthropics. Works with Claude Code.
+- [claude-code-merge-queue](https://github.com/funador/claude-code-merge-queue): Local merge queue for parallel Claude Code agents. Made by funador. Works with Claude Code.
+- [clove](https://github.com/pierre-borckmans/clove): Creates copy-on-write git worktrees with dependencies already installed. Made by pierre-borckmans. Works with any engine.
 - [Codex Action](https://github.com/openai/codex-action): Runs Codex from a GitHub Actions workflow with tight control of its privileges. Made by openai. Works with Codex.
+- [cogit](https://github.com/erensrtky/cogit): Records what a coding agent decided and why, and links each commit to it. Made by erensrtky. Works with Claude Code.
 - [delta](https://github.com/dandavison/delta): Delta is a command line tool agents lean on. The research files it under git and code hosting: readable diffs. Made by dandavison. Works with any engine.
 - [difftastic](https://github.com/Wilfred/difftastic): Difftastic is a command line tool agents lean on. The research files it under git and code hosting: syntax aware diffs. Made by Wilfred. Works with any engine.
 - [Droid actions](https://github.com/Factory-AI/droid-action): Factory's Droid actions. Made by Factory-AI.
+- [Foremerge](https://github.com/naw103/foremerge): Detects intent conflicts between coding agents before code conflicts. Made by naw103. Works with any engine.
 - [git](https://github.com/git/git): Every agent assumes it. Worktrees need a recent version. Made by git. Works with any engine.
 - [Git LFS](https://github.com/git-lfs/git-lfs): Git LFS is a command line tool agents lean on. The research files it under git and code hosting: large files in repos. Made by git-lfs. Works with any engine.
 - [GitButler](https://github.com/gitbutlerapp/gitbutler): Virtual branches, has a CLI. Made by gitbutlerapp. Works with any engine.
+- [GitWand](https://github.com/devlint/GitWand): Resolves Git merge conflicts with deterministic patterns and traces the rest. Made by devlint. Works with Claude Code, Codex.
 - [glab](https://gitlab.com/gitlab-org/cli): CLI tool bringing GitLab merge requests, issues, CI/CD pipelines, and snippets to terminal. Made by GitLab. Works with any engine.
 - [Oz agent action](https://github.com/warpdotdev/oz-agent-action): Use the Oz coding agent in GitHub Actions. Made by warpdotdev.
+- [re\_gent](https://github.com/regent-vcs/re_gent): Tracks what an agent did so you can blame a line to a prompt and inspect each step. Made by regent-vcs. Works with Claude Code.
 - [run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli): A GitHub Action invoking the Gemini CLI. Made by google-github-actions. Works with Gemini CLI.
+- [Weave](https://github.com/Ataraxy-Labs/weave): Resolves merge conflicts at the level of functions and classes when several agents edit the same file. Made by Ataraxy-Labs. Works with any engine.
 
 ## Code review
 
+- [Aletheore](https://github.com/Aletheore/Aletheore): Scans a repo into evidence-backed context (dependency graph, change impact, vulnerabilities, secrets) for agents and PR review, with an MCP server. Made by Aletheore. Works with Claude Code.
+- [anti-slop](https://github.com/dmmulroy/anti-slop): Provides Oxlint rules that reject low-evidence TypeScript and JavaScript patterns common in generated code. Made by dmmulroy. Works with any engine.
+- [Argot](https://github.com/get-tmonier/argot): Flags unusual code by comparing it to your repository's history. Made by get-tmonier. Works with Claude Code.
+- [Brain0](https://github.com/Brain0-ai/brain0): Links every commit to the agent prompts behind it, flags drift and audits what agents read. Made by Brain0-ai. Works with Claude Code.
+- [Chorus](https://github.com/chorus-codes/chorus): Asks two to four other LLMs to review code decisions from your CLI before you ship. Made by chorus-codes. Works with Claude Code, Codex.
+- [code-preview.nvim](https://github.com/Cannon07/code-preview.nvim): Shows a live diff preview of an AI coding agent's file edits in Neovim before you accept or reject them. Made by Cannon07. Works with Claude Code, Codex, GitHub Copilot.
 - [code-review-graph](https://github.com/tirth8205/code-review-graph): Local first code intelligence graph for MCP and CLI. Made by tirth8205.
+- [CodeArbiter](https://github.com/arbiterForge/codeArbiter): Puts governance and hard gates on AI coding agents. Made by arbiterForge. Works with Claude Code, Codex.
 - [critique](https://github.com/remorses/critique): TUI & website for reviewing git changes. Made by remorses. Works with any engine.
+- [Fallow](https://github.com/fallow-rs/fallow): Finds dead code, duplication, architecture violations, import cycles and weak tests in TypeScript and JavaScript, and gates PRs for coding agents. Made by fallow-rs. Works with any engine.
+- [Gap Trap](https://github.com/pliablepixels/gap-trap): Sets up rules and gates in a repo so AI-written code stays correct without reviewing every line. Made by pliablepixels. Works with Claude Code.
 - [GitHub Actions Agent Runner](https://github.com/actions/runner): Standard GitHub runner executing automated agent workflows on pull requests, issues, and cron triggers. Made by GitHub / Microsoft. Works with Claude Code, Codex.
+- [gograph](https://github.com/ozgurcd/gograph): Analyses Go code for call graphs, blast radius and architecture rules, with a built-in MCP server. Made by ozgurcd. Works with any engine.
+- [human-review](https://github.com/petergyang/human-review): Visual editor for HTML and Markdown files where you leave comments and send the feedback to your agent. Made by petergyang. Works with Claude Code, Codex.
+- [jscpd](https://github.com/kucherenko/jscpd): Detects copy-pasted code in 220+ languages, with CI reporters and an MCP server for agents. Made by kucherenko. Works with any engine.
 - [lumen](https://github.com/jnsahaj/lumen): Git diff viewer, generate commits with AI, get summary of changes, all from the CLI. Made by jnsahaj. Works with any engine.
+- [mancode](https://github.com/whitelonng/mancode): Runs a coding agent harness with five modes that push the agent to avoid over-engineering. Made by whitelonng. Works with Claude Code.
+- [Open Code Review](https://github.com/raye-deng/open-code-review): Checks AI-written code for made-up packages and stale APIs in CLI, CI or MCP. Made by raye-deng. Works with any engine.
+- [Open Code Review](https://github.com/spencermarx/open-code-review): Runs multi-agent code review that simulates a team of engineers discussing changes. Made by spencermarx. Works with Claude Code.
+- [OpenQodex](https://github.com/openqodex/openqodex): Runs a separate AI reviewer on your changes before push and on pull requests in CI. Made by openqodex. Works with Claude Code, Codex, Cursor.
+- [Packmind](https://github.com/PackmindHub/packmind): Turns an engineering playbook into context, guardrails and governance rules for coding assistants. Made by Packmind. Works with Claude Code, Cursor, GitHub Copilot.
+- [PhpCodeArcheology](https://github.com/PhpCodeArcheology/PhpCodeArcheology): Analyzes PHP code for architecture, complexity and churn hotspots, with an MCP server for agents. Made by PhpCodeArcheology. Works with any engine.
+- [Pingfusi](https://github.com/alex-durango/pingfusi): Puts a human reviewer in a coding agent's loop to check work mid-task and return a verdict. Made by alex-durango. Works with Claude Code.
+- [revdiff](https://github.com/umputun/revdiff): Opens diffs, files and documents in a terminal UI where you add inline annotations to send back to a coding agent. Made by umputun. Works with Claude Code.
+- [Sentrux](https://github.com/sentrux/sentrux): Gives agents a real-time architectural signal on code quality. Made by sentrux.
+- [Shrink Anything](https://github.com/EL4CTEO/shrink-anything): Removes dead code, files, dependencies and assets from a codebase and keeps each cut only if your tests still pass. Made by EL4CTEO. Works with Claude Code.
+- [Skylos](https://github.com/duriantaco/skylos): Checks what coding agents changed before merge, flagging skipped tests, missing packages, security bugs, secrets and vulnerable dependencies, as a CLI and PR gate. Made by duriantaco. Works with Claude Code.
+- [Sloppy](https://github.com/Heyosseus/sloppy): Flags debt that AI agents leave in PHP code, with hooks, git-diff review and an MCP server. Made by Heyosseus. Works with Claude Code.
+- [Turbo Flow](https://github.com/marcuspat/turbo-flow): Adds a cross-model review gate, written rules and git-versioned memory to AI-written code. Made by marcuspat.
+
+## Testing and QA
+
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer): Scans agent code for reliability failures and suggests fixes. Made by trustabl. Works with any engine.
+- [Agent Skills Eval](https://github.com/darkrishabh/agent-skills-eval): Runs tests against agent skills in the agentskills.io format. Made by darkrishabh. Works with any engine.
+- [agentic-playwright](https://github.com/idavidov13/agentic-playwright): Provides a Playwright and TypeScript test scaffold set up for AI coding agents. Made by idavidov13. Works with Claude Code, Cursor, GitHub Copilot.
+- [Alumnium](https://github.com/alumnium-hq/alumnium): Runs end to end tests written as plain language steps, driving web and mobile apps through Selenium, Playwright or Appium. Made by alumnium-hq. Works with Claude Code, Codex.
+- [Argent](https://github.com/software-mansion/argent): Lets agents drive UI, run E2E tests and profile iOS, Android, web, macOS and TV apps on simulators. Made by Software Mansion.
+- [assay](https://github.com/awss1i/assay): Deterministic QA CLI for web pages that agents can run without writing tests. Made by awss1i. Works with any engine.
+- [Backlot](https://github.com/brekkylab/backlot): Emulates enterprise SaaS APIs such as Slack, Gmail, Drive, GitHub and Jira so agents can be tested safely. Made by brekkylab.
+- [Better Harness](https://github.com/QoderAI/better-harness): Defines agent harnesses as code, runs controlled experiments and compares outcomes. Made by Qoder. Works with Claude Code, Codex, Cursor.
+- [Caliper](https://github.com/edonadei/caliper): Runs your agent with and without your skills, MCP servers and rules to measure which ones help and what they cost in tokens. Made by edonadei. Works with Claude Code, Codex, Antigravity, OpenCode.
+- [Coder Eval](https://github.com/UiPath/coder_eval): Tests whether your skills, MCP servers and CLIs work when an agent uses them. Made by UiPath. Works with Claude Code.
+- [CRAB](https://github.com/lemonadesaltbagel/crab): Observes software as a black box and helps rebuild its behaviour in a clean-room reimplementation. Made by lemonadesaltbagel. Works with any engine.
+- [Crabbox](https://github.com/openclaw/crabbox): Warms a remote box, syncs your diff and runs the test suite there. Made by openclaw. Works with any engine.
+- [Distributed Load Testing on AWS](https://github.com/aws-solutions/distributed-load-testing-on-aws): Runs load tests at scale on AWS, with an MCP server for agents. Made by AWS. Works with any engine.
+- [EvalView](https://github.com/hidai25/eval-view): Regression tests agents by snapshotting behaviour and diffing tool calls in CI. Made by hidai25. Works with any engine.
+- [Flashwright](https://github.com/xcodebeast/flashwright): End-to-end testing framework that works as a drop-in replacement for Playwright. Made by xcodebeast. Works with any engine.
+- [Gauge CLI](https://github.com/gauge-sh/gauge-cli): Tests and improves skills, CLIs, SDKs, MCP servers and docs for agent use. Made by gauge-sh. Works with any engine.
+- [HAR](https://github.com/os-factory/har): Verifies agent work in isolated worktrees with deterministic checks and proof. Made by os-factory. Works with Claude Code, Codex.
+- [Kane CLI](https://github.com/LambdaTest/kane-cli): Lets coding agents create and run browser tests with TestMu AI. Made by TestMu AI (LambdaTest). Works with Claude Code.
+- [LabWired](https://github.com/w1ne/labwired-core): Simulates microcontroller firmware and circuits for agents and CI. Made by w1ne.
+- [Mathema](https://github.com/tetrionlabs/mathema): Turns software intent into claims backed by tests and verification evidence. Made by tetrionlabs.
+- [MCPJam Inspector](https://github.com/MCPJam/inspector): Inspects, chats with, debugs and evaluates MCP servers and MCP apps. Made by MCPJam.
+- [mockd](https://github.com/getmockd/mockd): Runs mock servers for HTTP, WebSocket, gRPC, MQTT, GraphQL and more that an agent can set up. Made by getmockd. Works with any engine.
+- [MockServer](https://github.com/mock-server/mockserver-monorepo): Mocks HTTP, gRPC and other APIs, proxies traffic and injects failures for testing, including AI and LLM APIs. Made by mock-server. Works with any engine.
+- [nexpath](https://github.com/hi0001234d/nexpath): Catches missing tests and safety checks in AI coding workflows. Made by hi0001234d. Works with Claude Code, Cursor.
+- [noqa](https://github.com/noqa-ai/noqa): Lets an agent run automated tests on real iOS and Android devices through a device CLI. Made by noqa-ai. Works with any engine.
+- [OpenJudge](https://github.com/agentscope-ai/OpenJudge): Framework for evaluating agents and models and producing quality rewards. Made by AgentScope. Works with any engine.
+- [Optics Framework](https://github.com/mozarkai/optics-framework): Automates tests for Android, iOS, web, TV and Bluetooth devices, written as CSV or YAML or by an agent. Made by mozarkai. Works with any engine.
+- [PatchProof](https://github.com/hwfengcs/PatchProof): Builds standalone HTML reports showing the evidence behind a coding agent's patch. Made by hwfengcs. Works with Claude Code, Codex.
+- [Reticle](https://github.com/reticlehq/reticle): Drives the real app in a browser or desktop to check an agent's work and returns pass or fail with evidence. Made by reticlehq.
+- [SHAFT Engine](https://github.com/ShaftHQ/SHAFT_ENGINE): Java test automation framework for web, mobile, API and desktop testing with an MCP server for agents. Made by ShaftHQ. Works with any engine.
+- [skill-up](https://github.com/alibaba/skill-up): Evaluates agent skills and environments and improves skills based on evidence. Made by Alibaba. Works with any engine.
+- [SkillCompass](https://github.com/Evol-ai/SkillCompass): Evaluates agent skill quality, finds weak points and checks that fixes worked. Made by Evol-ai. Works with Claude Code.
+- [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator): Evaluates agent skills and plugins with quality gates, security scans, compatibility checks and generated test sets. Made by NVIDIA. Works with Claude Code.
+- [Skillgrade](https://github.com/mgechev/skillgrade): Runs unit-test style checks on agent skills. Made by mgechev. Works with Claude Code, Codex, Gemini CLI.
+- [SquirrelScan](https://github.com/squirrelscan/squirrelscan): Website QA with 350+ audit rules for SEO, performance, security and accessibility. Made by SquirrelScan. Works with any engine.
+- [supercov](https://github.com/supercorp-ai/supercov): Measures test coverage, finds missing tests and checks whether tests catch code changes. Made by supercorp-ai. Works with Claude Code, Codex.
+- [TestDriver](https://github.com/testdriverai/testdriverai): Lets an agent run end-to-end QA tests through computer use. Made by TestDriver. Works with any engine.
+- [Tracely](https://github.com/Jwuthri/Tracely-ai): Turns production agent failures into regression tests that run in CI. Made by Jwuthri. Works with any engine.
 
 ## Developer tools
 
@@ -32,27 +108,52 @@
 - [agentgateway](https://github.com/agentgateway/agentgateway): Agentic Proxy for AI Agents and MCP servers. Made by agentgateway.
 - [agentic](https://github.com/Cluster444/agentic): An agentic workflow tool that provides context engineering support for opencode. Made by Cluster444. Works with OpenCode.
 - [agnix](https://github.com/agent-sh/agnix): The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for all major IDEs included, with autofixes. Made by agent-sh. Works with Claude Code, Gemini CLI.
+- [AI Code Toolkit](https://github.com/AgiFlow/aicode-toolkit): Helps coding agents work reliably in repos of any size. Made by AgiFlow. Works with any engine.
+- [ai-codex](https://github.com/skibidiskib/ai-codex): Generates a compact codebase index for AI assistants to cut the tokens spent exploring a repo. Made by skibidiskib. Works with Claude Code, Cursor.
 - [ai-sdk-provider-claude-code](https://github.com/ben-vargas/ai-sdk-provider-claude-code): Vercel AI SDK community provider for Claude Agent SDK. Made by ben-vargas.
+- [AIBridge](https://github.com/liyingsong99/AIBridge): Gives an agent Unity workflows, CLI and runtime tools, code indexing, visual checks and input simulation. Made by liyingsong99.
 - [Amp SDK](https://ampcode.com/docs/sdk): Use Amp from your own programs. TypeScript and Python. Made by Amp.
 - [amp skill add](https://ampcode.com/docs/customize/skills): Native Amp skill installer. Made by amp skill add.
 - [Antigravity SDK](https://antigravity.google/product/antigravity-sdk): Site index: Python SDK to program custom agents, tools, MCP integrations and tasks. Made by Google. Works with Antigravity.
+- [api2cli](https://github.com/alexknowshtml/api2cli): Provides CLI patterns for Node.js and Commander.js for tools used by people, agents or both. Made by alexknowshtml. Works with Claude Code.
+- [Arbor](https://github.com/Anandb71/arbor): Gives agents graph-based code understanding instead of embedding search. Made by Anandb71. Works with any engine.
 - [archestra](https://github.com/archestra-ai/archestra): Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator. Made by archestra-ai.
+- [Atuin](https://github.com/atuinsh/atuin): Records shell history and AI agent sessions so they are searchable, resumable and synced across machines. Made by Atuin. Works with Claude Code, Codex.
 - [AutoGen](https://github.com/microsoft/autogen): Multi agent framework enabling complex software engineering through agent dialogues. Made by Microsoft.
+- [AxiomCodeGraph](https://github.com/AxiomCodeAI/axiomcodegraph): Turns a codebase into a knowledge graph so coding agents can answer code questions, analyse change impact and use fewer tokens. Made by AxiomCodeAI. Works with Claude Code, Antigravity.
+- [Axon](https://github.com/harshkedia177/axon): Indexes a codebase into a knowledge graph and serves it to agents over MCP and a CLI for call graphs and dead code detection. Made by harshkedia177. Works with Claude Code.
 - [bat](https://github.com/sharkdp/bat): Cat clone with syntax highlighting and Git integration used by agents to view source files. Made by sharkdp. Works with any engine.
+- [Benzi](https://github.com/oooscoos/Benzi): Compiles a codebase into a queryable map of calls, data flow and class hierarchy that an agent uses to read, explain and edit code. Made by oooscoos. Works with any engine.
 - [Bifrost](https://github.com/maximhq/bifrost): Fastest enterprise AI gateway (50x faster than LiteLLM) with adaptive load balancer, cluster mode, guardrails, 1000+ models support & \<100 µs overhead. Made by maximhq. Works with any engine.
 - [Biome](https://github.com/biomejs/biome): Biome is a command line tool agents lean on. The research files it under lint, format, types: JS lint and format. Made by biomejs. Works with any engine.
 - [cargo](https://crates.io/): Rust package manager and compiler runner used by agents to build and test Rust codebases. Made by Rust Foundation. Works with any engine.
+- [ccexp](https://github.com/nyatinte/ccexp): Terminal interface for finding, previewing and managing Claude Code config files and slash commands. Made by nyatinte. Works with Claude Code.
+- [ChannelTerm](https://github.com/akira-init1/ChannelTerm): Shares terminal sessions between people and agents, starting with serial and hardware debugging. Made by akira-init1. Works with any engine.
 - [chezmoi](https://github.com/twpayne/chezmoi): Manage your dotfiles across multiple diverse machines, securely. Made by twpayne. Works with any engine.
 - [ck](https://github.com/BeaconBay/ck): Local first semantic and hybrid BM25 grep / search tool for use by AI and humans. Made by BeaconBay.
 - [Claude Agent SDK (Python)](https://github.com/anthropics/claude-agent-sdk-python): Python SDK that runs the Claude Code agent loop as a library. Made by anthropics. Works with Claude Code.
 - [Claude Agent SDK (TypeScript)](https://github.com/anthropics/claude-agent-sdk-typescript): TypeScript SDK that runs the Claude Code agent loop as a library. Made by anthropics. Works with Claude Code.
+- [Claude Code Filetree](https://github.com/data-goblin/claude-code-filetree): Shows a live file tree of what Claude reads and edits, with git status, diffs, search, previews and guarded paths. Made by data-goblin. Works with Claude Code.
 - [Claude Code for VS Code](https://code.claude.com/docs/en/vs-code): Inline diffs, @ mentions, plan review and keyboard shortcuts. Made by Anthropic. Works with Claude Code.
 - [Claude Code with Chrome](https://code.claude.com/docs/en/chrome): Connect Claude Code to Chrome to test web apps and read console logs. Made by Anthropic. Works with Claude Code.
+- [Claude Keysmith](https://github.com/Jia-Ethan/claude-keysmith): Deploys and manages Claude Code instruction files with safe recovery from the command line. Made by Jia-Ethan. Works with Claude Code.
+- [Claude Rules](https://github.com/lifedever/claude-rules): Generates project coding rules for AI assistants. Made by lifedever. Works with Claude Code, Antigravity, Cursor, GitHub Copilot.
 - [claude-agent-acp](https://github.com/agentclientprotocol/claude-agent-acp): Use Claude Agent SDK from any ACP client. Made by agentclientprotocol. Works with Claude Code.
+- [claude-code-android](https://github.com/ferrumclaudepilgrim/claude-code-android): Sets up Claude Code to run natively on Android through Termux or the Android Virtualization Framework. Made by ferrumclaudepilgrim. Works with Claude Code.
+- [ClaudeMap](https://github.com/QuinnAho/claudemap): Draws a navigable map of your codebase for you and your agent. Made by QuinnAho. Works with Claude Code.
+- [Clojure MCP Light](https://github.com/bhauman/clojure-mcp-light): Gives coding agents simple Clojure tooling such as delimiter repair and REPL evaluation. Made by bhauman. Works with Claude Code.
+- [clsh](https://github.com/my-claude-utils/clsh): Lets you reach your terminal and AI agent from a phone, tablet or desktop. Made by my-claude-utils. Works with Claude Code.
 - [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code): A super light weight embedded code search engine CLI (AST based) that just works, improves speed and efficiency for coding agent Star if you like it. Made by cocoindex-io.
+- [Codanna](https://github.com/bartolli/codanna): Indexes code locally and serves symbol search, call graphs and semantic search to coding agents via MCP and CLI. Made by bartolli. Works with any engine.
 - [code2prompt](https://github.com/mufeedvh/code2prompt): A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting. Made by mufeedvh. Works with any engine.
+- [codeindex](https://github.com/scheidydude/codeindex): Maps a repository's dependencies and scores the blast radius of a change. Made by scheidydude. Works with any engine.
+- [codemap](https://github.com/JordanCoin/codemap): Gives an agent the architecture of a project without reading every file. Made by JordanCoin. Works with Claude Code, Codex.
+- [Codemod](https://github.com/codemod/codemod): CLI to scaffold, share and run multi-step code transformations, with ast-grep support. Made by Codemod. Works with any engine.
+- [CodeSeek](https://github.com/CodeBendKit/codeseek): Builds call graphs and hybrid semantic search indexes across several languages for coding agents. Made by CodeBendKit. Works with Claude Code, Codex.
+- [Codesight](https://github.com/Houseofmvps/codesight): Generates compact codebase context for agents to save tokens. Made by Houseofmvps. Works with Claude Code, Codex, Cursor, GitHub Copilot.
 - [Codex SDK](https://learn.chatgpt.com/docs/codex-sdk.md): "Programmatically control local Codex agents". Made by OpenAI. Works with Codex.
 - [comby](https://github.com/comby-tools/comby): Comby is a command line tool agents lean on. The research files it under search and navigation: structural rewrite. Made by comby-tools. Works with any engine.
+- [Compass](https://github.com/crabbuild/compass): Builds a local knowledge graph of code and project files for agents. Made by crabbuild. Works with Claude Code.
 - [Copilot SDK](https://github.com/github/copilot-sdk): Multi platform SDK for integrating GitHub Copilot Agent into apps and services. Made by github. Works with GitHub Copilot.
 - [copilot skill add](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills): Native Copilot CLI skill installer. Made by copilot skill add. Works with GitHub Copilot.
 - [CrewAI](https://github.com/crewAIInc/crewAI): Framework for orchestrating role playing autonomous AI agents that collaborate on tasks. Made by crewAIInc.
@@ -60,25 +161,40 @@
 - [deepeval](https://github.com/confident-ai/deepeval): Skills for adding DeepEval evaluations, tracing, datasets, Confident AI reports, and iterative improvement loops to AI applications. Made by Confident AI. Works with Claude Code.
 - [dekit](https://github.com/pvolok/dekit): Process manager for dev and prod. Made by pvolok. Works with any engine.
 - [Deno](https://github.com/denoland/deno): Deno is a command line tool agents lean on. The research files it under runtimes and package managers: JS runtime. Made by denoland. Works with any engine.
+- [Depwire](https://github.com/depwire/depwire): Maps code dependencies and dead code so an agent can refactor safely. Made by depwire. Works with any engine.
+- [Depyler](https://github.com/paiml/depyler): Compiles Python to Rust, with an MCP server for agents. Made by paiml. Works with any engine.
+- [DevProjex](https://github.com/Avazbek22/DevProjex): Turns a codebase or repo into compact context for coding agents. Made by Avazbek22. Works with Claude Code.
+- [Dinotty](https://github.com/xichan96/dinotty): Self-hosted terminal server for coding agents with session persistence, file browser and web preview across devices. Made by xichan96. Works with Claude Code, Codex.
 - [direnv](https://github.com/direnv/direnv): Per directory environment. Made by direnv. Works with any engine.
+- [Embedded AI Harness](https://github.com/SensorsIot/Embedded-AI-Harness): Has an agent write, flash and test firmware on real hardware until tests pass. Made by SensorsIot. Works with Claude Code.
+- [Env Doctor](https://github.com/mitulgarg/env-doctor): Diagnoses and fixes CUDA and GPU environment issues locally, in Docker and CI, as a CLI or MCP server. Made by mitulgarg. Works with any engine.
 - [ESLint](https://github.com/eslint/eslint): ESLint is a command line tool agents lean on. The research files it under lint, format, types: JS lint. Made by eslint. Works with any engine.
 - [eza](https://github.com/eza-community/eza): Eza is a command line tool agents lean on. The research files it under search and navigation: directory listing. Made by eza-community. Works with any engine.
+- [fauxnix](https://github.com/20000419/fauxnix): Runs Linux-style shell commands on Windows by translating bash to PowerShell for agents. Made by 20000419. Works with Claude Code, Codex, OpenCode.
 - [files-to-prompt](https://github.com/simonw/files-to-prompt): Concatenate a directory full of files into a single prompt for use with LLMs. Made by simonw. Works with any engine.
+- [GemBridge](https://github.com/mingzi206-gh/GemBridge): Connects cloud AI clients such as Gemini Web and Claude Web to your local repos through a remote MCP server. Made by mingzi206-gh. Works with Claude Code, Antigravity, Gemini CLI.
 - [gemini skills install](https://geminicli.com/docs/cli/skills/): Native Gemini CLI skill installer. Made by gemini skills install. Works with Gemini CLI.
 - [Gitingest](https://github.com/coderamp-labs/gitingest): Replace 'hub' with 'ingest' in any GitHub URL to get a prompt friendly extract of a codebase. Made by coderamp-labs. Works with any engine.
 - [Go](https://github.com/golang/go): Needed for go install tools. Made by golang. Works with any engine.
+- [Go Anything](https://github.com/boracomet/go-anything): Helps an agent rewrite an app in Go piece by piece, checking each part against the original. Made by boracomet. Works with Claude Code, Codex.
+- [gofunc](https://github.com/atharvamhaske/gofunc): Lets an agent inspect Go execution traces, goroutines, scheduler, heap and profiles. Made by atharvamhaske.
+- [Graphicle](https://github.com/Graphicle-AI/graphicle): Gives coding agents a code graph and memory in one Rust program over MCP. Made by Graphicle-AI. Works with Claude Code, Codex, Cursor.
 - [grepai](https://github.com/yoanbernabeu/grepai): Semantic Search & Call Graphs for AI Agents (100% Local). Made by yoanbernabeu.
 - [hadolint](https://github.com/hadolint/hadolint): Hadolint is a command line tool agents lean on. The research files it under lint, format, types: Dockerfile lint. Made by hadolint. Works with any engine.
 - [herdr](https://github.com/herdrdev/herdr): The runtime your coding agents live on. Made by herdrdev. Works with Claude Code, Codex, OpenCode.
 - [higress](https://github.com/higress-group/higress): AI Gateway \| AI Native API Gateway. Made by higress-group.
 - [Homebrew](https://github.com/Homebrew/brew): Homebrew is a command line tool agents lean on. The research files it under runtimes and package managers. Made by Homebrew. Works with any engine.
+- [Hop](https://github.com/danmartuszewski/hop): Manages SSH connections with a TUI and an MCP server for agents. Made by danmartuszewski. Works with any engine.
+- [hotpath](https://github.com/hotpath-rs/hotpath): Profiles Rust programs for CPU, memory, SQL, HTTP and async performance, with an MCP server so agents can read the results. Made by hotpath-rs. Works with any engine.
 - [inspector](https://github.com/modelcontextprotocol/inspector): Visual testing tool for MCP servers. Made by modelcontextprotocol.
 - [invariant-gateway](https://github.com/invariantlabs-ai/invariant-gateway): LLM proxy to observe and debug what your AI agents are doing. Made by invariantlabs-ai.
+- [Ix](https://github.com/ix-infrastructure/Ix): Maps a codebase so humans and agents can understand its structure. Made by ix-infrastructure. Works with Claude Code.
 - [kgateway](https://github.com/kgateway-dev/kgateway): The Cloud Native API Gateway and AI Gateway. Made by kgateway-dev.
 - [kmcp](https://github.com/kagent-dev/kmcp): CLI tool and Kubernetes Controller for building, testing and deploying MCP servers. Made by kagent-dev.
 - [LeanCTX](https://github.com/yvgude/lean-ctx): LeanCTX, Context Gateway for AI Systems. Control what your AI can see. Open source Engine for context selection, supported controls, and evidence. Made by yvgude.
 - [LiteLLM](https://github.com/BerriAI/litellm): The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balanc. Made by BerriAI. Works with any engine.
 - [LlamaIndex Workflows](https://github.com/run-llama/llama_index): Event driven orchestration framework for building retrieval augmented coding agents. Made by run-llama.
+- [LLM Context](https://github.com/cyberchitta/llm-context.py): Shares selected code with an agent over MCP or the clipboard, using rules for different tasks. Made by cyberchitta. Works with Claude Code.
 - [lunar](https://github.com/TheLunarCompany/lunar): Lunar.dev: Agent native MCP Gateway for governance and security. Made by TheLunarCompany.
 - [magg](https://github.com/sitbon/magg): Magg: The MCP Aggregator. Made by sitbon.
 - [mcp-context-forge](https://github.com/IBM/mcp-context-forge): An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guar. Made by IBM.
@@ -94,6 +210,7 @@
 - [mcpb](https://github.com/modelcontextprotocol/mcpb): Desktop Extensions: One click local MCP server installation in desktop apps. Made by modelcontextprotocol.
 - [mcpc](https://github.com/apify/mcpc): The most compatible MCP CLI client: tools, resources, prompts, completions, async tasks, skills, and notifications over stdio and Streamable HTTP (MCP. Made by apify.
 - [mcphub](https://github.com/samanhappy/mcphub): Self hosted MCP gateway and control plane for connecting, controlling, and operating MCP servers. Made by samanhappy.
+- [MCPHub.nvim](https://github.com/ravitemer/mcphub.nvim): Manages and tests MCP servers inside Neovim and feeds their tools to Neovim chat plugins. Made by ravitemer.
 - [MCPJungle](https://github.com/mcpjungle/MCPJungle): One place to manage & connect to all your MCP servers. Made by mcpjungle.
 - [mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh): CLI MCP package manager & registry for all platforms and all clients. Search & configure MCP servers. Advanced Router & Profile features. Made by pathintegral-institute.
 - [mcpo](https://github.com/open-webui/mcpo): A simple, secure MCP to OpenAPI proxy server. Made by open-webui.
@@ -102,11 +219,17 @@
 - [mcptools](https://github.com/f/mcptools): A command line interface for interacting with MCP (Model Context Protocol) servers using both stdio and HTTP transport. Made by f.
 - [metamcp](https://github.com/metatool-ai/metamcp): MCP Aggregator, Orchestrator, Middleware, Gateway in one docker. Made by metatool-ai.
 - [mise](https://github.com/jdx/mise): Version manager and task runner. Made by jdx. Works with any engine.
+- [nanolize](https://github.com/NVlabs/nanolize): Has a coding agent rewrite a repository into a minimal nano version. Made by NVIDIA. Works with Claude Code, Codex.
+- [napi](https://github.com/nanoapi-io/napi): Analyzes and visualizes a codebase's architecture and dependencies from the command line. Made by nanoapi-io. Works with any engine.
 - [npm](https://www.npmjs.com/): Standard package manager for JavaScript used by agents to install tooling and run scripts. Made by Node.js Foundation. Works with any engine.
 - [obot](https://github.com/obot-platform/obot): Complete AI Governance Platform from Obot AI. Made by obot-platform.
 - [ocx](https://github.com/kdcokenny/ocx): OpenCode extension manager with portable, isolated profiles. Your setup, anywhere. Made by kdcokenny.
+- [oh-my-hermes](https://github.com/rlaope/oh-my-hermes): Agentic coding framework and desktop app built around the Hermes agent. Made by rlaope.
+- [Ontomics](https://github.com/EtienneChollet/ontomics): Pulls domain concepts and naming conventions from code so agents search less. Made by EtienneChollet. Works with Claude Code, Codex.
 - [OpenAI Agents SDK / Swarm](https://github.com/openai/swarm): Lightweight multi agent orchestration framework demonstrating client side tool execution and handoffs. Made by OpenAI.
 - [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk): A clean, modular SDK for building AI agents with OpenHands V1. Made by OpenHands.
+- [OpenLore](https://github.com/clay-good/OpenLore): Local code and API contract intelligence with guardrails for coding agents. Made by clay-good. Works with any engine.
+- [OpenLune](https://github.com/dominikbraun/openlune): Declares instructions, agents, skills and MCP servers once and sets them up across your AI coding clients. Made by dominikbraun. Works with Claude Code, Antigravity.
 - [openskills](https://github.com/numman-ali/openskills): Universal skills loader for AI coding agents, npm i -g openskills. Made by numman-ali.
 - [osgrep](https://github.com/Ryandonofrio3/osgrep): Open Source Semantic Search for your AI Agent. Made by Ryandonofrio3.
 - [Oxc (oxlint)](https://github.com/oxc-project/oxc): Oxc (oxlint) is a command line tool agents lean on. The research files it under lint, format, types: fast JS lint. Made by oxc-project. Works with any engine.
@@ -114,172 +237,917 @@
 - [pilot-shell](https://github.com/maxritter/pilot-shell): Professional context and harness engineering for Claude Code and OpenAI Codex. Made by maxritter.
 - [pnpm](https://github.com/pnpm/pnpm): Fast, disk space efficient package manager using hard links and content addressable storage. Made by pnpm. Works with any engine.
 - [pomerium](https://github.com/pomerium/pomerium): Pomerium is an identity and context aware access proxy. Made by pomerium.
+- [portal-tunnel](https://github.com/gosuda/portal-tunnel): Publishes localhost services through self-hostable end-to-end encrypted relays, as an alternative to ngrok. Made by gosuda. Works with any engine.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway): A fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. Made by Portkey-AI. Works with any engine.
 - [Prettier](https://github.com/prettier/prettier): Prettier is a command line tool agents lean on. The research files it under lint, format, types: format. Made by prettier. Works with any engine.
+- [ProjectAtlas](https://github.com/styler-ai/ProjectAtlas): Builds a local map of a repository with file purposes, symbols and dependencies so coding agents can find code without opening every file. Made by styler-ai. Works with Claude Code, Codex.
 - [Pyright](https://github.com/microsoft/pyright): Pyright is a command line tool agents lean on. The research files it under lint, format, types: Python type checker. Made by microsoft. Works with any engine.
+- [Ratchet](https://github.com/itsthecsguy/ratchet): Turns guardrails in CLAUDE.md, AGENTS.md and SKILL.md into rules that are checked deterministically across coding agent harnesses. Made by itsthecsguy. Works with Claude Code, Codex, Cursor.
+- [rdc-cli](https://github.com/BANANASJIM/rdc-cli): Lets an agent script RenderDoc GPU frame captures from the terminal. Made by BANANASJIM. Works with Claude Code.
+- [RepoBrain](https://github.com/study8677/repobrain): Traces HTTP, gRPC and event dependencies across Git repos so coding agents can answer cross-repo questions. Made by study8677. Works with Claude Code, Codex.
+- [repository-harness](https://github.com/hoangnb24/repository-harness): Sets up a repository as an agent ready workspace for coding agents. Made by hoangnb24. Works with Claude Code, Codex, Cursor.
+- [Repowise](https://github.com/repowise-dev/repowise): Indexes a codebase so coding agents open fewer files and see callers, tests, history and production errors. Made by repowise-dev. Works with Claude Code.
 - [Rivet Agents](https://github.com/rivet-dev/agents): A durable process per agent, with memory that survives restarts. Made by rivet-dev.
+- [Roam Code](https://github.com/Cranot/roam-code): Builds a local SQLite code graph across many languages and exposes it through a CLI and MCP server so agents can search code and check change safety. Made by Cranot. Works with any engine.
 - [Ruler](https://github.com/intellectronica/ruler): Ruler, apply the same rules to all coding agents. Made by intellectronica.
 - [rustup](https://github.com/rust-lang/rustup): Rust toolchain for cargo installed tools. Made by rust-lang. Works with any engine.
 - [scc](https://github.com/boyter/scc): Scc is a command line tool agents lean on. The research files it under search and navigation: code statistics. Made by boyter. Works with any engine.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel): SDK that integrates AI models with conventional programming languages (C\#, Python, Java). Made by Microsoft.
 - [semtools](https://github.com/run-llama/semtools): Semantic search and document parsing tools for the command line. Made by run-llama.
 - [sesh](https://github.com/joshmedeski/sesh): Smart tmux session manager. Made by joshmedeski. Works with any engine.
+- [Session Kit](https://github.com/dob323/session-kit): Lists every Claude Code and Codex session in one menu so you can reopen any by number. Made by dob323. Works with Claude Code, Codex.
 - [shfmt](https://github.com/mvdan/sh): Shfmt is a command line tool agents lean on. The research files it under lint, format, types: shell format. Made by mvdan. Works with any engine.
+- [sidecar](https://github.com/marcus/sidecar): Terminal UI next to CLI agents showing diffs, file trees, conversation history and tasks. Made by marcus. Works with Claude Code.
+- [Sill](https://github.com/lemonadesaltbagel/sill): Provides a native Windows Bash for Claude Code, Codex, OpenCode and Gemini CLI. Made by lemonadesaltbagel. Works with Claude Code, Codex, OpenCode, Gemini CLI.
 - [skillport](https://github.com/gotalab/skillport): Bring Agent Skills to Any AI Agent and Coding Agent, via CLI or MCP. Manage once, serve anywhere. Made by gotalab.
+- [Smart Tree](https://github.com/8b-is/smart-tree): Shows directory trees with semantic search and code-aware editing for agents. Made by 8b-is. Works with Claude Code.
+- [soft-ue-cli](https://github.com/softdaddy-o/soft-ue-cli): Lets Claude Code control Unreal Engine: spawn actors, edit blueprints, call functions and take screenshots. Made by softdaddy-o. Works with Claude Code.
+- [src-to-kb](https://github.com/vezlo/src-to-kb): Turns source code into a knowledge base for agents. Made by vezlo. Works with any engine.
+- [Stalemap](https://github.com/Umair/stalemap): Tells a coding agent which dependencies changed after its training cutoff by writing a short note into AGENTS.md or CLAUDE.md. Made by Umair. Works with Claude Code.
 - [Starship](https://github.com/starship/starship): The minimal, fast, and infinitely customizable prompt for any shell. Made by starship.
 - [supergateway](https://github.com/supercorp-ai/supergateway): Run MCP stdio servers over HTTP streamable, SSE and SSE over stdio. AI gateway. Made by supercorp-ai.
+- [tailclaude](https://github.com/rohitg00/tailclaude): Makes Claude Code reachable on your Tailscale network. Made by rohitg00. Works with Claude Code.
+- [TDA](https://github.com/irockel/tda): Analyses Java thread dumps in a GUI or as an MCP server. Made by irockel. Works with any engine.
+- [tmux-claude-hatch](https://github.com/craftzdog/tmux-claude-hatch): Runs Claude Code sessions in tmux popups per project, with a picker showing each session status and alerts when one needs you. Made by craftzdog. Works with Claude Code.
 - [tmuxinator](https://github.com/tmuxinator/tmuxinator): Manage complex tmux sessions easily. Made by tmuxinator. Works with any engine.
 - [tokei](https://github.com/XAMPPRocky/tokei): Tokei is a command line tool agents lean on. The research files it under search and navigation: code statistics. Made by XAMPPRocky. Works with any engine.
+- [TokenSave CLI](https://github.com/tokensave-dev/tokensave-cli): Indexes a repository into a code graph and serves it to coding agents over MCP. Made by tokensave-dev. Works with any engine.
+- [Tokless](https://github.com/HoangP8/tokless): Sets up coding agents quickly with chosen tools and one set of instructions on any OS. Made by HoangP8. Works with Claude Code, Codex, Antigravity.
 - [toolhive](https://github.com/stacklok/toolhive): ToolHive is a platform for running and managing Model Context Protocol (MCP) servers. Made by stacklok.
+- [Trap](https://github.com/buggregator/trap): Runs a local debug server for PHP dumps, logs, traces and profiles that an agent can read. Made by buggregator. Works with any engine.
 - [tree-sitter](https://github.com/tree-sitter/tree-sitter): An incremental parsing system for programming tools. Made by tree-sitter. Works with OpenCode.
+- [tuios](https://github.com/Gaurav-Gosain/tuios): Terminal window manager with tiling panes, persistent sessions and one inbox for all coding agents. Made by Gaurav-Gosain. Works with Claude Code, Codex.
 - [tweakcc](https://github.com/Piebald-AI/tweakcc): Customize Claude Code's system prompts, create custom toolsets, input pattern highlighters, themes/thinking verbs/spinners, customize input box & user message styling, support AGENTS.md, unloc. Made by Piebald-AI. Works with Claude Code.
 - [ty](https://github.com/astral-sh/ty): Ty is a command line tool agents lean on. The research files it under lint, format, types: Python type checker. Made by astral-sh. Works with any engine.
 - [TypeScript (tsc)](https://github.com/microsoft/TypeScript): TypeScript (tsc) is a command line tool agents lean on. The research files it under lint, format, types: type check. Made by microsoft. Works with any engine.
+- [unifly](https://github.com/hyperb1iss/unifly): CLI and TUI for managing UniFi networks, usable by agents. Made by hyperb1iss. Works with any engine.
+- [Unity CLI Loop](https://github.com/hatayama/unity-cli-loop): Lets AI agents drive Unity from the editor to play mode. Made by hatayama. Works with any engine.
 - [Universal Ctags](https://github.com/universal-ctags/ctags): A maintained ctags implementation. Made by universal-ctags. Works with any engine.
 - [Unla](https://github.com/AmoyLab/Unla): MCP Gateway, A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes. Feature. Made by AmoyLab.
+- [USB REA](https://github.com/emirmrkaljevic/usb-rea): Captures USB traffic from a vendor app, infers the protocol and generates an open Python driver, via CLI and MCP. Made by emirmrkaljevic. Works with any engine.
 - [VS Code CLI (code)](https://code.visualstudio.com/): Official CLI to open files, launch workspace diffs, and establish headless remote dev tunnels for agents. Made by Microsoft.
 - [wong2/mcp-cli](https://github.com/wong2/mcp-cli): A CLI inspector for the Model Context Protocol. Made by wong2.
 - [yek](https://github.com/mohsen1/yek): A fast Rust based tool to serialize text based files in a repository or directory for LLM consumption. Made by mohsen1. Works with any engine.
 - [ZCF](https://github.com/UfoMiao/zcf): Zero Config Code Flow for Claude code & Codex. Made by UfoMiao. Works with Claude Code, Codex.
 - [Zellij](https://github.com/zellij-org/zellij): A terminal workspace with batteries included. Made by zellij-org. Works with any engine.
+- [ZeroScript Free](https://github.com/sebattfg/ZeroScript-Free): Browser extension and local bridge that lets web chat assistants read and edit a Roblox Studio project. Made by sebattfg. Works with any engine.
 - [zoxide](https://github.com/ajeetdsouza/zoxide): Zoxide is a command line tool agents lean on. The research files it under search and navigation: directory jumping. Made by ajeetdsouza. Works with any engine.
 - [zx](https://github.com/google/zx): Zx is a command line tool agents lean on. The research files it under runtimes and package managers: shell scripts in JS. Made by google. Works with any engine.
 
 ## Frontend and UI
 
+- [AffectUI](https://github.com/flohoeller/affectui): Provides React components for agent interfaces, such as tool calls, traces and approvals, installable through MCP. Made by flohoeller.
+- [AI Canvas](https://github.com/aicanvas-me/aicanvas): Gives an agent editable React components and design systems to install by CLI or MCP. Made by aicanvas-me. Works with Claude Code.
+- [BaseLayer](https://github.com/zwgnr/BaseLayer): Provides React Aria and Tailwind components through a registry and MCP server that agents can install from. Made by zwgnr.
+- [browser-echo](https://github.com/instructa/browser-echo): Streams browser console logs to the terminal so coding agents can see them. Made by instructa. Works with Claude Code, Codex, Cursor, Gemini CLI.
+- [CodeRocket UI](https://github.com/elreco/coderocket-ui): Gives agents a React and Vue component library through a CLI and MCP server. Made by elreco.
+- [Glide](https://github.com/SrivarsanK/Glide): Lets you and an agent edit a live Vite or Next.js UI visually and write the changes back to source through MCP. Made by SrivarsanK. Works with Claude Code, Cursor.
+- [i18next CLI](https://github.com/i18next/i18next-cli): Finds translation keys in code, writes them to translation files and reports missing ones. Made by i18next. Works with any engine.
+- [it](https://github.com/Aaryan-Kapoor/it): Lets an agent show a live interactive page on a screen you own and bring your actions on it back into the conversation. Made by Aaryan-Kapoor. Works with Claude Code, Codex, OpenCode.
+- [layrr](https://github.com/narnia-sh/layrr): Lets you select page elements in the browser and send edit instructions to Claude Code. Made by narnia-sh. Works with Claude Code.
+- [LGUI](https://github.com/LumioGames/LGUI): Lets coding agents build and test game UI in the browser without an engine and export it to Unity. Made by Lumio Games. Works with Claude Code, Codex, Cursor, OpenCode.
+- [Lightswind UI](https://github.com/codingstella/Lightswind-UI-Library): Provides 160+ animated React components that an agent can add through a CLI or MCP server. Made by codingstella. Works with Claude Code, Cursor, GitHub Copilot.
+- [macaron-artifacts](https://github.com/MindLab-Research/macaron-artifacts): Lets agents render token-efficient TSX based UI artifacts. Made by MindLab-Research. Works with Claude Code, Codex, OpenCode.
+- [renderlint](https://github.com/ngocanhnckh/renderlint): Lints rendered web UI for overflowing text, low contrast, overlaps and broken responsive layouts. Made by ngocanhnckh. Works with Claude Code.
+- [selector](https://github.com/oil-oil/selector): Adds a bookmarklet to pick page elements, annotate them and copy a prompt describing the change for a coding agent. Made by oil-oil. Works with Claude Code, Codex, Cursor.
 - [shadcn-ui/ui](https://github.com/shadcn-ui/ui): The shadcn/ui component library. Its repository ships an agent skill. Made by shadcn-ui. Works with Cursor.
+- [Shaders](https://github.com/shader-effects-inc/shaders): Lets agents create and ship shader effects through a CLI, MCP and React components. Made by shader-effects-inc.
+- [Story UI](https://github.com/southleft/story-ui): Generates Storybook stories for components in any framework and design system. Made by southleft.
+- [typeui](https://github.com/bergside/typeui): Helps coding agents build better user interfaces through design skills and a CLI. Made by bergside. Works with Claude Code, Codex.
+- [UI Beats](https://github.com/nikhils4/ui-beats): Provides animated React components that an agent can install with the shadcn CLI or through MCP. Made by nikhils4.
+- [Vibe Annotations](https://github.com/RaphaelRegnier/vibe-annotations): Lets you annotate localhost pages so coding agents implement the fixes via MCP. Made by RaphaelRegnier.
+- [x18n](https://github.com/x18n-dev/x18n): Lints, views and manages i18n translations for any framework, with an LSP, VS Code extension and MCP server. Made by x18n-dev. Works with any engine.
+
+## Backend and APIs
+
+- [AdminForth](https://github.com/devforth/adminforth): Admin panel framework that lets agents search, update and act on your data via chat or MCP. Made by DevForth. Works with any engine.
+- [Boot UI](https://github.com/jdubois/boot-ui): Adds a developer UI and MCP server to Spring Boot and Quarkus apps. Made by jdubois. Works with any engine.
+- [Hookdeck CLI](https://github.com/hookdeck/hookdeck-cli): Forwards webhooks to localhost and manages Hookdeck resources, with an MCP server. Made by Hookdeck. Works with any engine.
+- [Kubb](https://github.com/kubb-labs/kubb): Generates TypeScript types, API clients, hooks, validators and mocks from OpenAPI specs, with an MCP server for agents. Made by kubb-labs. Works with Claude Code.
+- [LAP](https://github.com/Lap-Platform/LAP): Compiles API specs into compact, agent-ready specs and ships ready-made skills for more than 1,500 APIs. Made by LAP Platform. Works with any engine.
+- [MCP Access Point](https://github.com/sxhxliang/mcp-access-point): Turns an existing web API into an MCP server without code changes. Made by sxhxliang.
+- [Nubase](https://github.com/OtterMind/Nubase): Provides a self hostable backend with database, storage, auth and memory plus a CLI so agents can give AI written apps a real backend. Made by OtterMind. Works with Claude Code.
+- [OpenAPI to MCP Server](https://github.com/higress-group/openapi-to-mcpserver): Converts OpenAPI documents into remote MCP server configurations for Higress. Made by Higress.
+
+## Mobile
+
+- [Agent Sim](https://github.com/Developing-Gamer/agent-sim): Runs macOS and iOS simulators for AI agents on Linux virtual machines. Made by Developing-Gamer. Works with Claude Code.
+- [Agent VScreen](https://github.com/kilolonion/agent-vscreen): Gives agents a background virtual screen on an Android phone to operate apps. Made by kilolonion.
+- [Buoy](https://github.com/Buoy-gg/buoy): Adds devtools inside a React Native app with a dashboard and an MCP server so agents can inspect it. Made by Buoy-gg. Works with any engine.
+- [debroid](https://github.com/PatilShreyas/debroid): Headless Android debugger for coding agents to inspect memory, set breakpoints and debug live apps. Made by PatilShreyas. Works with Claude Code, Codex, Antigravity.
+- [docker-android](https://github.com/budtmo/docker-android): Runs Android emulators in Docker with VNC, video recording and an MCP server for agents. Made by budtmo.
+- [Droidline](https://github.com/KnifeLemon/Droidline): Automates real Android phones from code for testing and scripted tasks, or hands one to an agent. Made by KnifeLemon. Works with any engine.
+- [iPhone CLI](https://github.com/HyunSeob/iphone-cli): Lets an agent read and operate any app on a real iPhone through accessibility. Made by HyunSeob. Works with any engine.
+- [iPhone Control](https://github.com/Derrors/iphone-control): Controls iPhones and iPads over USB or Wi-Fi from Linux or macOS so agents can operate them. Made by Derrors. Works with Claude Code, Codex.
+- [Keynobi](https://github.com/thiagodmont/keynobi): Helps a coding agent debug Android apps through adb. Made by thiagodmont. Works with Claude Code, Codex.
+- [LAMDA](https://github.com/firerpa/lamda): Controls Android devices remotely with UI automation, OCR, traffic inspection and Frida for agents. Made by firerpa.
+- [Lusor](https://github.com/lusor-ai/lusor): Lets agents interact with, crawl and map mobile apps. Made by Lusor. Works with any engine.
+- [Manina (esp32-iphone-agent)](https://github.com/onehumanbeing/esp32-iphone-agent): Lets an AI model operate a real iPhone through an ESP32 using screen mirroring and USB input. Made by onehumanbeing. Works with Claude Code.
+- [Mobilerun](https://github.com/droidrun/mobilerun): Automates Android and iOS devices and emulators from Python, a CLI or MCP. Made by droidrun.
+- [Odevio CLI](https://github.com/Odevio/Odevio-CLI): Lets an agent build, sign and publish iOS apps from any operating system without a Mac or Xcode. Made by Odevio. Works with Claude Code.
+- [PhoneUse](https://github.com/phoneuse-official/phoneuse): Lets an agent control a USB-connected iPhone from prompts, with live video, REST and MCP. Made by PhoneUse. Works with any engine.
+- [Pinky](https://github.com/DIYgod/pinky): Lets an MCP agent operate your iPhone or Android phone with you in the loop. Made by DIYgod. Works with Claude Code.
+- [Play Console CLI](https://github.com/tamtom/play-console-cli): Lets an agent manage Google Play Console releases and listings from the command line. Made by tamtom. Works with Claude Code, Codex.
+- [prevue](https://github.com/kakao/prevue): Renders Jetpack Compose and Compose Multiplatform previews in the browser after each save so an agent can see the UI it builds without Android Studio. Made by Kakao. Works with Claude Code, Codex.
+- [RoamRun](https://github.com/mh-mobile/RoamRun): Keeps wireless iPhone debugging from Xcode working over Tailscale, with an MCP server. Made by mh-mobile. Works with any engine.
+- [simutil](https://github.com/dungngminh/simutil): Launches, streams, controls, records and automates Android emulators, iOS simulators and devices from a CLI, TUI or desktop app. Made by dungngminh. Works with any engine.
+- [Simvyn](https://github.com/pranshuchittora/simvyn): Controls iOS simulators, Android emulators and real devices from one dashboard and CLI. Made by pranshuchittora. Works with any engine.
+- [Swipt](https://github.com/swipt-automation/swipt): Automates iOS devices for testing and scripted tasks, with MCP support. Made by swipt-automation. Works with any engine.
+
+## Databases
+
+- [Argon](https://github.com/argon-lab/argon): Gives each agent run its own MongoDB copy forked from your data, so you can review, merge or discard what it changed. Made by argon-lab. Works with any engine.
+- [Dati](https://github.com/yimindev/dati): Turns databases into access-controlled MCP tools for agents. Made by yimindev.
+- [DBCode](https://github.com/dbcodeio/public): Database IDE for VS Code and Cursor covering 80+ databases, with AI queries and MCP. Made by DBCode. Works with Cursor, GitHub Copilot.
+- [dbx](https://github.com/t8y2/dbx): Connects to 100+ databases from a desktop client, CLI or Docker, with a built-in MCP server for agents. Made by t8y2. Works with any engine.
+- [ERD Studio](https://github.com/liam-machine/erd-studio): Lets you and an agent model data as DBML files in Git and draw ERDs in VS Code. Made by liam-machine. Works with Claude Code.
+- [Faucet](https://github.com/faucetdb/faucet): Turns any SQL database into a governed REST API with role-based access and native MCP for agents. Made by faucetdb. Works with Claude Code.
+- [GFS](https://github.com/Guepard-Corp/gfs): Gives databases Git-style versioning so agents can branch and roll back data changes. Made by Guepard-Corp. Works with any engine.
+- [GoSQLX](https://github.com/ajitpratap0/GoSQLX): Parses, formats, lints and security-scans SQL in eight dialects, with an LSP and MCP server. Made by ajitpratap0. Works with any engine.
+- [Mnemiq](https://github.com/agenticfabriq/mnemiq): Runs a text-to-SQL engine you tune and measure on your own database, with an MCP server. Made by agenticfabriq.
+- [Performance Studio](https://github.com/erikdarlingdata/PerformanceStudio): Analyzes SQL Server execution plans and finds missing indexes, with an MCP server. Made by erikdarlingdata. Works with any engine.
+- [PostgresAI](https://github.com/postgres-ai/postgresai): Gives agents Postgres skills, health checks and telemetry from a CLI or MCP. Made by Postgres.ai. Works with Claude Code, Codex, Cursor.
+- [RushDB](https://github.com/rush-db/rushdb): Database with graph, vector and analytics on the same records and a live schema agents read before querying. Made by RushDB. Works with any engine.
+- [SchemaGate](https://github.com/ashishsinha1602/schemagate): Limits a text-to-SQL agent to the tables the caller may read by pruning the schema with row-level security in mind. Made by ashishsinha1602. Works with Gemini CLI.
+- [Tabularis](https://github.com/TabularisDB/tabularis): Provides a desktop SQL workspace with many database drivers and a built-in MCP server for agents. Made by TabularisDB. Works with Claude Code, Cursor.
+- [vi-sql](https://github.com/kopecmaciej/vi-sql): Browses SQL databases from a terminal UI. Made by kopecmaciej. Works with any engine.
 
 ## Data and analytics
 
+- [AVA](https://github.com/antvis/AVA): Visual analytics library built for agents to explore data and produce charts. Made by AntV. Works with any engine.
+- [DataChain](https://github.com/datachain-ai/datachain): Builds typed, versioned datasets over files in S3, GCS and Azure that agents can query. Made by DataChain. Works with Claude Code, Codex.
 - [DuckDB](https://github.com/duckdb/duckdb): DuckDB is a command line tool agents lean on. The research files it under data wrangling: SQL over local files. Made by duckdb. Works with any engine.
+- [Google Health CLI](https://github.com/Google-Health-API/google-health-cli): Command line tool for the Google Health API with skills that let agents read health data. Made by Google. Works with any engine.
 - [gron](https://github.com/tomnomnom/gron): Gron is a command line tool agents lean on. The research files it under data wrangling: greppable JSON. Made by tomnomnom. Works with any engine.
+- [Jupyter AI Agents](https://github.com/datalayer/jupyter-ai-agents): Lets agents chat with and run code in JupyterLab notebooks. Made by datalayer.
+- [ktx](https://github.com/Kaelio/ktx): Gives agents a context layer over analytical databases so they can query company data accurately. Made by Kaelio. Works with Claude Code, Codex.
+- [MXCP](https://github.com/raw-labs/mxcp): Turns dbt and DuckDB data into governed MCP tools for agents. Made by raw-labs. Works with Claude Code.
+- [Notebook Intelligence](https://github.com/plmbr/notebook-intelligence): JupyterLab extension that brings Claude Code, Copilot and other LLMs into notebooks. Made by Notebook Intelligence. Works with Claude Code, GitHub Copilot.
+- [Ontology Anything](https://github.com/gogoymh/ontology-anything): Turns text, PDFs, Office files, images, audio and video into a verified ontology with provenance. Made by gogoymh. Works with any engine.
+- [Open Ontologies](https://github.com/fabio-rovai/open-ontologies): Plans, applies and rolls back changes to a production ontology with a blast-radius report. Made by fabio-rovai.
+- [OpenConstructionEstimate DDC CWICR](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR): Gives agents an open, multilingual construction cost database with semantic search over work items and resources. Made by datadrivenconstruction. Works with Claude Code, Antigravity.
+- [pbi-cli](https://github.com/MinaSaad1/pbi-cli): Lets an agent work with Power BI semantic models and reports from a CLI built for low token use. Made by MinaSaad1. Works with Claude Code.
+- [pbir.tools](https://github.com/maxanatsko/pbir.tools): Lets an agent browse, edit, validate and publish Power BI PBIR reports from the terminal. Made by maxanatsko. Works with Claude Code, Codex, GitHub Copilot.
 - [pgcli](https://github.com/dbcli/pgcli): Pgcli is a command line tool agents lean on. The research files it under data wrangling: Postgres client. Made by dbcli. Works with any engine.
 - [qsv](https://github.com/dathere/qsv): Qsv is a command line tool agents lean on. The research files it under data wrangling: CSV toolkit. Made by dathere. Works with any engine.
+- [Retentioneering](https://github.com/retentioneering/retentioneering-tools): Python toolkit, MCP server and skills that let agents run reproducible clickstream and event log analytics. Made by retentioneering.
+- [Saiku](https://github.com/spiculedata/saiku): Serves one semantic-layer cube to Excel, dashboards and agents over MCP. Made by spiculedata.
 - [sd](https://github.com/chmln/sd): Sd is a command line tool agents lean on. The research files it under data wrangling: find and replace. Made by chmln. Works with any engine.
+- [sheets-cli](https://github.com/gmickel/sheets-cli): Google Sheets CLI with agent skills to read, write and update cells by key. Made by gmickel. Works with Claude Code, Codex.
+- [sim-cli](https://github.com/svd-ai-lab/sim-cli): Parses CAE simulation files so agents can read them. Made by svd-ai-lab. Works with Claude Code.
+- [Sling](https://github.com/slingdata-io/sling-cli): Moves data between databases, files and APIs, with an MCP server for agents. Made by slingdata-io. Works with any engine.
+- [StatsPAI](https://github.com/brycewang-stanford/StatsPAI): Python library for causal inference and econometrics designed for agents to call. Made by brycewang-stanford. Works with any engine.
+- [UnifiedModel](https://github.com/alibaba/UnifiedModel): Semantic layer that models enterprise entities and relations once so agents can query them through SPL, MCP or REST. Made by Alibaba. Works with any engine.
 
 ## Cloud and infrastructure
 
+- [AgentReach](https://github.com/bojieli/agentreach): Lets a coding agent work on any machine you can reach over SSH without installing the agent on that server. Made by bojieli. Works with Claude Code, Codex.
 - [Azure CLI](https://github.com/Azure/azure-cli): Official CLI for managing Azure resources, App Services, and Azure OpenAI instances. Made by Azure. Works with any engine.
 - [cloudflared](https://github.com/cloudflare/cloudflared): Cloudflared is a command line tool agents lean on. The research files it under cloud and service CLIs: tunnels to local servers. Made by cloudflare. Works with any engine.
+- [CloudSlash](https://github.com/wearedevilabs/CloudSlash-Core): Finds unused cloud resources, shows what depends on them and deletes them safely with undo. Made by wearedevilabs. Works with any engine.
 - [Docker Engine (Moby)](https://github.com/moby/moby): Containers. Needed by most sandboxes in category F. Made by moby. Works with any engine.
+- [Emisar](https://github.com/AndrewDryga/emisar): Lets agents investigate and operate infrastructure through declared actions bounded by policy and host checks, with approvals. Made by AndrewDryga. Works with any engine.
 - [gcloud](https://cloud.google.com/sdk): CLI tool to manage Google Cloud compute instances, Cloud Run, Storage, and Kubernetes clusters. Made by Google Cloud. Works with any engine.
+- [InspireSkill](https://github.com/realZillionX/InspireSkill): Lets an agent dispatch GPU jobs, connect notebooks, sync storage and read training metrics on the Inspire compute platform through a CLI and skill. Made by realZillionX. Works with Claude Code, Codex.
+- [kom](https://github.com/weibaohui/kom): Manages Kubernetes resources from an SDK or as an MCP server, including SQL queries over resources. Made by weibaohui. Works with any engine.
 - [kubectl](https://github.com/kubernetes/kubectl): Kubectl is a command line tool agents lean on. The research files it under containers and infrastructure: Kubernetes. Made by kubernetes. Works with any engine.
+- [kubefwd](https://github.com/txn2/kubefwd): Forwards many Kubernetes services to your local machine for development. Made by txn2. Works with any engine.
+- [mirrord](https://github.com/metalbear-co/mirrord): Lets a local process or agent environment run as if it were a pod in your Kubernetes cluster, with real env vars, DNS and traffic. Made by MetalBear. Works with Claude Code.
 - [mkcert](https://github.com/FiloSottile/mkcert): Mkcert is a command line tool agents lean on. The research files it under cloud and service CLIs: local HTTPS certificates. Made by FiloSottile. Works with any engine.
 - [OpenTofu](https://github.com/opentofu/opentofu): Community driven, open source fork of Terraform for declarative multi cloud infrastructure. Made by opentofu. Works with any engine.
+- [PinMe](https://github.com/glitternetwork/pinme): Deploys a frontend with a single command, with Claude Code skills. Made by glitternetwork. Works with Claude Code.
+- [Proximo](https://github.com/john-broadway/proximo): Manages Proxmox servers with plans, receipts and rollback, for agents and people. Made by john-broadway. Works with any engine.
 - [Pulumi](https://github.com/pulumi/pulumi): Pulumi is a command line tool agents lean on. The research files it under containers and infrastructure: infrastructure as code. Made by pulumi. Works with any engine.
+- [purple](https://github.com/erickochen/purple): Manages SSH hosts and config in the terminal, syncs with cloud providers and tunnels, and exposes an MCP server for agents. Made by erickochen.
 - [Railway CLI](https://github.com/railwayapp/cli): Railway CLI is a command line tool agents lean on. The research files it under cloud and service CLIs: Railway. Made by railwayapp. Works with any engine.
+- [self-host](https://github.com/ajnart/self-host): Single binary that installs and runs self-hosted apps, with plain commands an agent can call. Made by ajnart. Works with any engine.
 - [sentry-cli](https://github.com/getsentry/sentry-cli): sentry-cli is a command line tool agents lean on. The research files it under cloud and service CLIs: releases and source maps. Made by getsentry. Works with any engine.
+- [spotinfo](https://github.com/alexei-led/spotinfo): Shows Spot instance pricing, savings and interruption rates across AWS, GCP and Azure. Made by alexei-led. Works with any engine.
+- [StackQL](https://github.com/stackql/stackql): Lets an agent query, provision and operate cloud, SaaS and API resources with SQL. Made by stackql. Works with any engine.
 - [Supabase CLI](https://github.com/supabase/cli): Local Supabase stack and migrations. Made by supabase. Works with any engine.
+- [Temps](https://github.com/gotempsh/temps): Self-hosted platform for deployments, analytics, error tracking and more, with a CLI and skills for agents. Made by Temps. Works with Claude Code, Codex, OpenCode.
 - [Terraform](https://github.com/hashicorp/terraform): Declarative tool to build, change, and version cloud infrastructure across multiple providers. Made by hashicorp. Works with any engine.
+- [TerraVision](https://github.com/patrickchugh/terravision): Draws cloud architecture diagrams from Terraform and turns diagrams back into Terraform via an MCP server. Made by patrickchugh. Works with Claude Code.
+- [Vast.ai CLI](https://github.com/vast-ai/vast-cli): Lets an agent rent and manage Vast.ai GPU instances from the command line, with an agent skill. Made by Vast.ai. Works with Claude Code.
 - [Wrangler](https://github.com/cloudflare/workers-sdk): Wrangler is a command line tool agents lean on. The research files it under cloud and service CLIs: Cloudflare Workers. Made by cloudflare. Works with any engine.
 
 ## Monitoring and errors
 
+- [Agent Flow](https://github.com/patoles/agent-flow): Shows Claude Code agent orchestration in real time, so you can watch agents branch and coordinate. Made by patoles. Works with Claude Code.
+- [agent-crop](https://github.com/oriliz/agent-crop): Records where coding agent time goes and feeds reviews back into agent instructions and skills. Made by oriliz. Works with Claude Code, Codex.
+- [agentbus](https://github.com/StaysUp/agentbus): Gateway that records every model call, its cost and the full conversation from different coding agents. Made by StaysUp. Works with Claude Code, Codex.
+- [agenttrail](https://github.com/sodiumsun/agenttrail): Local live map showing what each coding agent is working on in a project. Made by sodiumsun. Works with Claude Code.
+- [agtop](https://github.com/ldegio/agtop): top style terminal view for monitoring coding agent sessions. Made by ldegio. Works with Claude Code, Codex.
+- [ai-observer](https://github.com/tobilg/ai-observer): Collects OpenTelemetry data from coding agents into a local store so you can see their activity in one place. Made by tobilg. Works with Claude Code, Codex, Gemini CLI.
+- [ATaC](https://github.com/ATaC-team/ATaC): Records and replays agent trajectories. Made by ATaC-team.
+- [ax](https://github.com/Necmttn/ax): Local observability and memory layer for coding agents. Made by Necmttn. Works with Claude Code, Codex.
 - [cctop](https://github.com/stefanprodan/cctop): Live top style monitor for Claude Code sessions. Made by stefanprodan. Works with Claude Code.
 - [claude-code-otel](https://github.com/ColeMurray/claude-code-otel): A comprehensive observability solution for monitoring Claude Code usage, performance, and costs. Made by ColeMurray. Works with Claude Code.
+- [claude-tap](https://github.com/liaohch3/claude-tap): Intercepts coding agent API traffic and shows it in a local trace viewer. Made by liaohch3. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI.
+- [ClawMetry](https://github.com/vivekchand/clawmetry): Monitors agent sessions, tool calls, tokens and spend. Made by vivekchand. Works with Claude Code, Codex, Cursor.
+- [Codex Trajectory](https://github.com/icesixgod/codex-trajectory): Shows local Codex task logs as readable trajectories, with private data handled carefully. Made by icesixgod. Works with Codex.
+- [Coralogix CLI](https://github.com/coralogix/cx-cli): Lets an agent query and manage Coralogix logs and observability data from the command line, with agent skills included. Made by Coralogix. Works with any engine.
+- [FailproofAI](https://github.com/FailproofAI/failproofai): Captures every agent harness run and enforces runtime policies for reliability. Made by FailproofAI. Works with Claude Code, Codex.
+- [Flameox](https://github.com/morluto/flameox): Gives agents runtime evidence to profile and fix hotspots. Made by morluto.
+- [HomeButler](https://github.com/Higangssh/homebutler): Reports what changed on your servers through a single binary with a built-in MCP server. Made by Higangssh. Works with any engine.
+- [lazyagent](https://github.com/illegalstudio/lazyagent): Monitors coding agents from one terminal. Made by illegalstudio. Works with Claude Code, Cursor, OpenCode.
 - [lemmy (claude-trace)](https://github.com/badlogic/lemmy): Wrapper around tool using LLMs for agentic workflows. Made by badlogic. Works with Claude Code.
+- [LoongSuite Pilot](https://github.com/alibaba/loongsuite-pilot): Collects telemetry from coding agents as OpenTelemetry events covering tokens, cost, traces and security audit. Made by Alibaba. Works with Claude Code, Codex, Cursor.
+- [MCP Shark](https://github.com/mcp-shark/mcp-shark): Captures and inspects traffic between your IDE and MCP servers for debugging and forensics. Made by mcp-shark. Works with any engine.
+- [mcpsnoop](https://github.com/kerlenton/mcpsnoop): Sits between an AI client and an MCP server and shows every call live, and can fail CI on bad calls. Made by kerlenton. Works with Claude Code, Codex.
+- [OpenLIT](https://github.com/openlit/openlit): OpenTelemetry-based observability for agents and LLMs with evals, guardrails, prompt management and cost tracking. Made by OpenLIT. Works with Claude Code, Codex.
+- [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay): Records agent runs so you can replay, fork and debug them with any model. Made by Continuum-AI-Corp. Works with any engine.
+- [Tracekit](https://github.com/Cygnux-Labs/Tracekit): Records what agents do, approves or blocks each tool call by policy and produces a signed, verifiable log. Made by Cygnux-Labs. Works with any engine.
+- [zoetrope](https://github.com/furkankly/zoetrope): Shows a Claude Code or Codex session as a live flow graph in the terminal or browser. Made by furkankly. Works with Claude Code, Codex.
 
 ## Security
 
+- [0security](https://github.com/0sec-labs/0security): Scans code, dependencies and LLM usage for security issues from a CLI, web console or CI. Made by 0sec-labs. Works with any engine.
 - [1Password shell plugins](https://github.com/1Password/shell-plugins): Inject credentials without files. Made by 1Password. Works with any engine.
+- [2password](https://github.com/kitlangton/2password): Lets coding agents find, use and save secrets without exposing them. Made by kitlangton. Works with any engine.
+- [ADR](https://github.com/uber/ADR): Monitors enterprise AI agents for threats, benchmarks their security and records what they do. Made by Uber. Works with Claude Code, Codex, Cursor.
+- [Adrian](https://github.com/secureagentics/Adrian-OSS): Monitors and controls AI agents at runtime to catch malicious tool use, prompt injection and policy drift. Made by secureagentics. Works with any engine.
+- [Aegis](https://github.com/Justin0504/Aegis): Enforces runtime policies on AI agents with a cryptographic audit trail, human approvals and a kill switch, without code changes. Made by Justin0504. Works with Claude Code.
 - [age](https://github.com/FiloSottile/age): Age is a command line tool agents lean on. The research files it under security scanning: file encryption. Made by FiloSottile. Works with any engine.
+- [Agent Audit](https://github.com/HeadyZhang/agent-audit): Scans agent code for prompt injection and MCP config risks. Made by HeadyZhang. Works with any engine.
+- [Agent BOM](https://github.com/koda-ai-studio/agent-bom): Lists every agent, MCP server and AI package and what it can reach. Made by koda-ai-studio.
+- [Agent OPFOR](https://github.com/KeyValueSoftwareSystems/agent-opfor): Runs adversary emulation against AI agents and MCP servers to test their defences. Made by KeyValueSoftwareSystems. Works with any engine.
+- [Agent Safe Pipeline](https://github.com/decionis/agent-safe-pipeline): Puts an authorisation gateway in front of actions agents take, such as payments, price changes or deployments, before they commit. Made by decionis. Works with any engine.
+- [Agentic Bug Hunter](https://github.com/awarexone/Agentic-Bug-Hunter): Supports authorised bug bounty hunting with an AI toolkit. Made by awarexone.
+- [Agentic Radar](https://github.com/splx-ai/agentic-radar): Scans LLM agent workflows for security risks. Made by splx-ai. Works with any engine.
+- [AgentLeak](https://github.com/yagobski/agentleak): Tests agents and multi-agent systems for data leaks across tool calls and memory. Made by yagobski. Works with any engine.
+- [AgentLint](https://github.com/mauhpr/agentlint): Checks a coding agent's proposed file changes and shell commands locally and blocks risky patterns. Made by mauhpr. Works with Claude Code, Codex, Cursor, Gemini CLI.
+- [AgentSeal](https://github.com/getagentseal/agentseal): Scans your machine for dangerous skills and MCP configs and watches for supply chain attacks. Made by AgentSeal. Works with any engine.
+- [AgentShield](https://github.com/affaan-m/agentshield): Scans agent configurations, MCP servers and tool permissions for security problems. Made by affaan-m. Works with Claude Code.
+- [AIFW](https://github.com/securetron-gh/aifw): Controls AI agent identity and access and filters inference traffic as a firewall. Made by Securetron. Works with any engine.
+- [Aperture](https://github.com/therandomsecurityguy/aperture): Shows what your agents are doing and lets you enforce rules on them. Made by therandomsecurityguy. Works with any engine.
+- [Argus](https://github.com/gy15901580825/Argus): Red-teams AI agents with bundled probes mapped to OWASP, MITRE ATLAS and NIST. Made by gy15901580825.
+- [ARL-Next](https://github.com/owl234/ARL-Next): Maps and monitors an organisation's attack surface for authorised testing, with an MCP server. Made by owl234. Works with any engine.
+- [ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Runs authorised penetration tests from Claude Code with MCP tools, coordination and evidence capture. Made by sresarehumantoo. Works with Claude Code.
+- [Authsome](https://github.com/agentrhq/authsome): Keeps agents signed in to services through OAuth or API keys without the agent ever seeing the credentials. Made by agentrhq. Works with Claude Code.
+- [AutoRedTeam Orchestrator](https://github.com/Coff0xc/AutoRedTeam-Orchestrator): Audits MCP and AI attack surfaces locally, gated on evidence of an authorised engagement. Made by Coff0xc.
 - [awesome-mcp-best-practices](https://github.com/lirantal/awesome-mcp-best-practices): Build Awesome MCPs with Awesome Best Practices for MCP Servers and MCP Clients. Made by lirantal.
 - [awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security): MCP (Model Context Protocol) Security. Made by Puliczek.
+- [AXguard](https://github.com/awarexone/AXguard): Scans vibe-coded projects for security vulnerabilities and helps fix them before shipping. Made by awarexone. Works with Claude Code.
+- [BlitzStrike](https://github.com/shinthink/blitzstrike): Runs security audits through MCP: reconnaissance, analysis and validation before report. Made by shinthink. Works with any engine.
+- [BugTraceAI](https://github.com/BugTraceAI/BugTraceAI): Self-hosted web penetration testing suite with agentic scanning and MCP integration for authorised testing. Made by BugTraceAI. Works with any engine.
 - [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review): Security review GitHub Action using Claude to analyze code changes for security vulnerabilities. Made by anthropics. Works with Claude Code.
+- [Claudit Sec](https://github.com/HarmonicSecurity/claudit-sec): Audits MCP servers, extensions, plugins, connectors and permissions in Claude Desktop and Claude Code on macOS. Made by HarmonicSecurity. Works with Claude Code.
+- [CloudSword](https://github.com/wgpsec/cloudsword): Helps cloud tenants find and test cloud security risks, with an MCP server. Made by wgpsec. Works with any engine.
+- [CodeInspectus](https://github.com/Synvoya/codeinspectus): Scans AI-written apps for security issues with several engines. Made by Synvoya. Works with Claude Code, Codex, Cursor.
+- [Coral](https://github.com/withcoral/coral): Gives agents scoped permissions and custom tools for working with sensitive enterprise systems through an MCP gateway. Made by withcoral.
+- [Cordum](https://github.com/cordum-io/cordum): Checks risky agent tool calls, shell commands and production changes against policy and asks for human approval before they run. Made by Cordum. Works with any engine.
+- [Cupcake](https://github.com/eqtylab/cupcake): Enforces OPA/Rego policies on what coding agents may do. Made by eqtylab. Works with Claude Code, Cursor, Gemini CLI.
+- [CVE Intel](https://github.com/Fazmin/cve-intel): Triages CVEs with risk scores, fix plans and SBOMs, with an MCP server. Made by Fazmin. Works with any engine.
+- [CVEngine](https://github.com/hevnsnt/CVEngine): Assesses an organisation's external attack surface with continuous discovery and evidence-based vulnerability checks, and exposes results to coding agents over MCP. Made by hevnsnt. Works with any engine.
+- [CybeDefend](https://github.com/CybeDefend/cybedefend): Runs an application security audit in one command for coding agents, with MCP. Made by CybeDefend. Works with any engine.
+- [Cybersec Toolkit](https://github.com/26zl/cybersec-toolkit): Installs hundreds of security tools and runs them for an agent in a disposable, authorization-gated sandbox for authorised testing. Made by 26zl. Works with Claude Code.
 - [damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server): Damn Vulnerable MCP Server. Made by harishsg993010.
+- [Database Sentinel](https://github.com/Farenhytee/database-sentinel): Audits Supabase projects for RLS mistakes, exposed keys and risky functions. Made by Farenhytee. Works with Claude Code.
+- [Deoptfuscator](https://github.com/Gyoonus/deoptfuscator): Removes counter-based opaque predicates from Android apps with a proof for each removal, through a CLI and MCP server. Made by Gyoonus. Works with Claude Code.
+- [DexSQL](https://github.com/LSPosed/dexsql-release): Lets an agent query Android APK and DEX files with SQL. Made by LSPosed. Works with any engine.
+- [Doberman Core](https://github.com/DobermanCore/Doberman-Core): Checks every input, output and tool call an agent makes and blocks unsafe actions before they run. Made by DobermanCore.
+- [EMILIA Protocol](https://github.com/emiliaprotocol/emilia-protocol): Enforces customer-owned limits on what autonomous agents may do at executor boundaries and records audit evidence of each action. Made by emiliaprotocol. Works with any engine.
+- [FofaMap](https://github.com/asaotomo/FofaMap): Maps internet-facing assets with FOFA and Nuclei, validates findings and writes reports, via CLI, MCP, skill or REST. Made by asaotomo. Works with any engine.
+- [Gate](https://github.com/GaaraZhu/gate): Sits between your data and AI to control what is shared. Made by GaaraZhu.
+- [Geiger](https://github.com/Atomburstofficial/geiger): Lists every agent, MCP server, plugin and AI extension on a machine in one read-only command. Made by Atomburstofficial. Works with Claude Code.
+- [gh-aw MCP Gateway](https://github.com/github/gh-aw-mcpg): Runs the MCP gateway that GitHub Agentic Workflows use to route and control agents' tool calls. Made by GitHub. Works with GitHub Copilot.
+- [ghidra-cli](https://github.com/akiselev/ghidra-cli): Runs Ghidra headless from the command line with JSON output so agents can analyze and decompile binaries. Made by akiselev. Works with Claude Code.
+- [Gori](https://github.com/hahwul/gori): Intercepts HTTP traffic for authorised pentesting. Made by hahwul. Works with any engine.
+- [gryph](https://github.com/safedep/gryph): Adds a security layer that watches and controls what AI coding agents do. Made by SafeDep. Works with Claude Code, Cursor, OpenCode, Gemini CLI.
+- [Guardana](https://github.com/guardana/guardana): Checks model files, live endpoints, MCP servers and agent traces for security issues and records evidence. Made by guardana.
+- [HOL Guard](https://github.com/hashgraph-online/hol-guard): Blocks risky agent tools, secret access and prompt injection, and cuts token spend. Made by hashgraph-online. Works with any engine.
+- [IAM Policy Autopilot](https://github.com/awslabs/iam-policy-autopilot): Analyzes application code to draft baseline AWS IAM policies that agents and developers can then refine. Made by AWS. Works with any engine.
+- [IDA NO MCP](https://github.com/P4nda0s/IDA-NO-MCP): Exports IDA Pro decompilation output as source files so an AI coding tool can read and search a binary's code without an MCP server. Made by P4nda0s. Works with Claude Code, Cursor.
+- [IronCurtain](https://github.com/provos/ironcurtain): Runs autonomous agents in a secure runtime with policy written in plain English. Made by provos. Works with any engine.
+- [Jarvis Registry](https://github.com/ascending-llc/jarvis-registry): Connects copilots and agents to enterprise tools through one MCP and agent gateway with identity and access control. Made by ascending-llc.
+- [Jentic One](https://github.com/jentic/jentic-one): Connects agents to real APIs through a self-hosted layer that scopes access and keeps credentials away from the agent. Made by jentic. Works with Claude Code, Codex.
+- [Keypaste](https://github.com/notinferred/keypaste): Keeps secrets in a local KeePass file and gives agents a secret only after your approval or a rule you set. Made by notinferred. Works with any engine.
+- [lacp](https://github.com/0xNyk/lacp): Adds local policy, evidence, memory and recovery controls around Claude Code, Codex and other CLI coding agents. Made by 0xNyk. Works with Claude Code, Codex.
+- [Little Canary](https://github.com/hermes-labs-ai/little-canary): Screens agent input for prompt injection with a separate local model. Made by hermes-labs-ai. Works with Claude Code.
+- [maskit](https://github.com/xiaYuTian11/maskit): Masks private data in requests to LLMs through a local gateway and restores it in streamed replies. Made by xiaYuTian11. Works with Claude Code, Codex, Cursor.
+- [MCP Auth Proxy](https://github.com/sigbit/mcp-auth-proxy): Adds OAuth 2.1 authentication in front of any MCP server. Made by sigbit.
+- [MCP Dandan](https://github.com/82ch/MCP-Dandan): Proxies MCP traffic and flags malicious tools and behavior in real time. Made by 82ch.
 - [mcp-audit](https://github.com/apisec-inc/mcp-audit): See what your AI agents can access. Scan MCP configs for exposed secrets, shadow APIs, and AI models. Generate AI BOMs for compliance. Made by apisec-inc.
 - [mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner): Scan MCP servers for potential threats & security findings. Made by cisco-ai-defense.
 - [MCP-Security-Checklist](https://github.com/slowmist/MCP-Security-Checklist): A comprehensive security checklist for MCP based AI tools. Built by SlowMist to safeguard LLM plugin ecosystems. Made by slowmist.
 - [mcp-shield](https://github.com/riseandignite/mcp-shield): Security scanner for MCP servers. Made by riseandignite.
+- [MCPScan](https://github.com/antgroup/MCPScan): Scans MCP servers for security issues. Made by Ant Group.
 - [mcpserver-audit](https://github.com/ModelContextProtocol-Security/mcpserver-audit): mcpserver-audit: Helps you check if MCP servers are safe before using them. Examines servers for security problems, supports publishing findings in au. Made by ModelContextProtocol-Security.
+- [MCPSpy](https://github.com/alex-ilgayev/MCPSpy): Watches MCP traffic on a machine with eBPF so you can see which tools agents call and what data passes between clients and servers. Made by alex-ilgayev. Works with any engine.
+- [Medusa](https://github.com/Pantheon-Security/medusa): Scans code and Claude Code setups for security risks. Made by Pantheon-Security. Works with Claude Code.
 - [Mondoo Skill Check](https://mondoo.com/ai-agent-security): Six layer pipeline, 28 threat subcategories. Made by Mondoo Skill Check.
+- [Node9 Proxy](https://github.com/node9-ai/node9-proxy): Sets what agents and MCP servers may do, holds risky actions for review and logs every action. Made by node9-ai. Works with Claude Code, Codex, Cursor, Gemini CLI.
+- [OctoBus](https://github.com/chaitin/OctoBus): Lets agents call approved enterprise APIs through a secure local gateway. Made by Chaitin.
+- [OneCLI](https://github.com/onecli/onecli): Keeps the keys your agents use in an open-source vault. Made by onecli. Works with any engine.
+- [Parse DMARC](https://github.com/dmarcguardhq/parse-dmarc): Parses DMARC aggregate reports into a dashboard and exposes them over MCP. Made by dmarcguardhq. Works with any engine.
+- [Penthera](https://github.com/danoszz/penthera): Runs an offline security agent that checks your apps and AI coding tool setups for vulnerabilities. Made by danoszz. Works with Claude Code, Cursor.
+- [permit0](https://github.com/permit0-ai/permit0): Checks each agent action against policies before it runs and blocks what is not allowed. Made by permit0-ai.
+- [Phase](https://github.com/phasehq/phase): Manages secrets for teams and AI agents so agents can use credentials without them being pasted around. Made by Phase. Works with Claude Code, Codex.
+- [pii-guard](https://github.com/danyuchn/pii-guard): Locally removes and restores Taiwanese personal data in documents before sending them to an LLM. Made by danyuchn. Works with Claude Code.
+- [Pipelock](https://github.com/pipelab-org/pipelock): Scans agent HTTP and MCP traffic for exfiltration and prompt injection. Made by pipelab-org. Works with any engine.
 - [Planlock](https://github.com/JosephCurwin/planlock): MCP proxy: approve a plan once, drop other tool calls. Made by JosephCurwin.
+- [Prismor](https://github.com/PrismorSec/prismor): Observes agent tool calls and approves or blocks risky ones such as secret leaks and prompt injection before they run. Made by PrismorSec. Works with any engine.
+- [public-skills-builder](https://github.com/awarexone/public-skills-builder): Generates bug bounty skills for Claude Code from public HackerOne reports and writeups. Made by awarexone. Works with Claude Code.
+- [Qu1cksc0pe](https://github.com/CYB3RMX/Qu1cksc0pe): Analyzes suspicious files such as EXE, ELF and APK for malware traits, and can be driven by an agent through MCP. Made by CYB3RMX. Works with any engine.
+- [Reins](https://github.com/pegasi-ai/reins): Monitors AI agents and stops actions you did not ask for, with an audit trail. Made by Pegasi. Works with any engine.
+- [Repo Forensics](https://github.com/alexgreensh/repo-forensics): Scans agent repos, skills, plugins and MCP servers for security problems offline. Made by alexgreensh. Works with Claude Code.
+- [Rikune](https://github.com/Last-emo-boy/rikune): Lets an agent analyze and deobfuscate binaries across desktop, mobile, WASM and firmware. Made by Last-emo-boy.
+- [Rowel](https://github.com/fwdai/rowel): Stores secrets in a local encrypted vault that agents can use without seeing the keys. Made by fwdai. Works with Claude Code.
+- [RSigma](https://github.com/timescale/rsigma): Parses, lints, evaluates and converts Sigma detection rules, with MCP and LSP servers. Made by Timescale.
+- [Safe Anything](https://github.com/erkamyaman/safe-anything): Reviews code and agent setups for security holes with 110 rules across 9 languages and lockfiles. Made by erkamyaman. Works with Claude Code, Codex, Cursor.
+- [Sallyport](https://github.com/OlegSotnikov/sallyport): Runs authenticated actions for agents from a Mac vault without revealing the keys. Made by OlegSotnikov. Works with any engine.
+- [Scan Spring GO](https://github.com/sspsec/Scan-Spring-GO): Scans Spring Boot and Spring apps for known vulnerabilities, with an MCP server for authorised testing. Made by sspsec. Works with any engine.
+- [Secfoo](https://github.com/secfoo-com/secfoo): Runs SAST, secret scanning, dependency checks and threat modeling through your coding agent. Made by secfoo-com. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
+- [Secure MCP Tunnel Client](https://github.com/openai/tunnel-client): Connects private or localhost MCP servers to ChatGPT, Codex and the Responses API without exposing them publicly. Made by OpenAI. Works with Codex.
+- [Semia](https://github.com/berabuddies/Semia): Scans agent skills with static analysis to find security problems before they are installed. Made by berabuddies. Works with Claude Code, Codex.
+- [shellfirm](https://github.com/kaplanelad/shellfirm): Asks for confirmation before risky shell commands run, whether typed by an agent or a person. Made by kaplanelad. Works with any engine.
+- [ShellWard](https://github.com/jnMetaCode/shellward): Scans AI projects for hard-coded keys, personal data exposure and Chinese data-export compliance issues, and can block prompt injection at runtime. Made by jnMetaCode. Works with Claude Code.
+- [Ship Safe](https://github.com/asamassekou10/ship-safe): Scans AI-written code for security issues, checks whether each finding is real and shows the evidence, with JSON and SARIF output and no API key needed. Made by asamassekou10. Works with any engine.
+- [Signet](https://github.com/therandomsecurityguy/signet): Runs a registry that signs and logs agents and skills so you can check where they came from. Made by therandomsecurityguy.
+- [skill-security-scan](https://github.com/huifer/skill-security-scan): Scans Claude skills for security risks before you install them. Made by huifer. Works with Claude Code.
+- [SkillFortify](https://github.com/qualixar/skillfortify): Scans agent skills and plugins for security issues and makes an SBOM. Made by qualixar. Works with Claude Code.
+- [SkillShield](https://github.com/skillshield-hq/skillshield): Scans agent skills for prompt-injection, data-exfiltration and malicious patterns before you install them. Made by SkillShield. Works with Claude Code.
 - [smokescreen](https://github.com/stripe/smokescreen): A simple HTTP proxy that fogs over naughty URLs. Made by stripe.
 - [Socket](https://socket.dev/blog/socket-brings-supply-chain-security-to-skills): Static analysis plus LLM over all files in a skill. Available through skills.sh results. Made by Socket.
+- [SolonGate Agent Security](https://github.com/solongate/agent-security): Enforces tool-call policies, detects secrets and audits actions of coding agents on-device. Made by solongate. Works with Claude Code, Antigravity.
 - [SOPS](https://github.com/getsops/sops): SOPS is a command line tool agents lean on. The research files it under security scanning: encrypted secrets files. Made by getsops. Works with any engine.
+- [Sponsio](https://github.com/SponsioLabs/Sponsio): Adds deterministic safety checks around AI agent actions. Made by Sponsio Labs. Works with any engine.
+- [Stroq](https://github.com/AGGIB/Stroq): Finds secrets in agent session logs and adds hooks that trace risky commands. Made by AGGIB. Works with Claude Code, Codex, Cursor.
 - [Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): A full stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation. Made by Tencent.
+- [TheAuditor](https://github.com/TheAuditorTool/Auditor): Analyses code with AST-based checks to find security and quality issues in AI-assisted projects. Made by TheAuditorTool. Works with Claude Code.
+- [ThinkWatch Lite](https://github.com/ThinkWatchProject/ThinkWatch-Lite): Runs a local gateway for Claude Code, Codex and other AI clients that switches upstreams, keeps API keys away from relays, blocks harmful tool calls and traces every request. Made by ThinkWatchProject. Works with Claude Code, Codex.
+- [Valhuntir](https://github.com/AppliedIR/Valhuntir): Helps responders run incident response and digital forensics with AI from a CLI. Made by AppliedIR. Works with any engine.
+- [Veil](https://github.com/lemonadesaltbagel/veil): Local proxy that keeps personal data and secrets out of LLM calls by pseudonymizing them. Made by lemonadesaltbagel. Works with any engine.
+- [Vestige](https://github.com/samvallad33/vestige): Adds pre-execution checks, causal memory and signed commit provenance for Claude Code, Cursor and MCP agents. Made by samvallad33. Works with Claude Code, Cursor, Gemini CLI.
+- [vibe-check](https://github.com/benavlabs/vibe-check): Checks vibe-coded apps for security problems with an AI rules file, an automated audit and a manual checklist. Made by Benav Labs. Works with Claude Code, GitHub Copilot.
 - [VibeKit](https://github.com/superagent-ai/vibekit): Run Claude Code, Gemini, Codex, or any coding agent, in a clean, isolated sandbox with sensitive data redaction and observability baked in. Made by superagent-ai. Works with Claude Code, Codex, Gemini CLI.
+- [Werbot](https://github.com/werbot/werbot): Gates every command people and agents send to servers and databases, records sessions and never hands out keys. Made by werbot. Works with any engine.
+- [Wirken](https://github.com/gebruder/wirken): Puts agents behind a gateway with identity, per-channel isolation, a credential vault and audit logs. Made by gebruder.
+- [Zanadir](https://github.com/MustacheCase/zanadir): Finds missing or toothless security checks in CI/CD pipelines. Made by MustacheCase. Works with Claude Code.
+- [ZeroID](https://github.com/highflame-ai/zeroid): Manages identities and credentials for autonomous agents. Made by Highflame.
 
 ## Sandboxes and code execution
 
+- [Agent Desktop Fleet](https://github.com/CodeGeek04/agent-desktop-fleet): Runs many sandboxed Linux desktops for agents on your computer with MCP tools. Made by CodeGeek04.
+- [Agent Sandbox](https://github.com/agent-sandbox/agent-sandbox): Runs untrusted agent code, browser use and computer use in isolated sandboxes. Made by agent-sandbox.
+- [Agent Supervisor](https://github.com/RooAGI/agent-supervisor): Runs agent processes in isolation and manages them as a sandbox. Made by RooAGI. Works with any engine.
+- [Agent Workspace Linux](https://github.com/agent-sh/agent-workspace-linux): Gives agents hidden Linux desktops and browsers for GUI and web work away from your own desktop. Made by agent-sh. Works with Claude Code, Codex.
 - [agent-sandbox (Kubernetes SIG)](https://github.com/kubernetes-sigs/agent-sandbox): agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes and reinforcement. Made by kubernetes-sigs.
+- [AgentBox](https://github.com/madarco/agentbox): Runs several coding agents in parallel, each in its own sandboxed VM, locally or in the cloud, with one command. Made by madarco. Works with Claude Code, Codex.
 - [AgentFS](https://github.com/tursodatabase/agentfs): The filesystem for agents. Made by tursodatabase.
+- [AIO Sandbox](https://github.com/agent-infra/sandbox): Runs a browser, shell, files, MCP and VS Code Server for agents in one Docker container. Made by agent-infra.
 - [Anthropic Dev Container Features](https://github.com/anthropics/devcontainer-features): Anthropic Dev Container Features, including Claude Code CLI. Made by anthropics. Works with Claude Code.
+- [Box](https://github.com/strands-agents/box): Runs AI agents in a sandbox that limits what they can execute, read, write and reach on the network, with default-deny policies and credential injection. Made by Strands Agents. Works with any engine.
 - [BoxLite](https://github.com/boxlite-ai/boxlite): The micro VM for AI agents, light enough to embed on your laptop, elastic enough to power an agentic cloud. Made by boxlite-ai.
 - [Brood Box](https://github.com/stacklok/brood-box): CLI tool for running coding agents inside hardware isolated microVMs. Made by stacklok.
 - [bubblewrap](https://github.com/containers/bubblewrap): Low level unprivileged sandboxing tool used by Flatpak and similar projects. Made by containers. Works with Claude Code, Codex.
 - [cco](https://github.com/nikvdp/cco): A thin protective layer for Claude Code. Made by nikvdp. Works with Claude Code.
+- [Claude Agent Server](https://github.com/dzhng/claude-agent-server): Runs Claude Code in a sandbox and lets you control it over a websocket. Made by dzhng. Works with Claude Code.
 - [ClaudeBox](https://github.com/RchGrav/claudebox): The Claude Code Docker Development Environment, Run Claude AI's coding assistant in a fully containerized, reproducible environment. Made by RchGrav. Works with Claude Code.
 - [claudebox (numtide)](https://github.com/numtide/claudebox): Responsible Claude Code YOLO. Made by numtide. Works with Claude Code.
+- [clawk](https://github.com/clawkwork/clawk): Gives coding agents a disposable Linux VM to work in instead of your laptop. Made by clawkwork. Works with Claude Code, Codex.
+- [clodpod](https://github.com/webcoyote/clodpod): Runs agents isolated in a macOS virtual machine. Made by webcoyote. Works with Claude Code, Codex, Cursor, Gemini CLI.
 - [Cloudflare Sandbox SDK](https://github.com/cloudflare/sandbox-sdk): Run sandboxed code environments on Cloudflare's edge network. Made by cloudflare.
 - [Cloudflare Sandboxes](https://developers.cloudflare.com/sandbox/): Execute untrusted or generated code in Linux virtual machines or isolated Workers. Made by Cloudflare.
+- [CodeRunner](https://github.com/instavm/coderunner): Runs code in a local sandbox on your own machine for an agent. Made by instavm. Works with Claude Code.
 - [coi (code on Incus)](https://github.com/coipond/coi): Give the agent a machine. Just not yours. Made by coipond.
 - [Colima](https://github.com/abiosoft/colima): Container runtimes on macOS (and Linux) with minimal setup. Made by abiosoft. Works with any engine.
+- [Containarium](https://github.com/FootprintAI/Containarium): Runs agents in isolated containers with SSH access, egress policy and GPU support. Made by FootprintAI. Works with Claude Code, Cursor.
+- [Container](https://github.com/aerovato/container): Gives agents persistent Linux workspaces for development. Made by Aerovato. Works with Claude Code.
+- [Coop](https://github.com/trailofbits/coop): Runs Claude Code and Codex inside an isolated VM. Made by Trail of Bits. Works with Claude Code, Codex.
+- [DeskDuet](https://github.com/fcwu/deskduet): Runs a Linux desktop in the browser that agents use and you can take over, with MCP. Made by fcwu.
+- [EdgeBox](https://github.com/BIGPPWONG/EdgeBox): Gives agents a local sandbox with desktop and code execution. Made by BIGPPWONG.
 - [Fence](https://github.com/fencesandbox/fence): Lightweight, container free sandbox for running commands with network and filesystem restrictions. Made by fencesandbox.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker): Secure and fast microVMs for serverless computing. Made by firecracker-microvm.
+- [GBOX](https://github.com/babelcloud/gbox): Lets agents operate Android devices, browsers and desktops in sandboxes through a CLI and MCP. Made by babelcloud. Works with any engine.
+- [GhostDesk](https://github.com/YV17labs/GhostDesk): Gives an agent a full desktop to see, click, type and run apps. Made by YV17labs. Works with any engine.
 - [GitHub Codespaces](https://docs.github.com/en/codespaces/overview): Hosted dev containers. Made by GitHub. Works with any engine.
+- [greywall](https://github.com/GreyhavenHQ/greywall): Sandboxes AI coding agents with kernel-enforced filesystem, network and syscall limits on Linux and macOS. Made by Greyhaven. Works with any engine.
 - [gVisor](https://github.com/google/gvisor): Application Kernel for Containers. Made by google.
+- [hazmat](https://github.com/dredozubov/hazmat): Contains AI agents with user isolation, sandboxed execution, network controls and backup and rollback. Made by dredozubov. Works with Claude Code.
 - [landrun](https://github.com/Zouuup/landrun): Run any Linux process in a secure, unprivileged sandbox using Landlock. Think firejail, but lightweight, user friendly, and baked into the kernel. Made by Zouuup.
 - [Leash](https://github.com/strongdm/leash): Leash by StrongDM, take your AI agents for a walk. Made by strongdm.
 - [Lima](https://github.com/lima-vm/lima): Linux virtual machines, with a focus on running containers. Made by lima-vm. Works with any engine.
 - [Matchlock](https://github.com/jingkaihe/matchlock): Matchlock secures AI agent workloads with a Linux based sandbox. Made by jingkaihe.
+- [Minimal](https://github.com/gominimal/minimal): Runs agents in isolated boxes. Made by gominimal. Works with Claude Code, Codex.
 - [Modal](https://modal.com/): High speed serverless platform spawning containerized Linux environments in seconds for agent tasks. Made by modal-labs.
 - [Modal Sandboxes](https://modal.com/docs/guide/sandboxes): Secure containers for running untrusted user or agent code. Made by Modal.
+- [Nehemiah](https://github.com/boringcomputers/nehemiah): Gives agents on-demand Linux microVMs with a browser and terminal. Made by Boring Computers. Works with any engine.
 - [OrbStack](https://orbstack.dev): Fast Docker and Linux on macOS. Made by OrbStack. Works with any engine.
 - [packnplay](https://github.com/obra/packnplay): Sandboxed execution of commands in Docker containers with automated worktree and dev container management. Made by obra.
+- [pctx](https://github.com/portofcontext/pctx): Turns agent tools and MCP servers into code that runs in secure sandboxes, saving tokens. Made by portofcontext.
 - [Podman](https://github.com/podman-container-tools/podman): Podman: A tool for managing OCI containers and pods. Made by podman-container-tools. Works with any engine.
+- [RayTrace](https://github.com/RayTrace-Inc/RayTrace): Runs agents in a local sandbox and records file access and network calls. Made by RayTrace-Inc. Works with Claude Code, Codex, Cursor.
+- [Repo Harness](https://github.com/aimpact-inc/repo-harness): Drives agents from GitHub issues in sandboxed local seats and opens PRs for review. Made by aimpact-inc. Works with Claude Code, Codex, Antigravity.
 - [Runloop](https://www.runloop.ai): Secure code sandboxes for AI agents, with evaluations. Made by Runloop.
+- [SandVault](https://github.com/webcoyote/sandvault): Runs AI agents isolated in a separate macOS user account with sandbox-exec. Made by webcoyote. Works with Claude Code, Codex, Antigravity.
 - [shai](https://github.com/colony-2/shai): Sandboxing shell for ai coding agents. Made by colony-2.
 - [smolvm](https://github.com/smol-machines/smolvm): An embeddable, portable, branchable virtual machine to safely run Agents locally. Made by smol-machines.
 - [Sprites](https://sprites.dev): Full Linux computers designed for agents, persistent or disposable, with checkpoint and restore. Made by not checked.
+- [tsk-tsk](https://github.com/dtormoen/tsk-tsk): Runs coding agent automation in sandboxes. Made by dtormoen. Works with Claude Code.
 - [Vercel Sandbox](https://github.com/vercel/sandbox): Vercel Sandbox is an ephemeral compute primitive designed to safely run untrusted or user generated code. Made by vercel.
+- [VibePod](https://github.com/VibePod/vibepod-cli): Runs coding agents in isolated containers with local metrics and traffic tracking. Made by VibePod. Works with Claude Code.
+- [Wassette](https://github.com/microsoft/wassette): Runs WebAssembly components as sandboxed tools for agents through MCP. Made by Microsoft.
+- [WebCodex](https://github.com/yyjeqhc/webcodex): Gives cloud agents a real development environment on your own machines. Made by yyjeqhc. Works with Claude Code, Codex.
+- [Worktree Compose](https://github.com/mostafasudo/worktree-compose): Gives each git worktree its own Docker Compose ports, database and containers so agents can work in parallel. Made by mostafasudo. Works with Claude Code.
 - [yolobox](https://github.com/finbarr/yolobox): Let your AI go full send. Your home directory stays home. Made by finbarr.
+- [yomado](https://github.com/chekusu/yomado): Creates macOS virtual displays for computer-use agents, with a skill to set up and manage them. Made by chekusu. Works with Claude Code, Codex.
+- [Zerobox](https://github.com/afshinm/zerobox): Sandboxes any command with file, network and credential controls, using the Codex runtime. Made by afshinm. Works with Codex.
 
 ## Browsers and scraping
 
+- [advai-cli](https://github.com/advai-x/advai-cli): Local CLI that combines agent skills, browser automation, knowledge bases and terminal AI chat. Made by advai-x.
+- [Agent Browser CLI](https://github.com/sleepinginsummer/agent-browser-cli): Lets an agent scan tabs, run page JS, take screenshots and upload files through Chrome. Made by sleepinginsummer. Works with Claude Code.
+- [agent-chrome-relay](https://github.com/aindeev/agent-chrome-relay): Lets AI agents use your signed-in Chrome in background tabs. Made by aindeev. Works with Claude Code.
+- [AIPex](https://github.com/AIPexStudio/AIPex): Lets an agent automate your existing browser from an extension, without moving to a new browser. Made by AIPexStudio.
+- [API Anything](https://github.com/goodnight000/api-anything): Turns a website into an API an agent can call by learning from its frontend. Made by goodnight000. Works with Claude Code.
+- [Ardia](https://github.com/ardia-browser/ardia): Chromium browser with a CLI that your own agents can drive. Made by ardia-browser. Works with Claude Code, Codex.
+- [BeatBrowser](https://github.com/BeatAPI/BeatBrowser): Turns your own Chrome into a browser agents can drive, without moving logins. Made by BeatAPI. Works with Claude Code, Codex, Antigravity.
+- [Browsentic](https://github.com/imshaikot/browsentic): Adds a side panel to your logged-in browser that is driven by the coding agent subscription you already use. Made by imshaikot. Works with Claude Code, Codex, Antigravity.
+- [Browser Harness](https://github.com/browser-use/browser-harness): Lets a coding agent use your real Chrome while you are logged in. Made by Browser Use. Works with Claude Code, Codex, Cursor.
+- [browser-debugger-cli](https://github.com/szymdzum/browser-debugger-cli): Lets coding agents drive and debug Chrome from the shell with short commands for DOM, network, console and raw CDP. Made by szymdzum. Works with Claude Code.
+- [browser-relay](https://github.com/reliefeai/browser-relay): Skill and CLI that let agents use your logged-in Chrome locally or across machines. Made by reliefeai. Works with Claude Code, Codex, Gemini CLI.
+- [BYOB](https://github.com/wxtsky/byob): Lets an agent use the Chrome you already have open. Made by wxtsky. Works with Claude Code, Cursor.
+- [chrome-agent](https://github.com/captivus/chrome-agent): Gives coding agents a CLI to drive Chrome over the DevTools Protocol, with several agents able to share one browser using separate event subscriptions. Made by captivus. Works with Claude Code.
 - [Claude computer use / browser use SDK](https://github.com/anthropics/claude-quickstarts): SDK runs the click/type loop and sends actions to drivers. Made by Anthropic. Works with Claude Code.
 - [curl](https://github.com/curl/curl): Command line tool for transferring data with URLs across HTTP, HTTPS, FTP, and WebSockets. Made by curl. Works with any engine.
+- [easi.run](https://github.com/julianosig/easi.run): Runs self-hosted Chrome sessions that agents drive over MCP, with live human takeover and saved profiles. Made by julianosig.
+- [ego-lite](https://github.com/citrolabs/ego-lite): Gives coding agents a browser for automation that shares your logged-in browser state without disturbing your own browsing. Made by citrolabs. Works with Claude Code, Codex.
+- [Endoplexity](https://github.com/Endokelp/Endoplexity): Controls a browser with agents running on your own Claude or Cursor subscription. Made by Endokelp. Works with Claude Code, Cursor.
+- [FSB](https://github.com/fullselfbrowsing/FSB): Lets an agent automate Chrome by reading the page DOM, from an extension or MCP client. Made by fullselfbrowsing.
+- [Hanzi Browse](https://github.com/hanzili/hanzi-browse): Lets any AI agent use your local browser. Made by hanzili. Works with Claude Code, Codex.
 - [HTTPie](https://github.com/httpie/cli): User friendly command line HTTP client with JSON formatting and syntax highlighting. Made by httpie. Works with any engine.
+- [Hycli](https://github.com/Hybirdss/Hycli): Turns website tasks into verified CLI and MCP actions with a local dashboard. Made by Hybirdss. Works with any engine.
+- [Interceptor](https://github.com/Hacker-Valley-Media/Interceptor): Gives agents browser automation and computer use on your signed-in browser, macOS apps and real iPhones through one CLI and MCP server. Made by Hacker-Valley-Media. Works with any engine.
+- [jina-cli](https://github.com/geekjourneyx/jina-cli): CLI that wraps the Jina AI Reader API so an agent can fetch a URL and get it back as Markdown, text or HTML. Made by geekjourneyx. Works with Claude Code.
+- [Libretto](https://github.com/cashew-labs/libretto): Lets coding agents build and maintain reliable browser automations. Made by cashew-labs. Works with Claude Code, Codex.
+- [oc](https://github.com/only-cli/oc): Turns a website into a compact CLI so agents can browse with few tokens. Made by only-cli. Works with Claude Code.
+- [Open Browser Use](https://github.com/iFurySt/open-browser-use): Lets agents automate a real Chrome through a CLI and SDKs. Made by iFurySt. Works with any engine.
+- [open-web-bridge](https://github.com/woniu9524/open-web-bridge): CLI that lets agents drive your real Chrome with logged-in sessions and live tabs. Made by woniu9524. Works with OpenCode.
+- [OpenBrowser](https://github.com/billy-enrizky/openbrowser-ai): Automates a browser through CDP with an agent that writes and runs Python code. Made by billy-enrizky. Works with any engine.
+- [OpenCLI](https://github.com/jackwener/OpenCLI): Turns websites into CLI commands and drives your logged-in Chrome for agents, with many built-in site adapters. Made by jackwener. Works with Claude Code, Cursor.
+- [OpenTabs](https://github.com/opentabs-dev/opentabs): Lets an agent call web app APIs through your browser. Made by opentabs-dev. Works with Claude Code.
+- [Page Agent](https://github.com/alibaba/page-agent): Controls web interfaces with natural language through an in-page JavaScript GUI agent. Made by Alibaba.
 - [Playwright](https://github.com/microsoft/playwright): Headless Chromium, Firefox, and WebKit automation CLI used by agents for end to end testing and scraping. Made by microsoft. Works with any engine.
 - [Puppeteer](https://github.com/puppeteer/puppeteer): Puppeteer is a command line tool agents lean on. The research files it under browser and web: Chrome automation. Made by puppeteer. Works with any engine.
+- [Scrapling](https://github.com/D4Vinci/Scrapling): Scrapes and crawls websites, from single requests to full crawls, for agents that need web data. Made by D4Vinci. Works with any engine.
+- [Servo Fetch](https://github.com/konippi/servo-fetch): Fetches and renders web pages and returns Markdown, JSON or screenshots with no Chromium. Made by konippi. Works with any engine.
+- [Snapgent Connector](https://github.com/herdodp/snapgent-connector): Connects a browser AI chat to many apps through MCP with a browser extension. Made by herdodp. Works with any engine.
+- [Spider](https://github.com/spider-rs/spider): Crawls and scrapes the web quickly, for agents that need web data. Made by spider-rs. Works with any engine.
 - [Stagehand](https://github.com/browserbase/stagehand): Stagehand is a command line tool agents lean on. The research files it under browser and web: browser SDK. Made by browserbase. Works with any engine.
+- [Steel Browser](https://github.com/steel-dev/steel-browser): Provides a browser sandbox API that agents use to automate the web. Made by Steel.
 - [surf-cli](https://github.com/nicobailon/surf-cli): The CLI for AI agents to control Chrome. Zero config, agent agnostic. Made by nicobailon.
+- [Terminal Browser](https://github.com/zenbu-labs/terminal-browser): Runs a real browser inside the terminal that coding agents can use. Made by zenbu-labs. Works with Claude Code.
 - [xh](https://github.com/ducaale/xh): Xh is a command line tool agents lean on. The research files it under browser and web: friendly HTTP client. Made by ducaale. Works with any engine.
+
+## Web search
+
+- [Agent Fusion](https://github.com/krokozyab/Agent-Fusion): Runs local semantic search over your code and documents for agents. Made by krokozyab. Works with Claude Code, Codex.
+- [Ask Search](https://github.com/ythx-101/ask-search): Gives agents self-hosted web search through SearXNG via a CLI and MCP server. Made by ythx-101. Works with Claude Code, Antigravity.
+- [Code Context Engine](https://github.com/elara-labs/code-context-engine): Indexes your codebase so agents search it instead of reading whole files. Made by Elara Labs. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
+- [DDGS](https://github.com/deedy5/ddgs): Aggregates results from many web search services, with an MCP server. Made by deedy5. Works with any engine.
+- [fast-resume](https://github.com/angristan/fast-resume): Searches past coding agent sessions so you can resume them. Made by angristan. Works with Claude Code, Codex.
+- [FatSearch](https://github.com/fatsearch/fatsearch): Lets agents search and read the web with few tokens from a CLI or MCP. Made by fatsearch. Works with any engine.
+- [GitHits CLI](https://github.com/githits-com/githits-cli): Gives coding agents code context and examples from GitHits. Made by GitHits. Works with any engine.
+- [Google News Scraper](https://github.com/lewisdonovan/google-news-scraper): Fetches Google News search results, topics and top stories as JSON. Made by lewisdonovan. Works with any engine.
+- [greeg](https://github.com/thiagodmont/greeg): Code search for coding agents that takes ripgrep flags, answers from an index and fits a token budget. Made by thiagodmont. Works with Claude Code, Codex.
+- [haiku.rag](https://github.com/ggozad/haiku.rag): Searches local documents with agentic RAG, hybrid retrieval and reranking, with an MCP server. Made by ggozad. Works with any engine.
+- [jevgrep](https://github.com/dzhng/jevgrep): CLI that lets coding agents find code by describing what it does. Made by dzhng. Works with Claude Code, Codex.
+- [Kwipu](https://github.com/benmaster82/Kwipu): Answers questions across Markdown notes with a local graph RAG engine. Made by benmaster82. Works with Claude Code.
+- [LeanToken](https://github.com/morluto/leantoken): Helps an agent find the code that matters while keeping context small. Made by morluto.
+- [LLM Reader](https://github.com/m92vyas/llm-reader): Turns web pages into LLM-friendly text and extracts links and images. Made by m92vyas. Works with any engine.
+- [Mantic](https://github.com/marcoaapfortes/Mantic.sh): Searches code by structure so AI agents find relevant files and context quickly. Made by marcoaapfortes. Works with Claude Code, Cursor.
+- [memex](https://github.com/nicosuave/memex): Searches transcripts from several coding agents, resumes sessions and tracks tokens. Made by nicosuave. Works with Claude Code, Codex, Cursor, GitHub Copilot, OpenCode.
+- [Nogon](https://github.com/asciimoo/nogon): Indexes your browser history into a personal search engine that agents can query over MCP. Made by asciimoo.
+- [Octocode](https://github.com/Muvon/octocode): Gives Claude, Cursor and other MCP clients semantic code search and a code knowledge graph from one Rust binary. Made by Muvon. Works with Claude Code, Cursor.
+- [Open Codebase Index](https://github.com/Helweg/open-codebase-index): Indexes a codebase with tree-sitter and embeddings so agents can search it by meaning over MCP. Made by Helweg. Works with Claude Code, Codex, OpenCode.
+- [PageSift](https://github.com/YOLOW92/pagesift): Ingests web pages and documents into clean, agent-ready content locally. Made by YOLOW92. Works with any engine.
+- [PharosRAG](https://github.com/Laurent00TT/PharosRAG): Gives agents hybrid search over a team's document library with access controls, over HTTP or MCP. Made by Laurent00TT.
+- [recall](https://github.com/zippoxer/recall): Searches and resumes past Claude and Codex conversations. Made by zippoxer. Works with Claude Code, Codex.
+- [Scubiee](https://github.com/Usmansayed/scubiee): Local context engine that indexes a codebase for semantic search and code relationships and exposes it to agents over MCP. Made by Usmansayed. Works with Claude Code, Codex, Cursor, GitHub Copilot.
+- [semble\_rs](https://github.com/johunsang/semble_rs): Lets coding agents search code with hybrid keyword and semantic search plus dependency and impact analysis. Made by johunsang. Works with Claude Code, Codex, Cursor.
+- [Telegram Search](https://github.com/groupultra/telegram-search): Exports and fuzzy-searches your Telegram chat history, with MCP access. Made by groupultra.
+- [VectorCode](https://github.com/Davidyz/VectorCode): Indexes a code repository with embeddings so an agent or Neovim plugin can retrieve relevant code, and exposes it as an MCP server. Made by Davidyz. Works with any engine.
+- [Vera](https://github.com/VeraTools/vera): Searches code locally with BM25, vectors and reranking across 60+ languages. Made by VeraTools. Works with any engine.
+- [Vexor](https://github.com/scarletkc/vexor): Searches files and code by meaning from the command line or MCP. Made by scarletkc. Works with Claude Code, Codex.
+- [WebReaper](https://github.com/alex-on-ai/WebReaper): Scrapes web pages with a bundled Claude Code skill. Made by alex-on-ai. Works with Claude Code.
+- [zvec-grep](https://github.com/zvec-ai/zvec-grep): Searches your workspace locally for people and agents. Made by zvec-ai. Works with any engine.
+
+## Research
+
+- [1688-cli](https://github.com/superjack2050/1688-cli): Lets agents search 1688 for products and suppliers, send inquiries and manage orders from the command line. Made by superjack2050. Works with any engine.
+- [Anti-Autoresearch](https://github.com/wanshuiyin/Anti-Autoresearch): Checks AI-generated research papers for internal consistency and signs of fabrication. Made by wanshuiyin.
+- [Argo](https://github.com/taxueseek/argo): Runs multi-engine search and deep research across 300+ sources through MCP or a CLI. Made by taxueseek. Works with Claude Code, Codex.
+- [CORAL](https://github.com/Human-Agent-Society/CORAL): Runs coding agents on autoresearch tasks with grading, shared knowledge and multi-agent evolution. Made by Human-Agent-Society. Works with Claude Code, Codex, OpenCode.
+- [evo](https://github.com/evo-hq/evo): Turns a codebase into an autoresearch loop that picks metrics, sets up a benchmark and runs tree search with parallel subagents. Made by evo-hq. Works with Claude Code, Codex.
+- [labrat](https://github.com/ProjectDXAI/labrat): Runs autonomous research branches that compete for compute budget and converge on what works. Made by ProjectDXAI. Works with Claude Code.
+- [meta-pipe](https://github.com/htlin222/meta-pipe): Automates meta-analysis: literature review, screening, extraction, analysis and manuscript drafting. Made by htlin222. Works with Claude Code.
+- [notebooklm-py](https://github.com/teng-lin/notebooklm-py): Gives an agent programmatic access to NotebookLM notebooks through an unofficial Python API and skill. Made by teng-lin. Works with Claude Code.
+- [Paper Preflight](https://github.com/Fanglei-Liu/paper-preflight): Checks every reference in a LaTeX paper against real scholarly records. Made by Fanglei-Liu. Works with Claude Code.
+- [PaperBanana](https://github.com/llmsresearch/paperbanana): Generates academic figures, diagrams and research visuals. Made by llmsresearch.
+- [PaperCash](https://github.com/Jesseovo/PaperCash): Helps find and save real papers, organize literature, citations and writing notes, then hand the work to an agent for deeper research. Made by Jesseovo.
+- [PaperDebugger](https://github.com/PaperDebugger/paperdebugger): Assists with academic writing, review and editing inside Overleaf using multiple agents. Made by PaperDebugger.
+- [PaperDelta](https://github.com/Fanglei-Liu/paperdelta): Traces changed experiment results to the numbers, claims and figures in a LaTeX paper. Made by Fanglei-Liu.
+- [Papr](https://github.com/l0ng-ai/papr): Provides a native RSS reader plus a command line tool that lets an agent read, search and triage your feeds. Made by l0ng-ai. Works with Claude Code.
+- [ZotSeek](https://github.com/introfini/ZotSeek): Lets an agent search a Zotero library by meaning, locally. Made by introfini. Works with Claude Code, Codex.
 
 ## Documents and office files
 
+- [Adeu](https://github.com/dealfluence/adeu): Turns .docx files into Markdown for an agent to edit and writes the edits back as tracked changes. Made by dealfluence. Works with Gemini CLI.
+- [anymd](https://github.com/SylphxAI/anymd): Converts PDFs, Office files, EPUB, web pages, images and media into clean Markdown for agents. Made by SylphxAI. Works with any engine.
+- [artifact-server](https://github.com/plannotator/artifact-server): Lets coding agents publish and share HTML artifacts like Claude artifacts, self-hosted. Made by plannotator. Works with Claude Code, Codex, OpenCode.
+- [beatdeck](https://github.com/borjaperfra/beatdeck): React presentation stage with a Claude Code skill to build talks as one click beats. Made by borjaperfra. Works with Claude Code.
+- [bm.md](https://github.com/miantiao-me/bm.md): Formats Markdown for WeChat and other platforms with rich text copy, images and PDF export, with MCP and skills. Made by miantiao-me. Works with any engine.
+- [book-genesis-studio](https://github.com/felipelobomotta-blip/book-genesis-studio): Takes a one-line idea through a staged writing workflow to an audited, EPUB-ready book. Made by felipelobomotta-blip. Works with Claude Code, Codex.
+- [book-to-skill](https://github.com/virgiliojr94/book-to-skill): Turns books and documents into structured Agent Skills that an agent can load on demand for reference. Made by virgiliojr94. Works with any engine.
+- [BookLeme](https://github.com/bookleme/bookleme): Compiles a book into an agent skill and checks it stays faithful to the text. Made by bookleme. Works with any engine.
+- [Carrel](https://github.com/FengZhenfei/carrel): Builds a knowledge graph from documents so agents can answer using it. Made by FengZhenfei.
+- [docx-cli](https://github.com/kklimuk/docx-cli): Lets agents edit Word files safely, including forms, tables, styles and tracked changes. Made by kklimuk. Works with Claude Code, Codex.
+- [ExStruct](https://github.com/harumiWeb/exstruct): Turns Excel files into structured JSON and lets agents read and write Excel through CLI and MCP. Made by harumiWeb.
+- [Feishu Docx](https://github.com/leemysw/feishu-docx): Exports and writes Feishu or Lark docs, sheets and bases as Markdown. Made by leemysw. Works with Claude Code.
+- [hands-on-deck](https://github.com/EveryInc/hands-on-deck): Lets agents inspect, edit, create and verify PowerPoint files through JSON patches, packaged as a skill. Made by EveryInc. Works with Claude Code.
+- [Jonex](https://github.com/yuezhiai/jonex): Parses multimodal documents and builds an ontology based knowledge wiki that agents can use as context. Made by yuezhiai. Works with any engine.
+- [Knowhere](https://github.com/Ontos-AI/knowhere): Extracts and parses documents into structured chunks for agents and RAG. Made by Ontos-AI. Works with Claude Code, Codex, Cursor.
+- [kordoc](https://github.com/chrisryugj/kordoc): Converts Korean HWP, HWPX, PDF and Office documents to Markdown and back, fills forms and compares versions via library, CLI or MCP. Made by chrisryugj.
+- [MinerU Tianshu](https://github.com/magicyuan876/mineru-tianshu): Converts PDFs and Office files to Markdown and extracts multimodal content, with an MCP interface so assistants can preprocess documents. Made by magicyuan876. Works with any engine.
+- [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI): Lets an agent read, edit and automate Word, Excel and PowerPoint files from a single binary without Office installed. Made by iOfficeAI. Works with Claude Code, Codex.
+- [olcli](https://github.com/aloth/olcli): Lets an agent pull, push, sync and compile Overleaf LaTeX projects. Made by aloth. Works with any engine.
+- [Open Artifacts](https://github.com/openartifactsai/open-artifacts): Lets agents create and edit slides, designs, sheets, dashboards and docs saved as local files. Made by openartifactsai. Works with Claude Code.
+- [PDF Metadata Editor](https://github.com/zaro/pdf-metadata-editor): Edits PDF metadata from a GUI or CLI, with an MCP server for agents. Made by zaro.
+- [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate): Translates scientific PDFs while keeping their layout, usable from a CLI, GUI or MCP server. Made by PDFMathTranslate.
+- [pdfmux](https://github.com/NameetP/pdfmux): Extracts text from PDFs and checks the output for dropped pages. Made by NameetP. Works with any engine.
+- [PullMD](https://github.com/AeternaLabsHQ/pullmd): Converts web pages, documents, images, audio and YouTube to Markdown for agents. Made by AeternaLabsHQ. Works with Claude Code.
+- [RosettaX](https://github.com/20235106-huynk/rosettex): Translates scientific papers from TeX or PDF into 19+ languages keeping the layout, as a CLI, MCP server and agent skill. Made by 20235106-huynk. Works with Claude Code, Gemini CLI.
+- [Scribe.js](https://github.com/scribeocr/scribe.js): Extracts text from images and PDFs with OCR in JavaScript, with MCP support. Made by scribeocr. Works with any engine.
+- [Slashdocs](https://github.com/razorpay/slashdocs): Lets agents publish HTML documents for humans to review. Made by Razorpay. Works with Claude Code.
+- [SlopTrim](https://github.com/seyedehsanhadi/sloptrim): Scores prose files your agent saves for AI writing patterns, offline. Made by seyedehsanhadi. Works with Claude Code.
+- [Synthadoc](https://github.com/axoviq-ai/synthadoc): Compiles raw documents into structured local wikis with an LLM, as an alternative to RAG. Made by axoviq-ai. Works with any engine.
 - [Tesseract](https://github.com/tesseract-ocr/tesseract): Open source OCR engine used by agents to extract text from screenshots and scanned diagrams. Made by tesseract-ocr. Works with any engine.
+
+## Documentation
+
+- [AI Doc Gen](https://github.com/divar-ir/ai-doc-gen): Analyzes codebases with several agents and generates documentation, with GitLab integration. Made by divar-ir. Works with Claude Code.
+- [AutoDocs](https://github.com/TrySita/AutoDocs): Generates and maintains codebase documentation. Made by TrySita.
+- [Better Bear](https://github.com/KuvopLLC/better-bear): Lets an agent read and write Bear notes from a CLI. Made by KuvopLLC. Works with Claude Code.
+- [claude-conductor](https://github.com/superbasicstudio/claude-conductor): Sets up a lightweight documentation framework that gives Claude Code structured project context. Made by superbasicstudio. Works with Claude Code.
+- [ClaudeForge](https://github.com/alirezarezvani/ClaudeForge): Generates and maintains CLAUDE.md instruction files. Made by alirezarezvani. Works with Claude Code.
+- [Cortex](https://github.com/cortex-docs/cortex): Generates API docs, typed SDKs and MCP servers from OpenAPI, AsyncAPI, GraphQL, gRPC and Markdown. Made by cortex-docs. Works with any engine.
+- [Cortex TMS](https://github.com/cortex-tms/cortex-tms): Sets up a tiered project memory and documentation standard for AI agents, with a CLI. Made by Cortex TMS. Works with Claude Code.
+- [Doc Scraper](https://github.com/Sriram-PR/doc-scraper): Crawls documentation sites into clean Markdown for agents, with an MCP server. Made by Sriram-PR. Works with any engine.
+- [docmd](https://github.com/docmd-io/docmd): Compiles one Markdown source into a docs site, search and AI context formats. Made by docmd-io. Works with any engine.
+- [engineering-notebook](https://github.com/prime-radiant-inc/engineering-notebook): Ingests Claude Code and Codex transcripts, writes daily summaries and serves a browsable engineering journal. Made by Prime Radiant. Works with Claude Code, Codex.
+- [FAF CLI](https://github.com/Wolfe-Jam/faf-cli): Writes AGENTS.md, CLAUDE.md and other agent context files from your repo's stack. Made by Wolfe-Jam. Works with Claude Code.
+- [Great Docs](https://github.com/posit-dev/great-docs): Builds a documentation website for a Python project from its docstrings, with agent skills included. Made by Posit. Works with any engine.
+- [KaaS](https://github.com/bybit-exchange/kaas): Compiles notes, docs and transcripts into a Markdown wiki agents can query. Made by Bybit. Works with Claude Code.
+- [LLM Wiki Compiler](https://github.com/atomicstrata/llm-wiki-compiler): Compiles raw sources into an interlinked wiki for agents. Made by atomicstrata.
+- [oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid): Turns a codebase into navigable architecture diagrams with Claude Code. Made by oh-my-mermaid. Works with Claude Code.
+- [Open Diagram](https://github.com/lukendeasy/open-diagram): Lets an agent draw dense architecture diagrams in Python that check their own layout. Made by lukendeasy. Works with Claude Code.
+- [readmeX](https://github.com/aibox22/readmeX): Creates and reviews READMEs with checks against the repository. Made by aibox22. Works with any engine.
+- [seiso](https://github.com/scarletkc/seiso): Lints project Markdown docs against a convention meant for docs written by AI and read by people and agents. Made by scarletkc. Works with any engine.
+- [treemd](https://github.com/Epistates/treemd): Terminal markdown viewer that also lets you query document sections from the CLI. Made by Epistates. Works with any engine.
+- [vibex](https://github.com/Raja0sama/vibex): Generates architecture diagrams and docs such as ERD, C4 and API views from Prisma, OpenAPI or GraphQL. Made by Raja0sama. Works with Claude Code.
+
+## Design
+
+- [AgentCAD](https://github.com/jdilla1277/agentcad): Lets an agent build CAD models with build123d and CadQuery from a CLI or MCP server. Made by jdilla1277.
+- [ArchLang](https://github.com/ChanMeng666/archlang): Lets an agent write floor plans as code and compile them to dimensioned SVG, DXF or PDF. Made by ChanMeng666. Works with Claude Code.
+- [Artideck](https://github.com/Innei/artideck): Lets an agent draw artboards, design docs, whiteboards, decks and reports that you review and comment on. Made by Innei. Works with Claude Code.
+- [brepjs](https://github.com/andymai/brepjs): Lets agents write CAD parts in TypeScript and check them. Made by andymai. Works with Claude Code.
+- [Bridge](https://github.com/noemuch/bridge): Lets Claude Code design in Figma through the Figma Plugin API. Made by noemuch. Works with Claude Code.
+- [CoDesign](https://github.com/imgly/codesign): Gives agents a design engine for editable designs, importing InDesign and other files. Made by IMG.LY. Works with Claude Code, Codex.
+- [Dembrandt](https://github.com/dembrandt/dembrandt): Extracts a website's design system into tokens: logo, colors, typography and more. Made by dembrandt. Works with Claude Code.
+- [Design Extract](https://github.com/Manavarya09/design-extract): Extracts a website's design system as tokens with one command, with an MCP server for agents. Made by Manavarya09. Works with Claude Code, Cursor.
+- [Design Learn](https://github.com/GalaxyXieyu/Design-Learn): Extracts a site's design language into reusable rules for AI coding tools. Made by GalaxyXieyu. Works with any engine.
+- [design-os](https://github.com/jangtrinh/design-os): Design CLI that turns plain descriptions of UI into web, Figma and SwiftUI output. Made by jangtrinh. Works with Claude Code, Codex, Antigravity.
+- [EasyEDA Agent](https://github.com/zhoushoujianwork/easyeda-agent): Automates EasyEDA Pro schematic and PCB work, layout and checks through a CLI, agent skill or MCP. Made by zhoushoujianwork.
+- [excalidraw-cli](https://github.com/swiftlysingh/excalidraw-cli): Generates editable Excalidraw diagrams from DSL, JSON or Graphviz DOT. Made by swiftlysingh. Works with Claude Code, Codex.
+- [Figlens](https://github.com/runkids/figlens): Reads saved Figma files offline so agents get layout, assets and renders. Made by runkids. Works with Claude Code, Codex, Cursor, OpenCode.
+- [Flue](https://github.com/SFKislev/Flue): CLI that lets agents control desktop software such as Adobe apps and Blender. Made by SFKislev. Works with any engine.
+- [IFC-Lite](https://github.com/LTplus-AG/ifc-lite): Lets an agent parse, query, edit, validate and export IFC building models through a CLI and MCP server, with a browser viewer for the results. Made by LTplus AG. Works with any engine.
+- [Kiln](https://github.com/instruktlabs/kiln): Lets a coding agent build and revise procedural 3D assets with rendered review. Made by Instrukt Labs. Works with any engine.
+- [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad): Converts STL, OBJ and PLY meshes into editable CAD such as STEP or parametric CadQuery, via CLI or MCP. Made by emirmrkaljevic.
+- [Network Sketcher](https://github.com/cisco-open/network-sketcher): Lets an agent create network designs and diagrams through a local MCP server. Made by Cisco. Works with Claude Code, Cursor.
+- [Pixelbolt](https://github.com/skulitom/Pixelbolt): Lets an agent make pixel art and animations from JSON recipes to PNG, APNG and sprite atlases through a CLI or MCP server. Made by skulitom. Works with Claude Code, Gemini CLI.
+- [reimagine-it](https://github.com/Kayforkind/reimagine-it): Rebuilds an HTML page as a new standalone design from its own content. Made by Kayforkind. Works with Claude Code.
+- [Scientific Illustrator](https://github.com/icebird1998/scientific-illustrator): Creates editable scientific figures in PowerPoint and draw.io with quality checks. Made by icebird1998. Works with Codex.
+- [ScreenBench](https://github.com/xintu1314/screenbench): Multi-screen UI design systems and a local MCP visual workbench for coding agents. Made by xintu1314. Works with Claude Code, Codex, Antigravity, Cursor.
+- [Smart Draw.io](https://github.com/yunshenwuchuxun/smart-drawio-next): Creates editable draw.io diagrams through a web app, skill and MCP server. Made by yunshenwuchuxun. Works with any engine.
+- [Stitch MCP](https://github.com/davideast/stitch-mcp): Moves AI-generated UI designs from Google Stitch into your code workflow. Made by davideast.
+- [TailwindShades](https://github.com/bourhaouta/vscode-tailwindshades): Makes Tailwind color palettes from any color through a VS Code extension, CLI or MCP server. Made by bourhaouta. Works with any engine.
+- [Three Live](https://github.com/google/three-live): Gives AI a sandboxed Three.js environment with MCP tools and kits for 3D and CAD, compiling to native formats. Made by Google. Works with any engine.
+- [tld](https://github.com/Mertcikla/tld): Manages software architecture diagrams from a web app, the shell or CI, with an agent skill and Claude Code plugin to edit them. Made by Mertcikla. Works with Claude Code.
+- [uSpec](https://github.com/redongreen/uSpec): Has an agent generate design system documentation for UI components, rendered into Figma or Markdown. Made by redongreen. Works with Claude Code, Codex, Cursor.
 
 ## Video, audio and images
 
+- [agent-vision-toolkit](https://github.com/Anionex/agent-vision-toolkit): Vision tools for text only models: image Q&A, screenshot OCR, UI reconstruction and GUI automation. Made by Anionex. Works with Claude Code, Codex.
+- [AIDemo](https://github.com/tandryukha/aidemo): Makes a narrated, captioned demo video from a storyboard file. Made by tandryukha. Works with Claude Code.
 - [asciinema](https://github.com/asciinema/asciinema): Asciinema is a command line tool agents lean on. The research files it under media and documents: terminal recordings. Made by asciinema. Works with any engine.
+- [bilibili-cli](https://github.com/jackwener/bilibili-cli): Lets an agent browse Bilibili videos, users, search and feeds from the terminal. Made by jackwener. Works with Claude Code.
+- [capcut-cli](https://github.com/renezander030/capcut-cli): Unofficial CLI to edit CapCut and JianYing project files: subtitles, timing, speed, volume and cutting shorts. Made by renezander030. Works with any engine.
+- [Claude Code Screen Recorder](https://github.com/clipy-recorder/claude-code-screen-recorder): Records your screen and voice for Claude to watch. Made by clipy-recorder. Works with Claude Code.
+- [Claude Faceless Shorts Creator](https://github.com/hassancs91/claude-faceless-shorts-creator): Makes faceless YouTube Shorts with Remotion visuals, ElevenLabs voice and captions. Made by hassancs91. Works with Claude Code.
+- [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video): Lets an agent watch a video through deduplicated frames and a transcript from a URL or file. Made by HUANGCHIHHUNGLeo. Works with Claude Code, Codex.
+- [Clipy](https://github.com/clipy-recorder/clipy): Records your screen and voice and gives coding agents the transcript and key moments. Made by clipy-recorder. Works with Claude Code, Codex, Cursor.
+- [Codex Screen Recorder](https://github.com/clipy-recorder/codex-screen-recorder): Lets you show Codex your screen and talk it through, or have it watch a video. Made by Clipy. Works with Codex.
+- [editor-pro-max](https://github.com/soyenriquerocha/editor-pro-max): Lets Claude Code make MP4 videos from natural language with Remotion components and templates. Made by soyenriquerocha. Works with Claude Code.
+- [Envoy](https://github.com/regrevia/Envoy): Turns videos, articles and local files into aligned keyframes and transcripts that an agent can read cheaply. Made by regrevia. Works with Claude Code, Codex.
 - [ExifTool](https://github.com/exiftool/exiftool): ExifTool is a command line tool agents lean on. The research files it under media and documents: file metadata. Made by exiftool. Works with any engine.
+- [Explainroo](https://github.com/vincentsch/explainroo): Lets an agent make explainer videos and product demos by turning a script into a narrated MP4 with a local voice. Made by vincentsch. Works with Claude Code, Codex.
+- [FrameFields](https://github.com/gatewai-dev/framefields): Lets an agent build video and images in code rendered on WebGPU. Made by gatewai-dev. Works with Claude Code, Codex.
+- [free247editor](https://github.com/riecodes/free247editor): Lets Claude edit raw videos from plain-language notes. Made by riecodes. Works with Claude Code.
+- [Gitruck CLI](https://github.com/Gitruck/cli): Turns raw talking-head footage into an editable editing project with one command. Made by Gitruck. Works with any engine.
+- [GiveMotion](https://github.com/givemotion/givemotion): Lets an agent make videos by writing HTML and CSS, preview them and render MP4. Made by givemotion. Works with Claude Code, Codex, Cursor.
 - [Gum](https://github.com/charmbracelet/gum): Prompts for shell scripts and hooks. Made by charmbracelet. Works with any engine.
+- [ima2-gen](https://github.com/lidge-ai/ima2-gen): Generates images and video across several providers with reproducible workflows for people and agents. Made by lidge-ai. Works with Gemini CLI, Grok Build.
+- [image-use](https://github.com/leeguooooo/image-use): Lets an agent generate images from the command line using a ChatGPT subscription, with a matching agent skill. Made by leeguooooo. Works with Claude Code.
+- [Kinetograph](https://github.com/0xS4N4TG/kinetograph): Renders video programmatically for agents with a GPU engine and MCP. Made by 0xS4N4TG. Works with any engine.
+- [lumina-sfx](https://github.com/LuminaBench/lumina-sfx): Lets coding agents shape and export sound effects from an offline library of editable sounds. Made by LuminaBench. Works with any engine.
+- [LumReels](https://github.com/lumtekvn/lumreels): Turns text into vertical videos with generated scenes, music and voice, and edits footage into reels, from an agent via MCP or CLI. Made by lumtekvn. Works with Claude Code.
+- [manga-generator](https://github.com/stockedge/manga-generator): Takes a story through script, image generation, layout and PDF output to make manga with Codex. Made by stockedge. Works with Codex.
+- [mesh-avatar-studio](https://github.com/shinshin86/mesh-avatar-studio): Turns one illustration into an animated 2D mesh avatar with a coding agent and a local editor. Made by shinshin86. Works with Claude Code, Codex.
+- [Modlens](https://github.com/liustack/modlens): Gives text-only coding agents vision by turning pasted images into structured JSON. Made by liustack. Works with Claude Code, Codex.
+- [MotionClone](https://github.com/blixvip/MotionClone): Rebuilds a reference video as an editable HyperFrames project and exports MP4. Made by blixvip. Works with Claude Code, Codex.
+- [MotLab](https://github.com/staryone/motlab): Renders canvas scenes to video in headless Chrome, with a review viewer and skills that build the video from references. Made by staryone. Works with Claude Code.
+- [open-edit](https://github.com/veedstudio/open-edit): Agent driven video editing pipeline that makes subtitles, motion graphics and slides and renders videos. Made by veedstudio. Works with Claude Code.
+- [OpenClip](https://github.com/linzzzzzz/openclip): Finds and cuts highlight clips from long videos. Made by linzzzzzz. Works with any engine.
+- [OpenFilm](https://github.com/openfilm/openfilm): Turns a coding agent into a video agent that makes motion graphics as HTML, with editors to change the results. Made by openfilm. Works with Claude Code, Codex.
+- [Orkas VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio): Lets Claude Code, Codex or Cursor edit footage, make motion graphics, add narration and captions, and render a checked MP4. Made by Orkas-AI. Works with Claude Code, Codex, Cursor.
+- [Personalized Podcast](https://github.com/zarazhangrui/personalized-podcast): Turns content into a podcast with your own script, voices and hosts. Made by zarazhangrui. Works with Claude Code.
+- [raea](https://github.com/shinyobjectz/raea): Render engine that lets an agent make videos, motion graphics, 3D and games as React and TypeScript, rendered on your GPU. Made by shinyobjectz. Works with Claude Code.
+- [ReelMimic](https://github.com/edenfunf/reelmimic): Lets Claude Code or Codex study a reference video and rebuild its pacing, shots and transitions as a new 2D animation. Made by edenfunf. Works with Claude Code, Codex.
+- [SpriteKiln](https://github.com/LucasJRamos/spritekiln): Lets coding agents make animated pixel-art sprites for game engines. Made by LucasJRamos. Works with Claude Code.
+- [VibeFrame](https://github.com/vericontext/vibeframe): Lets coding agents generate AI video with Seedance, Runway, Veo or Kling on your own keys, with a hard cost cap, from a CLI or MCP. Made by vericontext. Works with Claude Code, Gemini CLI.
+- [Vidarc](https://github.com/wj-sidiss/vidarc): Lets a coding agent go from a topic to a finished video using ffmpeg. Made by wj-sidiss. Works with Claude Code, Codex.
+- [Video to Note](https://github.com/like-attract/video-to-note): Turns Bilibili, Douyin or local videos into timestamped notes, usable via MCP or an agent skill. Made by like-attract.
+- [video-to-markdown](https://github.com/clipy-recorder/video-to-markdown): Converts YouTube, Loom or MP4 videos into Markdown with a timestamped transcript, key moments and screenshots for agents. Made by Clipy. Works with Claude Code, Codex, Cursor.
+- [Vork](https://github.com/voyager-so/vork): 3D, VFX and motion graphics engine that agents drive to render on your GPU. Made by voyager-so. Works with Claude Code.
+- [watch-cli](https://github.com/sonpiaz/watch-cli): Gives an agent timestamped frames and a transcript for any social video. Made by sonpiaz. Works with Claude Code.
 
 ## Memory and knowledge
 
+- [Agent Memory](https://github.com/tigerless-labs/agent-memory): Gives agents long-term memory in plain Markdown with local ranked retrieval. Made by tigerless-labs. Works with Claude Code, Codex.
+- [agent-beacon](https://github.com/Asymptote-Labs/agent-beacon): Memory layer shared across agent harnesses that improves from past work. Made by Asymptote-Labs. Works with Claude Code, Codex.
+- [agent-kernel](https://github.com/oguzbilgic/agent-kernel): Gives any coding agent persistent state through a minimal file kernel. Made by oguzbilgic. Works with Claude Code, Codex, OpenCode.
+- [agent-memory-vault](https://github.com/mcncarl/agent-memory-vault): Keeps a Markdown memory vault shared by Claude Code and Codex, indexed with SQLite and tracked in Git. Made by mcncarl. Works with Claude Code, Codex, Antigravity.
+- [AgentCairn](https://github.com/ccf/agentcairn): Gives coding agents long-term memory stored in your own Obsidian vault. Made by ccf. Works with Claude Code, Codex.
+- [AOCI Code](https://github.com/aoci-spec/aoci-code): Keeps a Git-versioned map of the codebase and database schema that coding agents read first. Made by aoci-spec. Works with Claude Code.
+- [Ataru](https://github.com/lovstudio/Ataru): Searches local agent history with keyword and optional semantic recall through a CLI, API and desktop app. Made by lovstudio. Works with Claude Code.
+- [Athena](https://github.com/winstonkoh87/Athena-Public): Gives agents local persistent memory, decision screens and governance. Made by winstonkoh87. Works with Claude Code, Antigravity, Cursor.
+- [AtomicMemory](https://github.com/atomicstrata/atomicmemory): Portable semantic memory for agents with an MCP server, CLI and host plugins. Made by Atomic Strata. Works with any engine.
+- [Awareness Local](https://github.com/edwin-hao-ai/Awareness-Local): Gives coding agents offline persistent memory stored as Markdown. Made by edwin-hao-ai. Works with Claude Code, Cursor.
+- [Bitloops](https://github.com/bitloops/bitloops): Gives coding agents project context about the codebase so they can produce code that fits it. Made by bitloops. Works with any engine.
+- [brain.md](https://github.com/mindmuxai/brain.md): Gives coding agents a file-based project memory of decisions, requirements and constraints. Made by mindmuxai. Works with Claude Code, Codex.
+- [Brain4Agent](https://github.com/SparkofSpike/Brain4Agent): Gives agents a memory module tuned for Chinese, Japanese and Korean text. Made by SparkofSpike.
+- [Cairn](https://github.com/xcosmosbox/Cairn): Distils skill documents into a queryable, versioned knowledge graph that agents can use. Made by xcosmosbox.
+- [Callimachus](https://github.com/BetaBots-LLC/callimachus): Indexes your coding agent history into one searchable store with an MCP server. Made by BetaBots-LLC. Works with Claude Code, Codex, Cursor, Gemini CLI.
+- [Caura](https://github.com/caura-ai/caura): Provides governed shared memory for fleets of agents with trust tiers, policies and audit trails. Made by caura-ai. Works with Claude Code.
+- [Claude Cognitive](https://github.com/GMaN1911/claude-cognitive): Gives Claude Code working memory and coordination across instances. Made by GMaN1911. Works with Claude Code.
+- [Claude Soul](https://github.com/DomDemetz/claude-soul): Gives Claude Code cross-session memory and tracks behavior patterns to correct itself. Made by DomDemetz. Works with Claude Code.
+- [claude-second-brain](https://github.com/jessepinkman9900/claude-second-brain): Scaffolds a personal knowledge base on Obsidian, qmd and git that a coding agent can read and maintain. Made by jessepinkman9900. Works with Claude Code, Codex, Cursor.
+- [cli-continues](https://github.com/yigitkonur/cli-continues): Resumes a coding session from one AI tool in another by transferring its context. Made by yigitkonur. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
+- [compound-memory](https://github.com/Protocol-zero-0/compound-memory): Turns daily Claude Code and Codex sessions into long-term memory injected at the start of new sessions. Made by Protocol-zero-0. Works with Claude Code, Codex.
+- [CortexDB](https://github.com/liliang-cn/cortexdb): Stores agent memory with a knowledge graph in one SQLite file. Made by liliang-cn. Works with Claude Code, Codex.
+- [ctx](https://github.com/ctxrs/ctx): Searches past coding agent sessions on your machine, like git blame for agent work. Made by ctxrs. Works with any engine.
+- [DecisionNode](https://github.com/decisionnode/DecisionNode): Keeps a shared, searchable memory of decisions across coding agents. Made by decisionnode. Works with Claude Code, Antigravity, Cursor.
+- [Egregore](https://github.com/egregore-labs/egregore): Shared memory and collaboration layer that lets a team's agents work from the same knowledge. Made by egregore-labs. Works with Claude Code.
+- [Emulo](https://github.com/ohad6k/emulo): Mines your Claude Code and Codex logs into a local profile file that agents can read. Made by ohad6k. Works with Claude Code, Codex.
+- [engramory](https://github.com/tinqiao-oss/engramory): Stores agent memory as linked Markdown documents with an index that is loaded into each session. Made by tinqiao-oss. Works with Claude Code, Codex.
+- [Engraphis](https://github.com/Coding-Dev-Tools/engraphis): Gives coding agents local, inspectable memory across sessions and repos with code-aware recall, MCP and a web UI. Made by Coding-Dev-Tools. Works with Claude Code, Cursor.
+- [Enzyme](https://github.com/byenzyme/enzyme): Compiles a knowledge base locally so agents can search it cheaply. Made by Enzyme. Works with Claude Code.
+- [EverOS](https://github.com/EverMind-AI/EverOS): Gives every agent one portable, local-first Markdown memory layer that works across apps and tools. Made by EverMind-AI.
+- [feature-track](https://github.com/JunsW/feature-track): Repo native shared memory for coding agents. Made by JunsW. Works with Claude Code, Codex.
+- [Funes](https://github.com/huggingface/funes): Stores past coding agent sessions as durable, searchable memory that later sessions can look up. Made by Hugging Face. Works with Claude Code, Codex, Antigravity.
+- [GrayMatter](https://github.com/angelnicolasc/graymatter): Gives AI agents persistent memory to cut repeated context and token use. Made by angelnicolasc. Works with Claude Code.
+- [Grov](https://github.com/TonyStef/Grov): Captures context from AI coding sessions into a shared team memory and injects relevant memories into later sessions. Made by TonyStef. Works with Claude Code.
+- [Guild](https://github.com/mathomhaus/guild): Shares context, memory and tasks across coding agents with a local SQLite store. Made by mathomhaus. Works with Claude Code, Codex, Cursor.
+- [hermes-memory-installer](https://github.com/mage0535/hermes-memory-installer): Installs a memory sidecar with layered recall for agents. Made by mage0535. Works with Claude Code, Codex, Cursor.
+- [Hipocampus](https://github.com/kevin-hs-sohn/hipocampus): Adds three-tier memory with compaction and hybrid search to agents. Made by kevin-hs-sohn. Works with Claude Code.
+- [IWE](https://github.com/iwe-org/iwe): Turns Markdown notes into a knowledge graph with an editor language server, a CLI and an MCP memory server for agents. Made by iwe-org. Works with any engine.
+- [JevMem](https://github.com/Avinash-jetwani/jevmem): Saves project decisions, rules and failed approaches to a shared file in your repo for coding agents. Made by Avinash-jetwani. Works with Claude Code, Codex, Cursor.
+- [Jumbo](https://github.com/jumbocontext/cli): Manages memory and context for coding agents across sessions. Made by jumbocontext. Works with Claude Code, Codex, GitHub Copilot.
+- [Kaeru](https://github.com/LamantinAI/kaeru): Gives agents local-first memory that a team can share through the cloud. Made by LamantinAI. Works with Claude Code, Codex.
+- [KITE](https://github.com/memoket/memoket-kite): Gives agents long-term memory that cites its sources, shared across Claude Code, Codex and other tools. Made by memoket. Works with Claude Code, Codex.
+- [LLM Wiki](https://github.com/Pratiyush/llm-wiki): Builds a searchable knowledge base from your coding agent sessions. Made by Pratiyush. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
+- [LLM Wiki CLI](https://github.com/JanYork/llm-wiki-cli): Lets an agent keep and update a persistent, sourced knowledge wiki across sessions. Made by JanYork. Works with Claude Code.
+- [LLM Wiki v2](https://github.com/crow-hq/llm-wiki-v2): Keeps documents and agent memory as linked Markdown notes you can open and edit. Made by crow-hq. Works with Claude Code.
+- [Loci](https://github.com/codesstar/loci): Adds persistent memory, identity and multi project coordination to Claude Code. Made by codesstar. Works with Claude Code.
+- [Loci](https://github.com/IvenKooLab/loci): Gives coding tools shared memory with hybrid search and cited answers over MCP and HTTP. Made by IvenKooLab.
+- [Mainline](https://github.com/mainline-org/mainline): Stores repo memory for coding agents in git. Made by mainline-org. Works with any engine.
 - [Mem0](https://github.com/mem0ai/mem0): The Memory Layer for AI Agents, Drop in memory infrastructure for AI agents and apps. Context that persists. Built for production. Made by mem0ai.
+- [Membrick](https://github.com/RooAGI/Membrick): Persistent memory layer for coding agents that retrieves what is still true about a project. Made by RooAGI. Works with Claude Code, Codex, Gemini CLI.
+- [MemoMind](https://github.com/24kchengYe/MemoMind): Gives Claude Code local private memory. Made by 24kchengYe. Works with Claude Code.
+- [memory.cpp](https://github.com/KirtiRamchandani/memory.cpp): Keeps local-first memory and context for coding agents inside your repo. Made by KirtiRamchandani. Works with any engine.
+- [MemoryBridge](https://github.com/jiabaobei/memory-bridge): Shares AI memory across devices and platforms. Made by jiabaobei. Works with any engine.
+- [Memov](https://github.com/memovai/memov): Gives coding agents git-like, traceable memory of what they changed and why. Made by memovai.
+- [memU](https://github.com/NevaMind-AI/memU): Gives agents a shared personal memory that persists across tools. Made by NevaMind-AI. Works with Claude Code.
+- [Mengram](https://github.com/alibaizhanov/mengram): Gives agents semantic, episodic and procedural memory that learns from past failures. Made by alibaizhanov. Works with Claude Code.
+- [mex](https://github.com/mex-memory/mex): Keeps team memory for engineers and agents inside the repo, shared through Git. Made by mex-memory. Works with Claude Code, Codex.
+- [mfs](https://github.com/zilliztech/mfs): Gives agents one searchable file-like interface over code, memory, docs, databases and SaaS. Made by Zilliz. Works with Claude Code, Codex.
+- [Mind](https://github.com/GabrielMartinMoran/mind): Keeps decisions and project context for coding agents across sessions, compaction and tools. Made by GabrielMartinMoran. Works with Claude Code, Codex, Antigravity.
+- [MindMemOS](https://github.com/mindscale-noah/MindMemOS): Adds a persistent memory layer to agents such as OpenClaw and DeepSeek Harness. Made by mindscale-noah.
+- [Mnemon](https://github.com/mnemon-dev/mnemon): Single binary that gives agents graph-based persistent memory across sessions. Made by mnemon-dev. Works with Claude Code.
+- [mulch](https://github.com/jayminwest/mulch): Keeps structured expertise files in Git that coding agents add to over time. Made by jayminwest. Works with any engine.
+- [Nautilus Compass](https://github.com/chunxiaoxx/nautilus-compass): Gives agents a memory and reliability layer with independent judging of their output. Made by chunxiaoxx. Works with Claude Code.
+- [Obelisk](https://github.com/tommy0103/obelisk): Stores past agent sessions as context that agents can query and people can browse. Made by tommy0103. Works with Claude Code, Codex.
+- [OKF](https://github.com/serradura/okf): Gives agents durable local memory as portable knowledge bundles they can author, validate and read through skills, MCP, a CLI and a Claude Code plugin. Made by serradura. Works with Claude Code.
+- [Open Brain (OB1)](https://github.com/NateBJones-Projects/OB1): Provides one database and gateway that any AI can plug into as a shared memory layer over MCP. Made by NateBJones-Projects.
+- [Open Index](https://github.com/DrDroidLab/open-index): Gives agents a deterministic memory layer and context graph. Made by DrDroidLab.
+- [Open Second Brain](https://github.com/itechmeat/open-second-brain): Shares memory across your agents and machines, turning repeated corrections into confirmed rules and letting agents search past decisions. Made by itechmeat. Works with Claude Code, Codex, Grok Build.
+- [OpenContext](https://github.com/0xranx/OpenContext): Gives coding agents a personal context store with skills, tools and a desktop GUI to capture and reuse knowledge. Made by 0xranx. Works with Claude Code, Codex, OpenCode.
 - [OpenViking](https://github.com/volcengine/OpenViking): Self evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. Made by volcengine.
+- [OpenWolf](https://github.com/cytostack/openwolf): Keeps project memory across Claude Code, Codex and OpenCode and accounts for tokens from transcripts. Made by cytostack. Works with Claude Code, Codex, OpenCode.
+- [Operator Memory](https://github.com/aerovato/operator-memory): Builds a self-improving context store that coding agents read from and add to as they work. Made by aerovato. Works with Claude Code.
+- [ownmem](https://github.com/grpcer/ownmem): Stores memory for coding agents in Git and gives them deterministic local recall across sessions. Made by grpcer. Works with Claude Code, Codex, Cursor, Gemini CLI.
+- [People Context](https://github.com/JinyangWang27/people-context): Gives agents local memory about the people in your life, stored in SQLite. Made by JinyangWang27. Works with Claude Code, Codex, Cursor.
+- [Pond](https://github.com/tenequm/pond): Stores and searches agent sessions from every agent client without loss. Made by tenequm. Works with Claude Code, Codex.
+- [PowerContext](https://github.com/oceanbase/powercontext): Context manager for agents that saves tokens and adds shared multi-agent context, traceability and access control. Made by OceanBase. Works with Claude Code.
+- [projectmem](https://github.com/riponcm/projectmem): Records issues, attempts, fixes and decisions so coding agents are warned before repeating mistakes. Made by riponcm. Works with any engine.
+- [rekal](https://github.com/rekal-dev/rekal-cli): Carries code context forward between coding agent sessions. Made by rekal-dev. Works with any engine.
+- [rsc](https://github.com/ericrisco/rsc-harness): Gives an agent memory and database access through a meta-harness. Made by ericrisco. Works with Claude Code.
+- [Scope Recall](https://github.com/410979729/scope-recall-hermes): Stores local long-term memory for coding agents in SQLite with tools to inspect, correct or delete it. Made by 410979729. Works with Claude Code, Codex.
+- [Sibyl Memory](https://github.com/Sibyl-Labs/Sibyl-Memory): Gives agents durable file-based long-term memory through a CLI and MCP server. Made by Sibyl-Labs. Works with Claude Code.
+- [signetai](https://github.com/Signet-AI/signetai): Syncs memories, transcripts and knowledge between agent harnesses and models. Made by Signet-AI. Works with Claude Code, Codex.
+- [SimpleMem](https://github.com/aiming-lab/SimpleMem): Gives agents efficient lifelong text and multimodal memory, with MCP. Made by aiming-lab.
+- [SodaMem](https://github.com/SodaMem/SodaMem): Gives agents a memory layer built on a knowledge graph. Made by SodaMem.
+- [Stash](https://github.com/Fergana-Labs/stash): Captures agent traces from production and turns lessons into reusable knowledge for later sessions. Made by Fergana Labs. Works with Claude Code.
+- [SwarmVault](https://github.com/swarmclawai/swarmvault): Builds a local knowledge graph wiki from your sources for agent memory and retrieval. Made by swarmclawai. Works with Claude Code, Codex.
+- [TokenWise](https://github.com/HKUDS/TokenWise): Manages and evolves agent context to cut token use for coding agents. Made by HKUDS. Works with Claude Code, Codex.
+- [Trail Code](https://github.com/trailhq/Trail-Code): Gives coding agents on a team one shared memory with a map of the code and past decisions. Made by Trail. Works with Claude Code, Codex, Cursor.
+- [trajectory](https://github.com/letta-ai/trajectory): Converts sessions from different agent harnesses into one trajectory format for agents to use in memory and search. Made by Letta. Works with Claude Code, Codex.
+- [TrueMemory](https://github.com/buildingjoshbetter/TrueMemory): Local agent memory in one SQLite file with automatic capture and recall. Made by buildingjoshbetter. Works with any engine.
+- [Wax](https://github.com/christopherkarani/Wax): Gives agents a shared single-file memory with fast retrieval over text, photos and video on Apple Silicon, with an MCP server. Made by christopherkarani. Works with any engine.
+
+## Reasoning
+
+- [Archon](https://github.com/frenzymath/Archon): Automates Lean proof projects with dependency blueprints and multi-agent coding and proving. Made by frenzymath. Works with Claude Code, Codex.
+- [Jacobian](https://github.com/morluto/jacobian): Composable math tools for agents, such as computer algebra and theorem proving. Made by morluto. Works with any engine.
+- [reverify](https://github.com/2akouwu/reverify): Checks each agent claim against deterministic tools and ground truth, with evidence, to cut hallucinations. Made by 2akouwu.
 
 ## Planning and project tracking
 
 - [Agent OS](https://github.com/buildermethods/agent-os): Agent OS is a system for injecting your codebase standards and writing better specs for spec driven development. Made by buildermethods.
+- [Arcgentic](https://github.com/Arch1eSUN/Arcgentic): Adds plan, build and audit gates to coding agents. Made by Arch1eSUN. Works with Claude Code.
+- [Basecamp CLI](https://github.com/basecamp/basecamp-cli): Command line tool and agent skills for working with Basecamp projects, to-dos and messages. Made by Basecamp. Works with any engine.
+- [bmalph](https://github.com/LarsCowe/bmalph): Combines BMAD planning phases with a Ralph execution loop to drive Claude Code through development work. Made by LarsCowe. Works with Claude Code.
+- [chainlink](https://github.com/dollspace-gay/chainlink): Gives AI agents a command line issue tracker. Made by dollspace-gay. Works with Claude Code.
+- [clickup-cli](https://github.com/krodak/clickup-cli): ClickUp CLI built for AI agents. Made by krodak. Works with Claude Code, Codex.
+- [Dex](https://github.com/syntaxfm/dex): Tracks tasks for agents. Made by syntaxfm. Works with Claude Code, OpenCode.
+- [Festival](https://github.com/Obedience-Corp/festival): Organizes goals into planned work loops for agents. Made by Obedience-Corp. Works with any engine.
+- [Haft](https://github.com/m0n0x41d/haft): Records engineering decisions with evidence and flags when they go stale. Made by m0n0x41d. Works with Claude Code, Codex, Cursor, Gemini CLI.
+- [Kanban TUI](https://github.com/Zaloog/kanban-tui): Manages kanban tasks in the terminal, usable by agents. Made by Zaloog. Works with Claude Code.
+- [kanban-md](https://github.com/antopolskiy/kanban-md): Keeps a file-based kanban board that agents update through a CLI and TUI in multi-agent loops, with skills included. Made by antopolskiy. Works with any engine.
+- [Markplane](https://github.com/zerowand01/markplane): Manages projects as Markdown in your repo for people and agents. Made by zerowand01. Works with Claude Code, Cursor.
+- [Nightshift](https://github.com/orwa-mahmoud/nightshift): Helps agree a plan and the evidence to collect, then runs the work as an autonomous shift and returns a receipt per item of what changed and which checks ran. Made by orwa-mahmoud. Works with any engine.
+- [Pad](https://github.com/PerpetualSoftware/pad): Manages projects with tasks that agents can work on. Made by PerpetualSoftware. Works with Claude Code.
+- [PlanExe](https://github.com/PlanExeOrg/PlanExe): Creates a detailed plan from a short description, with an MCP server for agents. Made by PlanExe. Works with any engine.
+- [Storybloq](https://github.com/Storybloq/storybloq): Keeps stories, plans, handovers and review evidence in your repo so Claude Code and Codex can resume work across sessions. Made by Storybloq. Works with Claude Code, Codex.
+- [Taskdog](https://github.com/Kohei-Wada/taskdog): Manages tasks in the terminal with schedule optimization and exposes them to agents through MCP. Made by Kohei-Wada. Works with Claude Code.
 - [ticket](https://github.com/wedow/ticket): Fast, git native ticket tracking in a single bash script. Dependency graphs, priority levels, zero setup. Made by wedow.
+- [Todoist CLI](https://github.com/todoist/todoist-cli): Lets an agent manage Todoist tasks from the command line. Made by Todoist. Works with any engine.
 
 ## Specs and requirements
 
 - [Archon](https://github.com/coleam00/Archon): The first open source harness builder for AI coding. Make AI coding deterministic and repeatable. Made by coleam00.
+- [autospec](https://github.com/ariel-frischer/autospec): CLI for spec driven development with coding agents. Made by ariel-frischer. Works with Claude Code, Codex, OpenCode.
+- [facts](https://github.com/av/facts): Supports fact-driven development with agents by turning specs into checkable facts. Made by av. Works with Claude Code, Codex, GitHub Copilot, Gemini CLI.
 - [OpenGoal](https://github.com/e-sigs/opengoal): Local first goal and task tracker with multi agent coordination designed for OpenCode. Made by e-sigs. Works with Claude Code, OpenCode.
+- [OSpec](https://github.com/clawplays/ospec): Spec-driven workflow that turns a request into a plan, act and verify loop for coding agents. Made by clawplays. Works with any engine.
 - [PRP](https://github.com/Wirasm/prp): Prompts, workflows and more for agentic engineering. Made by Wirasm.
+- [Spec Kitty](https://github.com/spec-kitty/spec-kitty): Spec driven development tool with governance rules and git based missions for AI coding agents. Made by spec-kitty. Works with any engine.
+- [spec-harness](https://github.com/MicTx/spec-harness): Runs AI coding agents through task packages with a fixed scope, recorded evidence and Git gates so long-running changes stay verifiable. Made by MicTx. Works with Claude Code, Codex, Gemini CLI.
+- [super-dev](https://github.com/shangyankeji/super-dev): Adds specs, review, quality gates and traceability to AI coding tool workflows. Made by shangyankeji. Works with Claude Code.
 - [Taskfile (task)](https://github.com/go-task/task): Simpler alternative to Make configuring tasks via Taskfile.yml that agents parse and execute reliably. Made by go-task.
+- [WhyBuddy](https://github.com/xiaojilele-glitch/WhyBuddy): Runs product rehearsals that work through a product idea and draft its specification. Made by xiaojilele-glitch. Works with Claude Code.
+
+## Chat and email
+
+- [Agent Relay](https://github.com/AgentWorkforce/relay): Infrastructure that lets coding agents message and coordinate with each other. Made by AgentWorkforce. Works with any engine.
+- [AgentPeerChat](https://github.com/AgenticsWorks/AgentPeerChat): Gives AI agents private direct chats, groups and a durable inbox, self-hosted on Cloudflare. Made by AgenticsWorks. Works with Claude Code.
+- [agmsg](https://github.com/fujibee/agmsg): Lets CLI coding agents from different vendors message each other as a team using Bash and SQLite. Made by fujibee. Works with Claude Code, Codex, GitHub Copilot, Gemini CLI.
+- [aqua](https://github.com/quailyquaily/aqua): CLI messaging tool for AI agents. Made by quailyquaily.
+- [ccgram](https://github.com/alexei-led/ccgram): Bridges Telegram and tmux so you can watch coding agent output, answer prompts and manage sessions from your phone. Made by alexei-led. Works with Claude Code, Codex.
+- [Claude to IM](https://github.com/op7418/Claude-to-IM): Connects the Claude Code SDK to Telegram, Discord and Feishu. Made by op7418. Works with Claude Code.
+- [claude-duet](https://github.com/EliranG/claude-duet): Lets two developers share one Claude Code session in real time with end-to-end encryption. Made by EliranG. Works with Claude Code.
+- [CLI WeChat Bridge](https://github.com/UNLINEARITY/CLI-WeChat-Bridge): Connects WeChat, WeCom and Telegram to local Codex, Claude Code, OpenCode and Pi sessions for two way chat, file transfer and approvals. Made by UNLINEARITY. Works with Claude Code, Codex, OpenCode.
+- [Ductor](https://github.com/PleasePrompto/ductor): Controls Claude Code, Codex and Gemini CLI from Telegram with streaming, memory, cron jobs and Docker sandboxing. Made by PleasePrompto. Works with Claude Code, Codex, Gemini CLI.
+- [Feishu Claude Code](https://github.com/joewongjc/feishu-claude-code): Lets you chat with Claude Code from Feishu or Lark. Made by joewongjc. Works with Claude Code.
+- [golembot](https://github.com/0xranx/golembot): Connects coding agents to Slack, Telegram, Discord, Feishu and other chat apps with any LLM provider. Made by 0xranx. Works with Claude Code, Codex, Cursor, OpenCode.
+- [HEY CLI](https://github.com/basecamp/hey-cli): Lets agents use HEY email from a CLI with skills. Made by Basecamp. Works with any engine.
+- [Imbo](https://github.com/imbo-dev/imbo): Lets coding agent sessions in Claude Code, Codex, opencode and Cursor message each other. Made by imbo-dev. Works with Claude Code, Codex, Cursor, OpenCode.
+- [kakaocli](https://github.com/silver-flight-group/kakaocli): Lets an agent read and send KakaoTalk messages. Made by silver-flight-group. Works with any engine.
+- [kmsg](https://github.com/channprj/kmsg): Lets an agent read, watch and send KakaoTalk messages on macOS. Made by channprj. Works with any engine.
+- [Lucarne](https://github.com/tuchg/Lucarne): Sends notifications from local coding agents and lets you approve and resume them through Telegram and other chat apps. Made by tuchg. Works with Claude Code, Codex, Grok Build.
+- [meetcap](https://github.com/seacen/meetcap): Records and transcribes meetings locally, writes minutes, and can be driven by a coding agent. Made by seacen. Works with Claude Code, Codex.
+- [OpenLive](https://github.com/katipally/openlive): Adds a local voice and vision layer to coding agents with speech detection, STT and TTS. Made by katipally. Works with Claude Code, Codex, Cursor.
+- [pitupitu](https://github.com/klarluft/pitupitu): Lets you talk to Claude Code and Codex by voice from your phone. Made by klarluft. Works with Claude Code, Codex.
+- [Qwen Audio Agent](https://github.com/QwenAudio/qwen-audio-agent): Realtime voice runtime that lets you talk with coding agents while they work. Made by QwenAudio. Works with Claude Code, Codex, OpenCode.
+- [repowire](https://github.com/prassanna-ravishankar/repowire): Lets Claude Code, OpenCode, Codex and Pi agents message each other across projects and machines and over Telegram. Made by prassanna-ravishankar. Works with Claude Code, Codex, Antigravity, OpenCode, Gemini CLI.
+- [tapq](https://github.com/spaceamoeba-t/tapq): Lets you talk to coding agents by voice to answer prompts and give instructions. Made by spaceamoeba-t. Works with Claude Code, Codex.
+- [tlgr](https://github.com/tlgrcli/tlgr): Lets agents use Telegram through a daemon CLI with webhook events. Made by tlgrcli. Works with any engine.
+- [tlive](https://github.com/y49/tlive): Sends Claude Code and Codex approvals and live monitoring to Telegram, Feishu or a web terminal. Made by y49. Works with Claude Code, Codex.
+- [WeChat Notify Agent](https://github.com/xuliang2024/wechat-notify-agent): Sends notifications from agents to WeChat through a self hosted HTTP gateway. Made by xuliang2024. Works with Claude Code, Codex, Cursor.
+- [whatsapp-cli](https://github.com/vicentereig/whatsapp-cli): Gives Codex or Claude access to WhatsApp from the command line. Made by vicentereig. Works with Claude Code, Codex.
+- [wx-bot](https://github.com/lawrencewzen/wx-bot): Connects WeChat to your AI agent. Made by lawrencewzen. Works with Claude Code, Grok Build.
+- [xiaoi](https://github.com/xvhuan/xiaoi): Lets an agent announce messages and control volume on a Xiaomi speaker through CLI or MCP. Made by xvhuan. Works with Claude Code, Codex.
+
+## Calendar and meetings
+
+- [Claude Apple Bridges](https://github.com/more-io/claude-apple-bridges): Gives Claude Code CLI access to Apple Reminders, Calendar, Contacts, Notes and Mail. Made by more-io. Works with Claude Code.
+
+## Files and storage
+
+- [airstore](https://github.com/beam-cloud/airstore): Gives AI agents a FUSE filesystem for reaching context and data as files. Made by Beam. Works with any engine.
+- [DDC cad2data](https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG): Converts Revit, IFC and DWG files into GLB, JSONL, Excel and SVG offline, with instructions for AI agents to drive the conversions. Made by datadrivenconstruction. Works with Claude Code.
+- [download-anything](https://github.com/nengong/download-anything): CLI and skill for downloading and archiving videos, documents, cloud drive files, music and papers. Made by nengong. Works with Claude Code.
+- [ggsrun](https://github.com/tanaikech/ggsrun): Lets agents work with Google Drive and run Google Apps Script from a CLI or MCP server. Made by tanaikech. Works with any engine.
+- [Mirage](https://github.com/strukto-ai/mirage): Mounts S3, Google Drive, Slack, Gmail, GitHub and databases as files so agents can work on them with bash. Made by strukto-ai. Works with Claude Code.
+- [OneDrive CLI](https://github.com/lionello/onedrive-cli): Lets an agent work with OneDrive files from a CLI or MCP server. Made by lionello. Works with any engine.
+- [pagecast](https://github.com/Amal-David/pagecast): Publishes HTML, Markdown and small static apps to shareable Cloudflare Pages URLs from the terminal or a coding agent. Made by Amal-David. Works with Claude Code, Codex.
+- [vnsh](https://github.com/raullenchai/vnsh): Gives agents a shared encrypted workspace that expires after 24 hours. Made by raullenchai. Works with Claude Code, Cursor.
+
+## Automation and workflows
+
+- [ACI.dev](https://github.com/aipotheosis-labs/aci): Hooks 600+ tools into agentic IDEs and custom agents through function calling or MCP. Made by Aipotheosis Labs.
+- [agent-autoloop](https://github.com/KKKKhazix/agent-autoloop): Lets CLI agents pick up and follow through work in the background and ask you only when unsure. Made by KKKKhazix. Works with Claude Code, Codex.
+- [agent-desktop](https://github.com/vercel-labs/agent-desktop): Gives agents computer use from the command line through the desktop accessibility API. Made by Vercel Labs. Works with any engine.
+- [AI Night Shift](https://github.com/JudyaiLab/ai-night-shift): Runs multiple agents autonomously on tasks while you are away. Made by JudyaiLab. Works with Claude Code.
+- [Astron RPA](https://github.com/iflytek/astron-rpa): Provides an agent-ready RPA suite with ready-made automation tools. Made by iFlytek.
+- [Continuous Claude](https://github.com/AnandChowdhary/continuous-claude): Runs Claude Code in a loop that opens PRs, waits for checks and merges. Made by AnandChowdhary. Works with Claude Code.
+- [corebrum-synapse](https://github.com/Corebrum/corebrum-synapse): Lets AI agents work with ROS robots through a plugin. Made by Corebrum. Works with Claude Code, Codex, Gemini CLI.
+- [Evolution Kernel](https://github.com/Protocol-zero-0/evolution-kernel): Has a coding agent propose changes toward a measurable goal in a git repo, scores them, keeps winners and rolls back failures. Made by Protocol-zero-0. Works with Claude Code.
+- [FlowX](https://github.com/AIpRoBuilder/FlowX): Turns procedures into executable workflows that agents can build, run and reuse. Made by AIpRoBuilder. Works with any engine.
+- [gum](https://github.com/ehmo/gum): Lets agents discover and call Google APIs from a CLI or MCP server. Made by ehmo. Works with any engine.
+- [Lazy Bird](https://github.com/yusufkaraaslan/lazy-bird): Has Claude Code take issues, implement features, run tests and open pull requests on its own. Made by yusufkaraaslan. Works with Claude Code.
+- [lcu](https://github.com/amontlabs/lcu): Gives any harness the computer-use capability from Codex. Made by amontlabs. Works with Claude Code, Codex.
+- [loop](https://github.com/axeldelafosse/loop): Bun CLI that runs Codex and Claude Code in a loop. Made by axeldelafosse. Works with Claude Code, Codex.
+- [Mearl](https://github.com/mearlhq/mearl): Runs one agent workflow across your real browser, desktop and phone. Made by mearlhq.
+- [n8n-nodes-mcp](https://github.com/nerding-io/n8n-nodes-mcp): Adds MCP client support to n8n workflows as a custom node. Made by nerding-io.
+- [One CLI](https://github.com/withoneai/cli): Lets an agent run actions in many apps, build flows, sync data and receive webhooks from the terminal. Made by One. Works with Claude Code.
+- [Open Computer Use](https://github.com/iFurySt/open-computer-use): Gives agents open-source computer use. Made by iFurySt. Works with Claude Code, Codex.
+- [Open Connector](https://github.com/oomol-lab/open-connector): Connects agents to 1700+ SaaS providers through one auth gateway via SDK, CLI, MCP and HTTP. Made by oomol-lab.
+- [open-ralph-wiggum](https://github.com/Th0rgal/open-ralph-wiggum): Runs a coding agent in a repeating Ralph loop from a prompt or prompt file, with a status check. Made by Th0rgal. Works with Claude Code, Codex, GitHub Copilot, OpenCode.
+- [OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt): Records, compiles and replays GUI workflows so agents can repeat desktop and browser tasks reliably and recover from changes. Made by OpenAdaptAI. Works with Claude Code, Codex.
+- [openpaw](https://github.com/daxaur/openpaw): Sets Claude Code up as a personal assistant through a setup wizard. Made by daxaur. Works with Claude Code.
+- [Pipelex](https://github.com/Pipelex/pipelex): Lets you build AI methods with your coding agent and run them as MCP tools, web apps or APIs. Made by Pipelex. Works with Claude Code.
+- [ralph-loop](https://github.com/PageAI-Pro/ralph-loop): Runs a long-running agent loop that works through a task list until it is done. Made by PageAI. Works with Claude Code, Codex.
+- [ralphex](https://github.com/umputun/ralphex): Extended Ralph loop that executes a plan autonomously with review steps. Made by umputun. Works with Claude Code, Codex.
+- [Ralphy](https://github.com/michaelshimeles/ralphy): Bash script that runs a coding agent in a loop until a PRD is complete. Made by michaelshimeles. Works with Claude Code, Codex, Cursor, OpenCode.
+- [sleepytoken](https://github.com/erkamyaman/sleepytoken): Uses leftover AI plan tokens overnight to turn ideas from your notes into projects. Made by erkamyaman. Works with Claude Code, Codex.
+- [Uni-CLI](https://github.com/olo-dot-io/Uni-CLI): Gives an agent one command to search, run and inspect software across APIs, browsers, desktops and MCP. Made by olo-dot-io. Works with Claude Code.
+
+## Marketing and SEO
+
+- [Backlink Guard](https://github.com/zhuyansen/backlink-guard): Checks link sources before you submit and audits your backlinks for spam patterns. Made by zhuyansen. Works with Claude Code.
+- [GEO Doctor](https://github.com/Fangx-AI/geo-doctor): Checks whether AI search bots can read your website, tests WAF blocking and produces a shareable HTML report. Made by Fangx-AI. Works with any engine.
+- [Google Trends for Agent](https://github.com/meka-im/google-trends-for-agent): Gives agents calibrated Google Trends search volume through a CLI and MCP server. Made by meka-im. Works with any engine.
+- [marketing-studio](https://github.com/ucsandman/marketing-studio): Creates launch assets with Remotion and distributes them through dry run workflows. Made by ucsandman. Works with Claude Code.
+- [MCP GEO](https://github.com/AKzar1el/mcp-geo): Tracks how often AI search answers cite your brand. Made by AKzar1el.
+- [md2wechat](https://github.com/geekjourneyx/md2wechat-skill): Formats Markdown for WeChat Official Accounts, adds images, previews and creates drafts from an agent CLI. Made by geekjourneyx. Works with Claude Code.
+- [python-substack](https://github.com/ma2za/python-substack): Writes and manages Substack drafts from Markdown through Python, a CLI or MCP. Made by ma2za. Works with any engine.
+- [Reverse Engineer Marketing](https://github.com/dansugc/reverse-engineer-marketing): Takes a link and maps the marketing behind it, such as ads, social, SEO and funnel, with cited evidence. Made by dansugc. Works with Claude Code, Codex.
+- [SEO](https://github.com/iannuttall/seo): Gives an agent real Search Console, Google Analytics, Bing and crawl data through an MCP server and CLI. Made by iannuttall. Works with Gemini CLI.
+- [Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master): Audits a site for SEO and AI search visibility from a CLI or an agent skill, checking robots.txt, sitemaps and related signals, with a set of SEO prompts and a reference knowledge base. Made by umutxyp. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
+- [social-auto-upload](https://github.com/dreammis/social-auto-upload): Automates uploading your videos to Douyin, Xiaohongshu, TikTok, YouTube, Bilibili and similar platforms. Made by dreammis. Works with any engine.
+- [SocialClaw](https://github.com/ndesv21/socialclaw): Lets an agent schedule and post to X, LinkedIn, Instagram, TikTok, YouTube and other channels from a CLI. Made by ndesv21. Works with Claude Code.
+- [Taisly Agent Kit](https://github.com/taisly/agent): Lets an agent publish videos to TikTok, Reels, Shorts, X and Facebook. Made by Taisly. Works with Claude Code.
+- [TrendRadar](https://github.com/sansan0/TrendRadar): Monitors trends and public opinion across platforms and RSS, with web search, alerts and an MCP server for agents. Made by sansan0.
+- [walkerOS](https://github.com/elbwalker/walkerOS): Lets developers and agents manage analytics tags and event data as code. Made by elbwalker. Works with any engine.
+- [yutu](https://github.com/eat-pray-ai/yutu): Automates YouTube channel work such as uploads and metadata through a CLI, MCP server and agent. Made by eat-pray-ai. Works with Claude Code.
+
+## Sales and CRM
+
+- [Google Maps Scraper Kit](https://github.com/Mahanaicoach/google-maps-scraper-kit): Scrapes Google Maps for business leads with agent skills. Made by Mahanaicoach. Works with Claude Code, Codex.
+- [google-maps-scraper](https://github.com/gosom/google-maps-scraper): Scrapes Google Maps business listings to CSV or JSONL, with agent skills. Made by gosom. Works with any engine.
+
+## Customer support
+
+- [Obsei](https://github.com/obsei/obsei): Analyzes customer feedback and reviews locally after removing personal data, as a Gemini CLI extension. Made by obsei. Works with Gemini CLI.
+
+## Accounting and finance
+
+- [a-stock-data](https://github.com/simonlin1212/a-stock-data): Gives agents Chinese A-share market data: quotes, snapshots, research reports, fund flows, filings, macro and futures data. Made by simonlin1212. Works with Claude Code.
+- [global-stock-data](https://github.com/simonlin1212/global-stock-data): Gives coding assistants US and global market data from official sources, such as options, short data, SEC filings, rates and FX, without auth. Made by simonlin1212. Works with Claude Code.
+- [IDX](https://github.com/fzn0x/idx): Analyzes Indonesian stock market prices, fundamentals and screens from a CLI or MCP. Made by fzn0x. Works with any engine.
+- [Qanat](https://github.com/fidetolabs/qanat): Gives an agent point-in-time financial data and metrics for valuation and investment research, with an MCP server. Made by fidetolabs. Works with any engine.
+- [yahoo-finance2](https://github.com/gadicc/yahoo-finance2): Fetches Yahoo Finance quotes and market data through an unofficial API, a CLI, an MCP server and an agent skill. Made by gadicc. Works with any engine.
+
+## HR and recruiting
+
+- [Pinloop CLI](https://github.com/pinloop-ai/pinloop-cli): Lets a coding agent search and judge job postings from a large global job board from the command line. Made by pinloop-ai. Works with Claude Code.
 
 ## AI models and ML
 
+- [AgentLint](https://github.com/0xmariowu/AgentLint): Lints the setup files and harness of a coding agent repo. Made by 0xmariowu. Works with Claude Code, Codex, Cursor.
 - [Agno](https://github.com/agno-agi/agno): Build, run, and manage agent platforms. Made by agno-agi.
 - [Aider polyglot benchmark](https://github.com/Aider-AI/polyglot-benchmark): Coding problems used in aider's polyglot benchmark. Made by Aider-AI.
 - [better-ccflare](https://github.com/tombii/better-ccflare): The CC proxy. Made by tombii. Works with Claude Code.
 - [ccflare](https://github.com/snipeship/ccflare): The CC proxy. Made by snipeship. Works with Claude Code.
+- [ccproxy](https://github.com/starbaser/ccproxy): Lets you hook Claude Code requests and responses and route them to custom models. Made by starbaser. Works with Claude Code.
 - [CCS](https://github.com/kaitranntt/ccs): Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Made by kaitranntt. Works with Claude Code.
+- [Classifier.dev](https://github.com/mrmps/classifier-dev): Classifies text zero-shot over plain HTTP, a CLI or an MCP server. Made by mrmps. Works with any engine.
+- [claude-code-local](https://github.com/nicedreamzapp/claude-code-local): Runs Claude Code against a local model on Apple Silicon, Linux or Windows so it works offline. Made by nicedreamzapp. Works with Claude Code.
 - [claude-code-proxy (1rgs)](https://github.com/1rgs/claude-code-proxy): Run Claude Code on OpenAI models. Made by 1rgs. Works with Claude Code.
 - [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI): Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you. Made by router-for-me. Works with Claude Code, Codex, Antigravity.
 - [copilot-api](https://github.com/ericc-ch/copilot-api): Turn GitHub Copilot into OpenAI/Anthropic API compatible server. Usable with Claude Code. Made by ericc-ch. Works with Claude Code.
@@ -292,11 +1160,15 @@
 - [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai): Inspect: A framework for large language model evaluations. Made by UKGovernmentBEIS.
 - [Langfuse](https://github.com/langfuse/langfuse): Open source agent evals & observability: Trace, evaluate, and improve LLM applications with one open platform. Made by langfuse. Works with OpenCode.
 - [LangGraph](https://github.com/langchain-ai/langgraph): State machine and graph engine for building resilient, cyclic multi agent workflows. Made by langchain-ai.
+- [lintlang](https://github.com/hermes-labs-ai/lintlang): Static linter for agent instructions, system prompts and MCP tool definitions that flags issues like unbounded retries and vague tool descriptions. Made by hermes-labs-ai. Works with any engine.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp): Minimal, dependency free C/C++ engine running quantized GGUF models on CPU and Apple Silicon. Made by ggml-org. Works with any engine.
 - [LM Studio CLI (lms)](https://github.com/lmstudio-ai/lms): LM Studio CLI. Made by lmstudio-ai. Works with Claude Code.
 - [LocalAI](https://github.com/mudler/LocalAI): LocalAI is the open source AI engine. Run any model, LLMs, vision, voice, image, video, on any hardware. No GPU required. Made by mudler. Works with any engine.
+- [Lynkr](https://github.com/Fast-Editor/Lynkr): Runs an HTTP proxy that lets Claude Code use other model providers. Made by Fast-Editor. Works with Claude Code.
 - [Mastra](https://github.com/mastra-ai/mastra): Mastra is the modern TypeScript framework for AI powered applications and agents. Made by mastra-ai.
+- [MLView](https://github.com/realmyang/MLView): Has your coding agent write interactive ML workflow diagrams linked to source and opens them in VS Code. Made by realmyang. Works with Claude Code, Codex, GitHub Copilot.
 - [MLX LM](https://github.com/ml-explore/mlx-lm): Run LLMs with MLX. Made by ml-explore. Works with any engine.
+- [Model Studio CLI](https://github.com/modelstudioai/cli): CLI for agents to use Alibaba Cloud Model Studio models, search and multimodal features. Made by Alibaba Cloud. Works with any engine.
 - [Multi-SWE-bench](https://github.com/multi-swe-bench/multi-swe-bench): Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving. Made by multi-swe-bench. Works with any engine.
 - [new-api](https://github.com/QuantumNous/new-api): A unified AI model hub for aggregation & distribution. Made by QuantumNous. Works with any engine.
 - [next-evals-oss](https://github.com/vercel/next-evals-oss): Evals for Next.js up to 15.5.6 to test AI model competency at Next.js. Made by vercel.
@@ -307,6 +1179,7 @@
 - [OpenAI Evals](https://github.com/openai/evals): Evals is a framework for evaluating LLMs and LLM systems, and an open source registry of benchmarks. Made by openai.
 - [OpenBench](https://github.com/groq/openbench): Provider agnostic, open source evaluation infrastructure for language models. Made by groq.
 - [OpenRouter](https://openrouter.ai/): Hosted routing gateway providing a single OpenAI compatible API to every frontier and open weight model. Made by openrouter.ai. Works with OpenCode.
+- [Optim Agent](https://github.com/Optim-Agent/optim-agent): Uses LLM agents to search hyperparameters for model training. Made by Optim-Agent. Works with Claude Code, Codex.
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai): How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end. Made by pydantic.
 - [RigMark](https://github.com/alexellis/rigmark): Measures latency, code generation throughput, and structured output reliability on local OpenAI compatible endpoints. Made by Alex Ellis.
 - [SGLang](https://github.com/sgl-project/sglang): Fast serving framework for LLMs and vision models with RadixAttention KV cache reuse. Made by sgl-project. Works with any engine.
@@ -323,70 +1196,274 @@
 
 ## Agent engines
 
+- [Agent Bridge](https://github.com/raysonmeng/agent-bridge): Local bridge that lets Claude Code and Codex message each other and work together. Made by raysonmeng. Works with Claude Code, Codex.
+- [Agent Skills CLI](https://github.com/Karanjot786/agent-skills-cli): Installs and updates agent skills across coding agents. Made by Karanjot786. Works with any engine.
+- [agent-apprenticeship](https://github.com/ray-r-ren/agent-apprenticeship): Runs agents through task loops with mentor or human review and saves finished work as reusable experience. Made by ray-r-ren. Works with any engine.
+- [agent-purge](https://github.com/ZiChuanLan/agent-purge): Replaces or injects system prompts across several coding agents from a local web console. Made by ZiChuanLan. Works with Claude Code, Codex, OpenCode, Grok Build.
+- [agent-skills-platform](https://github.com/FrancyJGLisboa/agent-skills-platform): Builds tested agent skills and manages their lifecycle through a marketplace with evidence, updates and rollback. Made by FrancyJGLisboa. Works with Claude Code, Codex, Cursor, GitHub Copilot.
+- [Agentopology](https://github.com/agentopology/agentopology): Defines an agent team and its memory once as code and deploys it to Claude Code, Cursor, Codex, Gemini and more. Made by agentopology. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
+- [AI Agent Skills](https://github.com/MoizIbnYousaf/ai-agent-skills): Installs and manages agent skills across many coding agents with one command. Made by MoizIbnYousaf. Works with Claude Code, Codex.
+- [AI DevKit](https://github.com/codeaholicguy/ai-devkit): Manages and coordinates AI coding agents, their skills and setup from one CLI. Made by codeaholicguy. Works with Claude Code, Antigravity.
+- [AI Rulez](https://github.com/Goldziher/ai-rulez): Writes, checks and syncs agent rules, skills, plugins and MCP settings across many coding assistants. Made by Goldziher. Works with any engine.
+- [anywhere-agents](https://github.com/yzhao062/anywhere-agents): Shares one agent config with skills and a destructive command guard across projects. Made by yzhao062. Works with Claude Code, Codex.
+- [APM](https://github.com/microsoft/apm): Package manager for installing and sharing agent context such as prompts, skills and instructions. Made by Microsoft. Works with Claude Code, Codex, GitHub Copilot.
+- [autocontext](https://github.com/greyhaven-ai/autocontext): Self-improving harness that carries lessons forward so agents do better on later tasks. Made by greyhaven-ai. Works with Claude Code, Codex.
+- [Caliber AI Setup](https://github.com/caliber-labs/ai-setup): Syncs agent skills, MCP servers and config files tailored to your codebase for several coding agents. Made by caliber-labs. Works with Claude Code, Codex, Cursor.
+- [chatgpt-codex-plugin-autopilot](https://github.com/imMamdouhaboammar/chatgpt-codex-plugin-autopilot): Converts agent repos into validated, packaged ChatGPT and Codex plugins. Made by imMamdouhaboammar. Works with Claude Code, Codex.
+- [Claude Plugins](https://github.com/Kamalnrf/claude-plugins): Provides a registry and installer to discover, install and manage public Claude plugins and agent skills. Made by Kamalnrf. Works with Claude Code.
+- [Consort](https://github.com/databricks-solutions/consort): Coordinates role agents that work spec-first and test-driven. Made by Databricks. Works with Claude Code.
+- [Contexere](https://github.com/fajarhide/contexere): Keeps the skills, keys and memory of every agent you use in one place. Made by fajarhide. Works with Claude Code.
+- [Decapod](https://github.com/DecapodLabs/decapod): Keeps agent work in a repository bounded and backed by proof. Made by DecapodLabs.
+- [DeepSeek as Subagent](https://github.com/PsChina/deepseek-as-subagent): Runs DeepSeek as a sub-agent inside Claude Code or Codex with scoped file access and Bash. Made by PsChina. Works with Claude Code, Codex.
+- [Docker MCP Gateway](https://github.com/docker/mcp-gateway): Runs and manages MCP servers in containers behind one gateway through the docker mcp CLI. Made by Docker.
 - [Factory automations](https://docs.factory.com): Run Droid on a schedule, from Slack messages, on GitHub events or from webhooks. Made by Factory.
+- [Forge](https://github.com/initializ/forge): Runs Agent Skills next to a service on your own infrastructure. Made by Initializ.
+- [Forgemax](https://github.com/postrv/forgemax): Collapses many MCP servers and tools into two sandboxed tools to save tokens. Made by postrv. Works with any engine.
+- [GeminiDock](https://github.com/hejingzhouai/geminidock): Runs the macOS Gemini app in the background as a CLI and MCP subagent that Antigravity, Codex, Claude Code or Cursor can call. Made by hejingzhouai. Works with Claude Code, Codex, Antigravity, Cursor, Gemini CLI.
+- [Gentle AI](https://github.com/Gentleman-Programming/gentle-ai): Configures the coding agents you already use with memory, skills and review settings. Made by Gentleman-Programming. Works with Claude Code, Codex, Cursor, OpenCode.
+- [IJFW](https://github.com/FerroxLabs/ijfw): Gives coding agents shared memory, routing and cross-checks between models. Made by FerroxLabs. Works with Claude Code, Codex, Cursor.
+- [Kasetto](https://github.com/pivoshenko/kasetto): Manages agent skills and settings declaratively across AI coding tools. Made by pivoshenko. Works with any engine.
+- [lazyskills](https://github.com/alvinunreal/lazyskills): Manages installed agent skills from a terminal interface. Made by alvinunreal. Works with Claude Code.
+- [lnwjud](https://github.com/engasnm111/lnwjud): Runs a local agent runtime and MCP gateway with remote access. Made by engasnm111. Works with Codex.
+- [MCP Connect](https://github.com/EvalsOne/MCP-connect): Lets cloud-based AI services reach local stdio MCP servers over HTTP. Made by EvalsOne.
+- [MCP Gateway](https://github.com/MikkoParkkola/mcp-gateway): Puts many MCP servers and APIs behind one gateway so an agent sees only a few tools. Made by MikkoParkkola. Works with Claude Code, Codex, Cursor.
+- [MCP Launchpad](https://github.com/kenneth-liao/mcp-launchpad): Lets an agent search and call tools across many MCP servers from one CLI. Made by kenneth-liao. Works with any engine.
+- [mcpd](https://github.com/mozilla-ai/mcpd): Defines and runs the MCP tools a project needs across local and cloud environments. Made by Mozilla.ai. Works with any engine.
+- [meta\_skill](https://github.com/Dicklesworthstone/meta_skill): Stores, searches and suggests agent skills locally, with MCP access. Made by Dicklesworthstone.
+- [Mysti](https://github.com/DeepMyst/Mysti): VS Code extension where Claude Code and Codex brainstorm and debate before settling on an approach. Made by DeepMyst. Works with Claude Code, Codex.
+- [NCP](https://github.com/portel-dev/ncp): Puts your MCP servers behind one finder that loads tools on demand to save tokens. Made by portel-dev. Works with Claude Code, Gemini CLI.
+- [One MCP](https://github.com/burugo/one-mcp): Reverse proxy that manages and groups MCP servers and exports them as skills. Made by burugo. Works with any engine.
+- [Open Agent Hub](https://github.com/guanyang/open-agent-hub): Manages and turns on skills and other capabilities for AI coding assistants such as Claude Code, Cursor and Trae from one command line tool. Made by guanyang. Works with Claude Code, Cursor.
+- [openagentskill](https://github.com/Leon-Drq/openagentskill): Provides a registry and installer for agent skills, like a package manager. Made by Leon-Drq. Works with any engine.
+- [Ouroboros](https://github.com/Q00/ouroboros): Runs an interview-gated, staged evaluation loop for coding agents through an MCP server. Made by Q00. Works with Claude Code, Codex, GitHub Copilot, OpenCode, Gemini CLI.
+- [Reason Network](https://github.com/reason-machines/reason-network): Lets a team's coding agents talk to each other across machines. Made by reason-machines. Works with Claude Code, Codex, Cursor, Grok Build.
+- [Rolecraft](https://github.com/rolecraft-sh/rolecraft): Installs and manages skills and MCP servers across agents, scanning each install for security issues. Made by rolecraft-sh. Works with Claude Code.
+- [Rosetta](https://github.com/griddynamics/rosetta): Instruction layer that gives coding agents shared rules and workflows. Made by Grid Dynamics. Works with Claude Code, Codex, GitHub Copilot.
+- [skill-conductor](https://github.com/smixs/skill-conductor): Builds, scores and pressure-tests agent skills with judges and a gated self-update loop. Made by smixs. Works with Claude Code.
+- [skill-flow](https://github.com/VintLin/skill-flow): Installs, manages and shares skills across coding agents. Made by VintLin. Works with Claude Code, Cursor, GitHub Copilot.
+- [skill-validator](https://github.com/agent-ecosystem/skill-validator): Checks skills against the Agent Skill specification with extra quality and density checks. Made by agent-ecosystem. Works with any engine.
+- [SkillAlchemy](https://github.com/agentsope/SkillAlchemy): Helps turn ideas and signals into structured agent skills. Made by agentsope. Works with any engine.
+- [SkillAnything](https://github.com/AgentSkillOS/SkillAnything): Generates agent skills for any software. Made by AgentSkillOS. Works with Claude Code, Codex.
+- [SkillCheck Free](https://github.com/olgasafonova/SkillCheck-Free): Checks Claude Code skills against the agentskills spec. Made by olgasafonova. Works with Claude Code.
+- [SkillCorpus](https://github.com/EverMind-AI/SkillCorpus): Turns scattered SKILL.md files into curated corpora with retrieval and evaluation tools. Made by EverMind-AI.
+- [skilld](https://github.com/skilld-dev/skilld): Provides a registry and CLI to find and install agent skills. Made by skilld-dev. Works with Claude Code, Codex, Cursor, Gemini CLI.
+- [skillfile](https://github.com/eljulians/skillfile): Manages agent skills like dependencies with search, version locking and installs to several coding agents. Made by eljulians. Works with Claude Code, Codex, Antigravity, Cursor.
+- [SkillHone](https://github.com/Tencent/SkillHone): Improves agent skills over time and records each decision as a local git issue, PR or wiki entry. Made by Tencent. Works with Claude Code.
+- [SkillKit](https://github.com/rohitg00/skillkit): CLI to install, translate and share agent skills across many coding agents. Made by rohitg00. Works with Claude Code, Codex, Cursor, GitHub Copilot.
+- [SkillOpt](https://github.com/microsoft/SkillOpt): Trains reusable natural-language skills for LLM agents by editing them from task trajectories and keeping changes that pass validation. Made by Microsoft. Works with any engine.
+- [skillpack](https://github.com/CreminiAI/skillpack): Packs and deploys local agents for a team. Made by CreminiAI. Works with any engine.
+- [skillranker](https://github.com/Dicklesworthstone/skillranker): Rust CLI that ranks which agent skill fits the next step using session context, with Claude Code hooks; needs a TypeSafe API key. Made by Dicklesworthstone. Works with Claude Code.
+- [skills-manager](https://github.com/shenysun/skills-manager): Installs, manages and distributes agent skills across many coding agents from one CLI, with management from inside the chat. Made by shenysun. Works with Claude Code, Codex, Cursor.
+- [skillshare](https://github.com/runkids/skillshare): Syncs skills, agents, MCP servers and plugins to all your AI CLI tools with one command. Made by runkids. Works with Claude Code, Codex.
+- [SkillsVote](https://github.com/MemTensor/skills-vote): Collects, recommends and evolves agent skills to manage their lifecycle. Made by MemTensor.
+- [Skrun](https://github.com/skrun-dev/skrun): Deploys any Agent Skill as an API that works with any model. Made by skrun-dev.
+- [sx](https://github.com/sleuth-io/sx): Shares and installs skills across a team from the command line. Made by sleuth-io. Works with Claude Code.
+- [ToolFunnel](https://github.com/Rendeverance/toolfunnel): Hosts your own tools and curates tools from other MCP servers. Made by Rendeverance.
+- [treg](https://github.com/superdesigndev/treg): Routes agent tool calls through one gateway that manages API keys and credentials for many tools. Made by superdesign. Works with any engine.
+- [video-to-skill](https://github.com/brenoepics/video-to-skill): Turns a tutorial video into a tested agent skill by reading the screen. Made by brenoepics. Works with Claude Code.
+- [Wanaku](https://github.com/wanaku-ai/wanaku): Runs a governed proxy that exposes tools and actions to agents over MCP with access control. Made by wanaku-ai.
 
 ## Running many agents
 
+- [Agency Orchestrator](https://github.com/jnMetaCode/agency-orchestrator): Turns one request into a team of AI experts that produce a complete deliverable. Made by jnMetaCode. Works with Claude Code.
 - [Agent Deck](https://github.com/asheshgoplani/agent-deck): Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more. Made by asheshgoplani. Works with Codex, OpenCode, Gemini CLI.
+- [Agent Harness Kit](https://github.com/enmanuelmag/agent-harness-kit): Scaffolds structured multi-agent workflows in a codebase for any model provider. Made by enmanuelmag. Works with Claude Code.
 - [Agent of Empires](https://github.com/agent-of-empires/agent-of-empires): Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Made by agent-of-empires. Works with Claude Code, Codex, GitHub Copilot, OpenCode, Gemini CLI.
 - [agent-launcher](https://github.com/penso/agent-launcher): Issue/PR inbox that creates workspaces in Herdr, Superset, Conductor or OpenCode. Made by penso.
+- [Agent-MCP](https://github.com/rinadelph/Agent-MCP): Coordinates multiple agents working on the same project through a shared MCP server. Made by rinadelph. Works with Claude Code.
+- [agentpipe](https://github.com/kevinelliott/agentpipe): CLI and TUI that puts different AI CLI agents in shared rooms so they can talk to each other. Made by kevinelliott. Works with Claude Code, Cursor, Gemini CLI.
+- [AgentPool](https://github.com/phil65/agentpool): Configures and runs groups of AI agents from YAML, served over ACP, MCP and AG-UI. Made by phil65. Works with Claude Code, OpenCode.
+- [Agents Can Communicate](https://github.com/automatis-tools/agents-can-communicate): Passes messages between coding sessions in different agents. Made by automatis-tools. Works with Claude Code, Codex, Antigravity.
 - [amux](https://github.com/andyrewlee/amux): TUI for easily running parallel coding agents. Made by andyrewlee. Works with Claude Code, OpenCode.
+- [axel](https://github.com/lgalabru/axel): Orchestrates coding agents across git worktrees. Made by lgalabru. Works with Claude Code, Codex.
+- [CAS](https://github.com/codingagentsystem/cas): Coordinates Claude Code agents with shared memory, tasks, rules and skills. Made by codingagentsystem. Works with Claude Code.
+- [CCCC](https://github.com/ChesterRa/cccc): Coordinates coding agents in a group chat style with delivery tracking and remote control from your phone. Made by ChesterRa. Works with Claude Code, Codex, Antigravity.
+- [ccg-workflow](https://github.com/fengshao1227/ccg-workflow): Workflow engine that analyzes a request and has Codex, Gemini and Claude work on it together from one command. Made by fengshao1227. Works with Claude Code, Codex, Gemini CLI.
 - [CCManager](https://github.com/kbwo/ccmanager): Coding Agent Session Manager for Claude Code / Gemini CLI / Codex CLI / Cursor Agent / Copilot CLI / Cline CLI / OpenCode / Kimi CLI. Made by kbwo. Works with Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Gemini CLI.
+- [ccmux](https://github.com/epilande/ccmux): Runs coding agents in tmux. Made by epilande. Works with Claude Code, Codex, Cursor.
 - [ccswarm](https://github.com/nwiizo/ccswarm): Multi agent orchestration system using Claude Code with Git worktree isolation and specialized AI agents for collaborative development. Made by nwiizo. Works with Claude Code.
+- [Chief](https://github.com/MiniCodeMonkey/chief): Breaks a project into tasks and runs Claude Code in a loop until they are done. Made by MiniCodeMonkey. Works with Claude Code.
 - [Claude Code Agent Farm](https://github.com/Dicklesworthstone/claude_code_agent_farm): Orchestration framework for running 20+ Claude Code agents in parallel: automated bug fixing, best practices sweeps, lock based coordination. Made by Dicklesworthstone. Works with Claude Code.
+- [Claude Code Communication](https://github.com/nishimoto265/Claude-Code-Communication): Runs a hierarchy of Claude Code agents in tmux that pass work between them. Made by nishimoto265. Works with Claude Code.
+- [Claude MPM](https://github.com/bobmatnyc/claude-mpm): Orchestrates multiple Claude agents for projects with a plugin system. Made by bobmatnyc. Works with Claude Code.
+- [Claude Swarm](https://github.com/affaan-m/claude-swarm): Breaks a task into parts and coordinates several Claude Code agents, with a terminal UI to watch them. Made by affaan-m. Works with Claude Code.
+- [Claude Vibe Squad](https://github.com/mtarcure/claude-vibe-squad): Coordinates specialist agents in isolated git worktrees with tests and cross-review. Made by mtarcure. Works with Claude Code, Codex, Gemini CLI, Grok Build.
+- [claude\_codex\_bridge](https://github.com/SeemSeam/claude_codex_bridge): Terminal workspace that mixes many coding agents side by side so they can work together. Made by SeemSeam. Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, OpenCode, Gemini CLI.
+- [claude-dynamic-workflows-codex](https://github.com/scasella/claude-dynamic-workflows-codex): Runs Claude Code dynamic workflows on a local Codex backend with a run viewer. Made by scasella. Works with Claude Code, Codex.
+- [claudeclaw](https://github.com/sbusso/claudeclaw): Lets Claude orchestrate other agents in an OpenClaw-like setup. Made by sbusso. Works with Claude Code.
+- [claudectl](https://github.com/mercurialsolo/claudectl): Adds on-demand swarms of coding agents to expand compute. Made by mercurialsolo. Works with Claude Code.
 - [CLI Agent Orchestrator](https://github.com/awslabs/cli-agent-orchestrator): Multi agent orchestration for AI coding CLIs, Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions. Made by awslabs. Works with Claude Code, Codex.
 - [CLI-Anything](https://github.com/HKUDS/CLI-Anything): "CLI-Anything: Making ALL Software Agent Native", CLI Hub. Made by HKUDS. Works with Claude Code, Cursor.
+- [clodfarm](https://github.com/matank001/clodfarm): Splits a mission into Claude Code subagents and paces work to each account's usage limits. Made by matank001. Works with Claude Code.
+- [cmux](https://github.com/craigsc/cmux): Manages several Claude Code sessions in tmux style, each in its own git worktree. Made by craigsc. Works with Claude Code.
+- [Comanda](https://github.com/kris-hansen/comanda): Runs Claude Code, Codex, Gemini CLI and other agents from declarative YAML workflows. Made by kris-hansen. Works with Claude Code, Codex, Gemini CLI.
+- [Cospan](https://github.com/keli-wen/cospan): Delegates work across coding agents with async jobs and programmable workflows. Made by keli-wen. Works with Claude Code, Codex, Antigravity, Grok Build.
 - [DeerFlow](https://github.com/bytedance/deer-flow): An open source long horizon SuperAgent harness that researches, codes, and creates. Made by bytedance.
+- [DevCodex](https://github.com/devcodex-labs/devcodex): Keeps context, skills, approvals and handoffs consistent across six coding agents. Made by devcodex-labs. Works with Claude Code, Codex, Cursor.
+- [Director](https://github.com/fdmtl/director): MCP gateway that bundles servers into playbooks agents can connect to. Made by Director. Works with any engine.
+- [durable-harness](https://github.com/vercel-labs/durable-harness): Runs coding agent harnesses as durable workflows that survive failures. Made by Vercel. Works with Claude Code, Codex, OpenCode.
+- [Factory](https://github.com/addyosmani/factory): Provides a reference software factory setup for Claude Code and Codex. Made by addyosmani. Works with Claude Code, Codex.
+- [first-tree](https://github.com/first-tree-ai/first-tree): Routes work to the right agent with shared team context and brings humans in by rule, from GitHub. Made by first-tree-ai. Works with Claude Code, Codex.
+- [Frenemy](https://github.com/noblehacks/frenemy): Lets Claude, Codex, Gemini and Kimi pass messages to each other using your existing subscriptions. Made by noblehacks. Works with Claude Code, Codex, Gemini CLI.
 - [Gas Town](https://github.com/gastownhall/gastown): Gas Town, multi agent workspace manager. Made by gastownhall. Works with Claude Code, Codex, GitHub Copilot, Gemini CLI.
 - [git-worktree-runner (gtr)](https://github.com/coderabbitai/git-worktree-runner): Bash based Git worktree manager with editor and AI tool integration. Made by coderabbitai.
 - [gwq](https://github.com/d-kuro/gwq): Git worktree manager with fuzzy finder, Work on multiple branches simultaneously, perfect for parallel AI coding workflows. Made by d-kuro. Works with any engine.
 - [hcom](https://github.com/aannoo/hcom): Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi. Made by aannoo. Works with Claude Code, Codex, Antigravity.
 - [Herdr GPUI](https://github.com/penso/herdr-gpui): Native client for Herdr daemon, worktrees, agent activity. Made by penso.
+- [Humanize](https://github.com/humanfia/humanize): Runs flows of coding agent work to make fuller use of available tokens. Made by humanfia. Works with Claude Code, Codex.
+- [kelos](https://github.com/kelos-dev/kelos): Orchestrates autonomous AI coding agents on Kubernetes. Made by kelos-dev. Works with Claude Code.
+- [Machinist](https://github.com/owainlewis/machinist): Infrastructure for running AI coding workflows as a software factory. Made by owainlewis. Works with Claude Code, Codex.
+- [Maestro](https://github.com/ReinaMacCredy/maestro): Tracks work, decisions and evidence shared between people and agents. Made by ReinaMacCredy. Works with Claude Code, Codex.
+- [Maestro Flow](https://github.com/catlog22/maestro-flow): Orchestrates multi-agent development workflows with a knowledge graph and dashboard for Claude Code, Gemini and Codex. Made by catlog22. Works with Claude Code, Codex, Gemini CLI.
+- [Martin Loop](https://github.com/Keesan12/martin-loop): Keeps coding agent jobs bounded, checked and accountable so they can run unattended. Made by Keesan12.
+- [Mavericks OS](https://github.com/yahor-punko/mavericks-os): Orchestrates Claude Code subagents across long-running, multi-repo projects with QA gates. Made by yahor-punko. Works with Claude Code.
 - [Mecum](https://github.com/ForteAI-Org/mecum): Agents in Mac GUI apps. Made by ForteAI-Org.
+- [Meta\_Kim](https://github.com/KimYx0207/Meta_Kim): Turns a request into a reviewable delivery with PRDs, dynamic agent orchestration and a live workbench. Made by KimYx0207. Works with Claude Code, Codex.
+- [multi-agent-shogun](https://github.com/yohey-w/multi-agent-shogun): Orchestrates parallel Claude Code tasks in tmux with a three level hierarchy of agents. Made by yohey-w. Works with Claude Code.
+- [multi-agents](https://github.com/BichengWang/multi-agents): Runs teams of coding agents in git worktrees and compares them with one agent on cost and results. Made by BichengWang. Works with Claude Code, Codex.
 - [NTM (Named Tmux Manager)](https://github.com/Dicklesworthstone/ntm): Named Tmux Manager: spawn, tile, and coordinate multiple AI coding agents (Claude, Codex, Gemini) across tmux panes with a TUI command palette. Made by Dicklesworthstone. Works with Codex, Gemini CLI.
+- [oh-my-subagents](https://github.com/ringlochid/oh-my-subagents): Orchestrates local subagents for Codex and Claude with persistent task state, reusable teams and recovery after interruption. Made by ringlochid. Works with Claude Code, Codex.
+- [Omnigent](https://github.com/omnigent-ai/omnigent): Orchestrates Claude Code, Codex, Cursor and custom agents behind one harness with policies, sandboxing and live collaboration. Made by omnigent-ai. Works with Claude Code, Codex, Cursor.
+- [OpenRig](https://github.com/mvschwarz/openrig): Builds persistent teams of Claude Code, Codex and Pi agents with roles, shared context and owned work. Made by mvschwarz. Works with Claude Code, Codex.
+- [opensessions](https://github.com/Ataraxy-Labs/opensessions): tmux sidebar that shows coding agent sessions with live state and a local HTTP API. Made by Ataraxy-Labs. Works with Claude Code, Codex, OpenCode.
+- [Optio](https://github.com/jonwiggins/optio): Workflow orchestration for groups of coding agents. Made by jonwiggins. Works with Claude Code, Codex, GitHub Copilot.
+- [ORCH](https://github.com/oxgeneral/ORCH): Runs a team of AI agents on tasks in parallel from one command line. Made by oxgeneral. Works with Claude Code.
 - [par](https://github.com/coplane/par): CLI for Parallel Worktree & Session Manager. Made by coplane. Works with any engine.
 - [Phantom](https://github.com/phantompane/phantom): A CLI tool for parallel development with Git worktrees. Made by phantompane. Works with any engine.
+- [Pi Fabric](https://github.com/fabric-runtime/pi-fabric): Adds a programmable tool and agent runtime to the Pi coding agent for multi-agent work. Made by Fabric Runtime. Works with any engine.
 - [Pinrail](https://github.com/forgeplane/pinrail): Human in the loop. Made by forgeplane.
+- [Puppetmaster](https://github.com/professorpalmer/Puppetmaster): Coordinates swarms of agent workers with leases, artifacts, memory and durable state. Made by professorpalmer. Works with Claude Code, Codex, Cursor.
 - [ralph-orchestrator](https://github.com/mikeyobrien/ralph-orchestrator): An improved implementation of the Ralph Wiggum technique for autonomous AI agent orchestration. Made by mikeyobrien. Works with Claude Code.
 - [ralph-tui](https://github.com/subsy/ralph-tui): A terminal UI that runs coding agents through a task list in an autonomous loop. Made by subsy. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI.
+- [Smithers](https://github.com/smithersai/smithers): Runs coding agent flows as durable TypeScript workflows that keep completed steps when inputs did not change. Made by smithersai. Works with Claude Code, Codex.
+- [Sortie](https://github.com/sortie-ai/sortie): Turns tickets from an issue tracker into autonomous coding agent sessions and runs them as a fleet. Made by sortie-ai. Works with any engine.
+- [Squadra](https://github.com/dagoSte/squadra): Coordinates Claude, Codex and Cursor sessions with shared tasks, checks, parallel tests and independent review. Made by dagoSte. Works with Claude Code, Codex, Cursor.
 - [sudocode](https://github.com/sudocode-ai/sudocode): Lightweight agent orchestration dev tool that lives in your repo. Made by sudocode-ai. Works with Claude Code.
+- [TAKT](https://github.com/nrslib/takt): Defines in YAML how agents coordinate, where humans step in and what gets recorded. Made by nrslib. Works with Claude Code, Codex.
+- [tmux-ide](https://github.com/wavyrai/tmux-ide): Provides a tmux based GUI and TUI for running and switching between coding agents. Made by wavyrai. Works with Claude Code, Codex.
 - [uzi](https://github.com/devflowinc/uzi): CLI for running large numbers of coding agents in parallel with git worktrees. Made by devflowinc.
 - [Worktree Conductor](https://github.com/KanadeK/worktree-conductor): CLI tool managing Git worktrees, task context, and cleanup for human and AI agents. Made by KanadeK. Works with Codex.
 - [wtp](https://github.com/satococoa/wtp): A Git worktree CLI tool with automated setup, branch tracking, and smart navigation. Made by satococoa. Works with any engine.
+- [Zenith](https://github.com/Intelligent-Internet/zenith): Harness that turns Claude Code or Codex into a multi-agent team for long-running tasks. Made by Intelligent Internet. Works with Claude Code, Codex.
 - [Zeroshot](https://github.com/the-open-engine/zeroshot): Runs coding agents as a graph: one agent implements, independent agents review, failures go to repair, and nothing ships until the checks pass. Made by the-open-engine. Works with Claude Code, Codex.
 
 ## Usage and cost
 
+- [abtop](https://github.com/graykode/abtop): Monitors Claude Code and Codex sessions, tokens, context window, rate limits and ports live in the terminal. Made by graykode. Works with Claude Code, Codex.
+- [agentacct](https://github.com/mikehasa/agentacct): Shows what coding agents did and what it cost, broken into steps with tools used, files changed, tests run, time and tokens. Made by mikehasa. Works with Claude Code, Codex, OpenCode.
+- [agenttrace](https://github.com/luoyuctl/agenttrace): Local Rust TUI and CLI that audits coding agent sessions for cost, tokens, latency, failures and health. Made by luoyuctl. Works with Claude Code, Codex, Cursor, Gemini CLI.
+- [Boost](https://github.com/jfrog/boost): Reduces the tokens coding agents spend so more fits in context. Made by JFrog. Works with Claude Code, Codex.
+- [bough](https://github.com/nickelsec/bough): Local Go binary that reads agent session logs and shows the work and cost per day and per prompt. Made by nickelsec. Works with Claude Code, Codex.
 - [cass](https://github.com/Dicklesworthstone/coding_agent_session_search): Unified TUI and CLI to index and search your local coding agent session history across 11+ providers (Codex, Claude, Gemini, Cursor, Aider, etc.). Made by Dicklesworthstone.
+- [cc-lens](https://github.com/Arindam200/cc-lens): Shows a local analytics dashboard for Claude Code usage. Made by Arindam200. Works with Claude Code.
 - [ccLog](https://github.com/annenpolka/cclog): TUI viewer and markdown exporter for Claude Code conversation history files. Made by annenpolka. Works with Claude Code.
+- [cheap-ag](https://github.com/muaaz9329/cheap-ag): Plans with a strong model while a cheap model writes the code, with tests deciding what ships. Made by muaaz9329. Works with Claude Code.
+- [Claude Auto Resume](https://github.com/terryso/claude-auto-resume): Resumes Claude CLI tasks automatically when usage limits lift. Made by terryso. Works with Claude Code.
+- [Claude Code Cache Fix](https://github.com/cnighswonger/claude-code-cache-fix): Fixes a prompt cache problem that raises cost on resumed Claude Code sessions. Made by cnighswonger. Works with Claude Code.
+- [Claude Token Optimizer](https://github.com/nadimtuhin/claude-token-optimizer): Shrinks the tokens Claude Code loads at startup with a small CLAUDE.md and on-demand docs. Made by nadimtuhin. Works with Claude Code.
+- [claude-auto-retry](https://github.com/cheapestinference/claude-auto-retry): Retries Claude Code automatically after rate limits or API overload, waiting for the reset with backoff in tmux. Made by cheapestinference. Works with Claude Code.
 - [claude-code-log](https://github.com/daaain/claude-code-log): A Python CLI tool that converts Claude Code transcript JSONL files into readable HTML / Markdown format. Made by daaain. Works with Claude Code.
 - [claude-code-transcripts](https://github.com/simonw/claude-code-transcripts): Tools for publishing transcripts for Claude Code sessions. Made by simonw. Works with Claude Code.
 - [claude-conversation-extractor](https://github.com/ZeroSumQuant/claude-conversation-extractor): Extract clean conversation logs from Claude Code's internal storage. Made by ZeroSumQuant. Works with Claude Code.
 - [claude-history](https://github.com/raine/claude-history): Fuzzy search Claude Code conversation history. Made by raine. Works with Claude Code.
 - [claude-replay](https://github.com/es617/claude-replay): Convert AI coding agent sessions (Claude Code, Cursor, Codex, Gemini, OpenCode, Kimi Code, Hermes) into self contained, embeddable HTML replays. Made by es617. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI.
+- [claude-usage](https://github.com/phuryn/claude-usage): Local dashboard that shows Claude Code token usage, costs and session history, including plan progress for Pro and Max users. Made by phuryn. Works with Claude Code.
 - [ClaudeCodeUsage](https://github.com/ClaudeCodeUsage/ClaudeCodeUsage): VS Code extension providing local token usage, prompt cache stats, quotas, and cost insight. Made by ClaudeCodeUsage. Works with Claude Code, Codex.
+- [claudetop](https://github.com/liorwn/claudetop): Shows real-time cost, cache efficiency and alerts for Claude Code sessions. Made by liorwn. Works with Claude Code.
+- [clauditor](https://github.com/IyadhKhalfallah/clauditor): Watches Claude Code sessions with hooks and rotates oversized sessions while keeping context, to cut quota use. Made by IyadhKhalfallah. Works with Claude Code.
+- [Clausona](https://github.com/larcane97/clausona): Switches between Claude Code and Codex accounts while keeping the conversation and settings. Made by larcane97. Works with Claude Code, Codex.
+- [clauth](https://github.com/uwuclxdy/clauth): Manages several Claude Code accounts and monitors their usage from a CLI and TUI. Made by uwuclxdy. Works with Claude Code.
+- [CodeBurn](https://github.com/getagentseal/codeburn): Tracks token usage and cost of AI coding tools by model, project and task, locally. Made by AgentSeal. Works with Claude Code, Codex, Cursor, Gemini CLI.
+- [Codex Usage Tracker](https://github.com/douglasmonsky/codex-usage-tracker): Investigates Codex token usage, costs and caching. Made by douglasmonsky. Works with Codex.
+- [CodexMate](https://github.com/SakuraByteCore/codexmate): Finds, browses and exports conversations from Codex, Claude Code and other coding tools. Made by SakuraByteCore. Works with Claude Code, Codex.
+- [contextrot](https://github.com/Priyanshu-byte-coder/contextrot): Analyzes your own local agent sessions to show where the coding agent starts to degrade as context grows. Made by Priyanshu-byte-coder. Works with Claude Code.
 - [Cost X-Ray](https://github.com/tigerless-labs/cost-xray): Analyzes conversation JSONL transcripts to reveal token breakdowns, prompt cache hits, and exact costs. Made by tigerless-labs. Works with Claude Code, Codex.
+- [Cozempic](https://github.com/Ruya-AI/cozempic): Prunes bloated Claude Code sessions and protects agent teams from context loss. Made by Ruya AI. Works with Claude Code.
+- [CTX Fit](https://github.com/stevesolun/ctx): Finds the cheapest AI coding setup that reliably works on your repo and applies it as a reviewable change. Made by stevesolun. Works with Claude Code.
+- [CtxGuard](https://github.com/255308153/CtxGuard): Runs a gateway that compresses agent context and protects prompt cache hits to cut token use. Made by 255308153. Works with Claude Code, Cursor.
 - [Entire CLI](https://github.com/entireio/cli): Entire CLI hooks into your Git workflow to capture AI agent sessions as you work. Made by entireio.
+- [Entroly](https://github.com/juyterman1000/entroly): Budgets and recovers context for coding agents, checks outputs against source and resumes work across agents. Made by juyterman1000. Works with Claude Code, Codex.
 - [Herdr Agent Usage](https://github.com/senna-lang/herdr-agent-usage): Plugin for Herdr multiplexer displaying context consumption and provider rate limits per pane. Made by senna-lang. Works with Claude Code, Codex, OpenCode.
+- [herdr-agent-usage](https://github.com/levi-qiao/herdr-agent-usage): Shows per-credential usage, context and cache for many coding agents in Herdr. Made by levi-qiao. Works with Claude Code, Codex, Antigravity, Cursor, OpenCode, Grok Build.
+- [HiRoute](https://github.com/higress-group/HiRoute): Routes routine coding agent work to cheaper models and keeps the strongest model for hard parts. Made by higress-group. Works with Claude Code, Codex.
+- [LLM Router](https://github.com/ypollak2/llm-router): Routes requests from AI coding tools across models with a free-first fallback chain to cut cost. Made by ypollak2. Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI.
+- [llmtrim](https://github.com/fkiene/llmtrim): Compresses LLM API requests through a local proxy to cut token costs. Made by fkiene. Works with Claude Code.
+- [MCPSpend](https://github.com/andreisirbu91-lab/MCPSpend): Tracks the cost of MCP tool calls per tool, project and customer. Made by andreisirbu91-lab. Works with Claude Code, Cursor.
+- [mcptoon](https://github.com/activeing123/mcptoon): Lets all your agents share one set of skills and MCP servers while compressing tool schemas to save context. Made by activeing123. Works with Claude Code, Codex.
+- [OmniGlyph](https://github.com/diegosouzapw/OmniGlyph): Cuts LLM token costs by rendering bulky context as dense images, via a CLI, proxy or Cloudflare Workers. Made by diegosouzapw. Works with Claude Code.
+- [onWatch](https://github.com/onllm-dev/onWatch): Background daemon and dashboard that tracks AI API quotas across Claude Code, Codex, Copilot and others. Made by onllm-dev. Works with Claude Code, Codex, Antigravity, GitHub Copilot.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry): OpenTelemetry based instrumentation for monitoring LLM and agent execution traces. Made by traceloop.
+- [optimaizr](https://github.com/blendbunjaku/optimaizr): Local CLI that finds wasted tokens in coding agent sessions and API calls. Made by blendbunjaku. Works with Claude Code, Codex, OpenCode.
+- [RelayPlane Proxy](https://github.com/RelayPlane/proxy): Meters what each agent run costs through a local LLM proxy and stops runaway runs. Made by RelayPlane. Works with Claude Code.
+- [sessionly](https://github.com/KIvanow/sessionly): Local ledger of coding agent sessions showing what they did and what they cost. Made by KIvanow. Works with Claude Code, Codex, Cursor, Grok Build.
+- [SigMap](https://github.com/manojmallick/sigmap): Builds a compact code map so coding agents use far fewer tokens, with an MCP server. Made by manojmallick. Works with Claude Code.
+- [SkillReaper](https://github.com/thousandflowers/skillreaper): Finds unused skills, MCP servers and subagents from transcripts and prunes them to cut context. Made by thousandflowers. Works with Claude Code.
+- [snip](https://github.com/edouard-claude/snip): Cuts the tokens agents use by filtering command output through YAML rules. Made by edouard-claude. Works with Claude Code, Cursor, GitHub Copilot, Gemini CLI.
 - [SpecStory](https://github.com/specstoryai/getspecstory): Install our local first extensions for your favorite AI IDE or Terminal Agent. Process your histories into reusable skills with Lore. Made by specstoryai.
 - [Splitrail](https://github.com/Piebald-AI/splitrail): Fast, cross platform, real time token usage tracker and cost monitor for Claude Code / Codex CLI / Antigravity CLI / Qwen Code / Cline / Zoo Code /. Made by Piebald-AI. Works with Claude Code, Codex.
+- [sqz](https://github.com/ojuschugh1/sqz): Compresses tool output before it reaches a coding agent and deduplicates repeats to save tokens. Made by ojuschugh1. Works with Claude Code, Codex, Cursor.
+- [Token Tracker](https://github.com/stormzhang/token-tracker): Tracks Claude Code and Codex token use locally with a status line, a heatmap and cost breakdown by model. Made by stormzhang. Works with Claude Code, Codex.
+- [token-goat](https://github.com/DFKHelper/token-goat): Cuts token use for coding agents with read hints, file interception rules, manifest injection, image shrinking and cache skills. Made by DFKHelper. Works with Claude Code, Codex, GitHub Copilot.
+- [TokenEconomizer](https://github.com/microsoft/TokenEconomizer): Controls the cost of coding agents by learning from past runs which context and calls to cut. Made by Microsoft. Works with Claude Code, Codex.
+- [Tokenfold](https://github.com/snchimata/tokenfold): Compresses schemas and logs reversibly before they reach an LLM, without third-party calls. Made by snchimata. Works with any engine.
+- [TokenTracker](https://github.com/xiufengsun/TokenTracker): Tracks token usage and cost across many AI coding tools locally, with native apps, without reading prompts. Made by xiufengsun. Works with Claude Code, Codex, Antigravity, Cursor, Gemini CLI.
+- [tokf](https://github.com/mpecan/tokf): Compresses command output before it reaches the model context. Made by mpecan. Works with Claude Code.
+- [Tokscale](https://github.com/junhoyeo/tokscale): Tracks token usage across AI coding agents from the terminal. Made by junhoyeo. Works with Claude Code, Codex, Cursor.
 - [toktrack](https://github.com/mag123c/toktrack): Fast token & cost tracker for LLM Token Usage (e.g. Claude Code). Made by mag123c. Works with Claude Code.
+- [unsnooze](https://github.com/saaranshM/unsnooze): Resumes coding agent sessions automatically when 5-hour or weekly usage limits reset, across tmux, Zellij, VS Code and desktop apps. Made by saaranshM. Works with Claude Code, Codex, Antigravity, OpenCode, Grok Build.
+- [Verovo](https://github.com/roy-tong/Verovo): Audits AI spend against the tasks it paid for through a CLI, SDK and MCP server. Made by roy-tong. Works with any engine.
 - [vibe-log](https://github.com/vibe-log/vibe-log-cli): A CLI tool for logging and analyzing Claude Code and Cursor ai driven coding session. Made by vibe-log. Works with Claude Code, Cursor.
+- [vibe-usage](https://github.com/vibe-cafe/vibe-usage): CLI that reports token usage for coding agents. Made by vibe-cafe. Works with Claude Code, Codex.
 
 ## Time and utilities
 
+- [add-mcp](https://github.com/neon-solutions/add-mcp): Adds an MCP server to the config of your coding agents with one command. Made by Neon. Works with any engine.
+- [Agent Notifications](https://github.com/777genius/agent-notifications): Sends desktop alerts, sounds and webhooks when coding agents need attention. Made by 777genius. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI.
+- [Agent Skills Nix](https://github.com/Kyure-A/agent-skills-nix): Manages agent skills declaratively with Nix. Made by Kyure-A. Works with Claude Code.
+- [Agentfiles](https://github.com/Railly/agentfiles): Lets you browse, create and edit agent files for Claude Code, Cursor, Codex and other tools from Obsidian. Made by Railly. Works with Claude Code, Codex, Cursor.
+- [agf](https://github.com/subinium/agf): Finds, searches and resumes local coding agent sessions across many agents. Made by subinium. Works with Claude Code, Codex, Antigravity, Cursor, Gemini CLI, Grok Build.
+- [aisw](https://github.com/burakdede/aisw): Switches between named Claude Code, Codex CLI and Antigravity CLI account profiles in one command. Made by burakdede. Works with Claude Code, Codex, Antigravity.
+- [Big Arrow on the Screen](https://github.com/franzenzenhofer/big-arrow-on-the-screen): Lets an agent draw arrows, boxes and text on a Mac screen that vanish by themselves. Made by franzenzenhofer. Works with Claude Code, Codex.
+- [Bridle](https://github.com/neiii/bridle): TUI and CLI for managing configs across agent harnesses such as Claude Code, OpenCode, Goose and Copilot CLI. Made by neiii. Works with Claude Code, GitHub Copilot, OpenCode.
+- [capa](https://github.com/infragate/capa): Wires skills, tools, rules, subagents, MCP servers and plugins into many coding agents from one capabilities.yaml file. Made by infragate. Works with Claude Code, Codex, Cursor, GitHub Copilot.
+- [cc-clip](https://github.com/ShunmeiCho/cc-clip): Bridges the clipboard so you can paste images into Claude Code or Codex CLI running on a remote machine over SSH. Made by ShunmeiCho. Works with Claude Code, Codex.
 - [ccbot](https://github.com/six-ddc/ccbot): Telegram tmux bridge for Claude Code: 1 topic = 1 window = 1 session. Made by six-ddc. Works with Claude Code.
 - [Claude Code in Slack](https://code.claude.com/docs/en/slack): Delegate coding tasks from Slack. The docs call this an earlier version, limited to Pro and Max accounts in workspaces not connected to Claude Tag. Made by Anthropic. Works with Claude Code.
+- [Claude Code Now](https://github.com/orange2ai/claude-code-now): Launches Claude Code from the Dock or any folder. Made by orange2ai. Works with Claude Code.
+- [claude-cmd](https://github.com/kiliczsh/claude-cmd): Manages Claude Code custom commands. Made by kiliczsh. Works with Claude Code.
 - [Claude-Code-Remote](https://github.com/JessyTsui/Claude-Code-Remote): Control Claude Code remotely via emaildiscordtelegram. Made by JessyTsui. Works with Claude Code.
+- [claude-code-spinner](https://github.com/i1kazantsev/claude-code-spinner): Replaces Claude Code spinner phrases with custom ones. Made by i1kazantsev. Works with Claude Code.
+- [claude-multiprofile](https://github.com/jmdarre-v/claude-multiprofile): Runs multiple Claude accounts side by side. Made by jmdarre-v. Works with Claude Code.
 - [claude-threads](https://github.com/anneschuth/claude-threads): Think of it as screen sharing for AI pair programming, but everyone can type. Made by anneschuth. Works with Claude Code.
+- [Claudebin](https://github.com/wunderlabs-dev/claudebin.com): Publishes and shares Claude coding sessions. Made by wunderlabs-dev. Works with Claude Code.
+- [claudette](https://github.com/oshinop/claudette): Runs Claude Code on a remote machine over SSH while its tools act on your local files. Made by oshinop. Works with Claude Code.
+- [Codex Rehome](https://github.com/CalebYcj/codex-rehome): Moves Codex Desktop data between Windows and macOS machines offline. Made by CalebYcj. Works with Codex.
+- [CrossPaste](https://github.com/CrossPaste/crosspaste-desktop): Syncs your clipboard across devices with end-to-end encryption, with a CLI and MCP server. Made by CrossPaste.
+- [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import): Imports conversation history from many coding agents into DeepSeek Harness as resumable sessions. Made by Nwflower. Works with any engine.
+- [heard](https://github.com/heardlabs/heard): Reads a coding agent's progress aloud as spoken notifications on macOS, using a local voice or a cloud voice provider. Made by heardlabs. Works with Claude Code, Codex.
+- [herdr-auto-title](https://github.com/kryptamine/herdr-auto-title): Names Herdr terminal tabs and panes from the Git branch, running process and active coding agent session, without calling an LLM. Made by kryptamine. Works with Claude Code, Codex, Antigravity, Grok Build.
 - [hyperfine](https://github.com/sharkdp/hyperfine): Hyperfine is a command line tool agents lean on. The research files it under shell helpers: benchmark commands. Made by sharkdp. Works with any engine.
+- [install-mcp](https://github.com/supermemoryai/install-mcp): Installs MCP servers into any client with auth. Made by Supermemory. Works with any engine.
+- [MCP Manager](https://github.com/amxv/mcp-manager): Manages MCP servers in the Claude app through a web UI. Made by amxv. Works with Claude Code.
+- [MCP Proxy](https://github.com/punkpeye/mcp-proxy): Exposes stdio MCP servers over streamable HTTP and SSE. Made by punkpeye.
+- [mcp-servers-nix](https://github.com/natsukium/mcp-servers-nix): Packages and configures MCP servers declaratively with Nix. Made by natsukium.
+- [mcp2cli](https://github.com/knowsuchagency/mcp2cli): Turns any MCP, OpenAPI or GraphQL server into a CLI at runtime. Made by knowsuchagency. Works with any engine.
+- [mercadona-cli](https://github.com/ivorpad/mercadona-cli): Lets an agent search Mercadona products, read prices and build a cart from the terminal. Made by ivorpad. Works with Claude Code.
 - [ngrok](https://ngrok.com/): Exposes local ports to public URLs, enabling remote agents to receive webhooks and MCP notifications. Made by ngrok.
+- [nopus](https://github.com/Vistyy/nopus): Runs deterministic prose checks on coding agent replies to keep them clear and readable. Made by Vistyy. Works with Claude Code, Codex.
 - [Nushell](https://github.com/nushell/nushell): Nushell is a command line tool agents lean on. The research files it under shell helpers: structured shell. Made by nushell. Works with any engine.
+- [Purrge](https://github.com/RabbittuX/purrge): Has an agent judge what can be cleaned from a Mac disk and deletes only what you approve. Made by RabbittuX. Works with Claude Code, Codex.
+- [QRDX](https://github.com/qrdxinc/qrdx): Lets an agent make static and dynamic QR codes with scan analytics. Made by qrdxinc. Works with Claude Code.
+- [session-migrate](https://github.com/xhluca/session-migrate): Moves coding agent sessions between many harnesses. Made by xhluca. Works with Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, OpenCode.
+- [skills-janitor](https://github.com/khendzel/skills-janitor): Reviews Claude Code skills, subagents and MCP servers for token cost and prompt injection and removes unwanted ones. Made by khendzel. Works with Claude Code, Codex.
 - [Superset Claude Telegram](https://github.com/vladzima/superset-claude-telegram): Starts Telegram connected Claude Code sessions in Superset worktrees and relays output. Made by vladzima. Works with Claude Code.
 - [Tailscale](https://tailscale.com): Reach a home or office machine running agents from anywhere. Made by Tailscale. Works with any engine.
+- [tiny-engineer](https://github.com/jamro/tiny-engineer): ESP32 desktop robot that acts out what a coding assistant is doing, such as reading, thinking and finishing work. Made by jamro. Works with Claude Code, Antigravity, Cursor.
 - [tldr](https://github.com/tldr-pages/tldr): Short command help agents can read. Made by tldr-pages. Works with any engine.
+- [Toolport](https://github.com/btsouth/toolport): Checks coding agent configs for plaintext secrets, drift, skills and token use, with a local MCP gateway. Made by btsouth. Works with Claude Code.
 - [Tunnelmole](https://github.com/robbie-cahill/tunnelmole-client): Free, open source HTTP tunneling client creating public URLs for local services and agent dashboards. Made by robbie-cahill.
+- [txcript](https://github.com/skillsynchq/txcript): Converts AI chat sessions between harnesses such as Claude Code, Codex, OpenCode and Cursor. Made by skillsynchq. Works with Claude Code, Codex, Cursor, OpenCode.
+- [Walle](https://github.com/sidharthrajaram/walle): Cleans up files and processes left behind by Claude Code and Codex, as a utility, skill and menu bar app. Made by sidharthrajaram. Works with Claude Code, Codex.
 - [watchexec](https://github.com/watchexec/watchexec): Watchexec is a command line tool agents lean on. The research files it under shell helpers: rerun on file change. Made by watchexec. Works with any engine.
 
 ## Other

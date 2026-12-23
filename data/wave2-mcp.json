@@ -16018,6 +16018,70 @@
     ]
    },
    "also": []
+  },
+  {
+   "id": "martllm-mcp",
+   "name": "MartLLM MCP server",
+   "kind": "mcp-server",
+   "purposes": [
+    "media",
+    "ai",
+    "usage"
+   ],
+   "maker": "MartLLM",
+   "tier": "vendor",
+   "source": "https://github.com/AL-Global-Org/martllm",
+   "what": "MartLLM's own hosted server over an open model market. It lists models with the live price, quotes one request as a hard maximum cost, and runs chat, image, video, music and speech only inside that cap, so an unattended agent cannot overspend. Prepaid, no free tier.",
+   "wave": 2,
+   "worksWith": [
+    "claude",
+    "codex",
+    "cursor",
+    "gemini",
+    "opencode",
+    "copilot",
+    "antigravity",
+    "grok",
+    "any"
+   ],
+   "licence": "MIT",
+   "signIn": {
+    "kind": "key",
+    "secretNames": [
+     "MARTLLM_API_KEY"
+    ]
+   },
+   "can": {
+    "reads": true,
+    "writes": true,
+    "sends": false,
+    "spends": true,
+    "deletes": false
+   },
+   "ships": "hosted-server",
+   "health": {
+    "archived": false,
+    "lastRelease": null,
+    "lastReleaseAt": null,
+    "lastPushAt": "2026-12-22T00:00:00Z"
+   },
+   "pinned": null,
+   "checkedAt": "2026-12-23",
+   "riskNote": "The key can spend the prepaid balance, and nothing in the protocol forces a confirmation, so quote first and check the maximum before running. A keyless endpoint at /mcp/public lists the same tools read-only.",
+   "install": {
+    "door": "none",
+    "manual": [
+     "Create an API key at https://martllm.com (account, then API keys) and keep it out of chat.",
+     "Claude Code: claude mcp add --transport http martllm https://api.martllm.com/mcp --header \"Authorization: Bearer <your key>\"",
+     "Codex: codex mcp add martllm --url https://api.martllm.com/mcp, then set the Authorization header to your key.",
+     "Interactive clients can use OAuth 2.1 on the same address instead of a key.",
+     "Claude app: Settings, then Connectors, add a custom connector with https://api.martllm.com/mcp."
+    ]
+   },
+   "also": [
+    "https://api.martllm.com/mcp",
+    "https://martllm.com/docs/mcp"
+   ]
   }
  ]
 }

@@ -1,77 +1,284 @@
 # MCP servers: listed, not reviewed by us
 
-701 items, found in public directories and listed as written there. Nobody here has opened these; read the source before you install one. The reviewed ones are in the [README](../README.md).
+2051 items, found in public directories and listed as written there. Nobody here has opened these; read the source before you install one. The reviewed ones are in the [README](../README.md).
 
 ## Source control and CI
 
+- [Azure DevOps MCP Server](https://github.com/Tiberriver256/mcp-server-azure-devops): Lets an agent work with Azure DevOps repos, work items, pipelines and pull requests. Made by Tiberriver256. Works with all engines.
+- [Bitbucket MCP](https://github.com/MatanYemini/bitbucket-mcp): Lets an agent work with Bitbucket Cloud and Server repos and pull requests. Made by MatanYemini. Works with all engines.
 - [git-mcp-server](https://github.com/cyanheads/git-mcp-server): Clone, commit, diff, branch, merge, rebase, cherry pick, stash, tag, and manage worktrees in local git repos via MCP. Made by cyanheads. Works with all engines.
+- [Gitee MCP](https://github.com/oschina/mcp-gitee): Lets an agent work with Gitee repositories, issues and pull requests. Made by OSCHINA (Gitee). Works with all engines.
 - [gitkraken/gk-cli](https://github.com/gitkraken/gk-cli): GitKraken CLI Releases and Documentation. Made by gitkraken. Works with all engines.
+- [GitLab MCP Server (jmrplens)](https://github.com/jmrplens/gitlab-mcp-server): Gives an agent access to hundreds of GitLab actions with a read-only safe mode. Made by jmrplens. Works with all engines.
+- [GitLab MR MCP](https://github.com/kopfrechner/gitlab-mr-mcp): Lets an agent read GitLab merge requests and issues and post comments. Made by kopfrechner. Works with all engines.
 - [jenkinsci/mcp-server-plugin](https://github.com/jenkinsci/mcp-server-plugin): An MCP server from jenkinsci. The research lists it under source control, code review and CI/CD. Made by jenkinsci. Works with all engines.
+- [MCP Git Ingest](https://github.com/adhikasp/mcp-git-ingest): Lets an agent read a GitHub repository's structure and key files. Made by adhikasp. Works with all engines.
 - [mcp-server-atlassian-bitbucket](https://github.com/aashari/mcp-server-atlassian-bitbucket): Node.js/TypeScript MCP server for Atlassian Bitbucket. Made by aashari. Works with all engines.
+
+## Code review
+
+- [Quality Clouds MCP server](https://mcp.qualityclouds.com/mcp): Scans code for issues and applies automatic fixes through Quality Clouds. Made by Quality Clouds. Works with all engines.
+
+## Testing and QA
+
+- [A11y MCP](https://github.com/ronantakizawa/a11ymcp): Lets an agent test web pages for accessibility issues. Made by ronantakizawa. Works with all engines.
+- [Bugasura MCP server](https://bugasura.io): Manage Bugasura issues, test cases, sprints, test runs, requirements and knowledge base. Made by Bugasura. Works with all engines.
+- [BugHerd MCP server](https://bugherd.com/feature/mcp): Work with BugHerd website bug reports and feedback, signing in with OAuth. Made by BugHerd. Works with all engines.
+- [Flutter Skill](https://github.com/ai-dashboad/flutter-skill): Lets an agent run end-to-end tests on Flutter and other apps. Made by ai-dashboad. Works with all engines.
+- [mabl MCP server](https://github.com/mablhq/mabl-mcp-server#readme): Run tests, analyze failures and query results across mabl test automation workspaces. Made by mabl. Works with all engines.
+- [Momentic MCP server](https://momentic.ai/mo): Bug bash apps and pull requests, review findings, and list Momentic test runs and quarantines. Made by Momentic. Works with all engines.
+- [Mozark MCP server](https://mcp.mozark.ai): Test apps with device access, test automation and QA insights. Made by Mozark. Works with all engines.
+- [Traffic Parrot MCP server](https://trafficparrot.com/ai/agent-trial.html): Read Traffic Parrot API and messaging simulation docs, request or withdraw a trial and send feedback. Made by Traffic Parrot. Works with all engines.
+- [Trunk MCP server](https://mcp.trunk.io/mcp): Detect flaky tests, analyse root causes and get fix suggestions with Trunk. Made by Trunk. Works with all engines.
+- [Vibetest](https://github.com/browser-use/vibetest-use): Runs automated QA on a website with Browser Use agents and reports issues back to the coding agent. Made by Browser Use. Works with all engines.
+- [Ybug MCP server](https://ybug.io/features/mcp-server): Read, filter and triage Ybug website feedback and bug reports. Made by Ybug. Works with all engines.
 
 ## Developer tools
 
+- [Agent LSP](https://github.com/blackwell-systems/agent-lsp): Orchestrates language servers into agent workflows. Made by blackwell-systems. Works with all engines.
+- [AgentDock](https://github.com/uvwt/agentdock): Lets an agent operate local machines, servers and containers through a secure MCP runtime. Made by uvwt. Works with all engines.
+- [AgentMako](https://github.com/drhalto/agentmako): Gives coding agents structured code and schema facts and diagnostics from a local store. Made by drhalto. Works with all engines.
+- [AiDex](https://github.com/CSCSoftware/AiDex): Keeps a persistent code index so an agent can find code with less context. Made by CSCSoftware. Works with all engines.
+- [Alibaba Cloud DevOps MCP](https://github.com/aliyun/alibabacloud-devops-mcp-server): Lets an agent work with Alibaba Cloud Yunxiao DevOps: code repos, pipelines, work items and test cases. Made by Alibaba Cloud. Works with all engines.
+- [Arch MCP](https://github.com/nihalxkumar/arch-mcp): Lets an agent search Arch Linux packages, the AUR and the Arch wiki. Made by nihalxkumar. Works with all engines.
 - [AST-Grep MCP Server](https://github.com/dgageot/mcp-ast-grep): Precise syntax aware code structural search and ast based code rewrites. Made by dgageot. Works with all engines.
+- [Beckett Godot MCP](https://github.com/beckettlab/beckett-godot-mcp): Lets an agent inspect, write, run and see your Godot game from inside the editor. Made by beckettlab. Works with all engines.
+- [BGTS Context Engine](https://github.com/bgts-ai-org/bgts-context-engine): Gives coding agents a deterministic code graph built on PostgreSQL for code search and context. Made by bgts-ai-org. Works with all engines.
+- [Bifrost MCP](https://github.com/biegehydra/BifrostMCP): Exposes VS Code semantic tools such as find usages and rename to agents. Made by biegehydra. Works with all engines.
 - [boost](https://github.com/laravel/boost): Laravel focused MCP server for augmenting your AI powered local development experience. Made by laravel. Works with all engines.
 - [cap-js/mcp-server](https://github.com/cap-js/mcp-server): MCP server for AI assisted development of CAP applications. Made by cap-js. Works with all engines.
 - [cased/kit](https://github.com/cased/kit): The toolkit for AI devtools context engineering. Made by cased. Works with all engines.
+- [cclsp](https://github.com/ktnyt/cclsp): Gives Claude Code language server features such as go-to-definition and references without an IDE. Made by ktnyt. Works with all engines.
+- [Charles MCP](https://github.com/heizaheiza/Charles-mcp): Lets an agent capture and analyze HTTP traffic through Charles Proxy. Made by heizaheiza. Works with all engines.
+- [Cicada](https://github.com/wende/cicada): Indexes code so agents can search it by structure. Made by wende. Works with all engines.
+- [Claude Debugs For You](https://github.com/jasonjmcghee/claude-debugs-for-you): Lets an agent drive the VS Code debugger through MCP to set breakpoints, step through code and inspect variables in any language. Made by jasonjmcghee. Works with all engines.
 - [claude-context](https://github.com/zilliztech/claude-context): Code search MCP for Claude Code. Make entire codebase the context for any coding agent. Made by zilliztech. Works with all engines.
+- [Clojure MCP](https://github.com/bhauman/clojure-mcp): Lets an agent work in a Clojure project through the REPL with structure-aware editing tools. Made by bhauman. Works with all engines.
+- [Cocos Creator MCP](https://github.com/HappyLifeOk/cc-3-8-x-mcp): Lets an agent control Cocos Creator 3.8 scenes, assets, previews and builds. Made by HappyLifeOk. Works with all engines.
+- [Cocos Creator MCP Bridge](https://github.com/firekula/mcp-bridge): Lets an agent operate the Cocos Creator 2.4 editor: scene nodes, components, prefabs, assets and builds. Made by firekula. Works with all engines.
+- [Cocos MCP Server](https://github.com/DaxianLee/cocos-mcp-server): Lets an agent operate Cocos Creator 3.8 projects. Made by DaxianLee. Works with all engines.
+- [Code Index MCP](https://github.com/Regsorm/code-index-mcp): Lets agents search code through a SQLite index, including 1C:Enterprise configurations. Made by Regsorm. Works with all engines.
+- [Code Runner MCP Server](https://github.com/formulahendry/mcp-server-code-runner): Lets an agent run code snippets in many languages and see the output. Made by formulahendry. Works with all engines.
+- [Code to Tree](https://github.com/micl2e2/code-to-tree): Turns source code in many languages into an AST for an agent. Made by micl2e2. Works with all engines.
 - [code-graph-rag](https://github.com/vitali87/code-graph-rag): The RAG for your monorepo. Query, understand, and edit multi language codebases with the power of AI. Made by vitali87. Works with all engines.
+- [Codebase Context](https://github.com/PatrickSys/codebase-context): Gives an agent semantic code search, team conventions and memory for your codebase. Made by PatrickSys. Works with all engines.
+- [codedb](https://github.com/justrach/codedb): Gives agents fast code outline, symbol search, read, edit and dependency tools, including for remote GitHub repos. Made by justrach. Works with all engines.
 - [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext): An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants. Made by CodeGraphContext. Works with all engines.
 - [codemcp](https://github.com/ezyang/codemcp): Coding assistant MCP for Claude Desktop. Made by ezyang. Works with all engines.
+- [CODESYS MCP Toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit): Lets Claude read, write, compile and simulate Structured Text in CODESYS projects. Made by johannesPettersson80. Works with all engines.
+- [codexpro](https://github.com/rebel0789/codexpro): Exposes a local repo over MCP so ChatGPT Developer Mode can read, edit and run code there like a coding agent. Made by rebel0789. Works with all engines.
+- [Coding Tools MCP](https://github.com/xyTom/coding-tools-mcp): Gives any agent file, search, edit and shell tools for coding through MCP. Made by xyTom. Works with all engines.
+- [Context+](https://github.com/forloopcodes/contextplus): Gives an agent semantic code search and structure over large codebases using RAG, Tree-sitter parsing and clustering. Made by forloopcodes. Works with all engines.
+- [ContextStream](https://github.com/contextstream/mcp-server): Gives agents semantic code search, dependency graphs and team decisions. Made by contextstream. Works with all engines.
+- [DebugMCP](https://github.com/microsoft/DebugMCP): Gives a VS Code agent a real debugger with breakpoints, stepping and inspection. Made by Microsoft. Works with all engines.
+- [devspace](https://github.com/Waishnav/devspace): MCP server that gives chat assistants a minimal coding agent harness to work on code. Made by Waishnav. Works with all engines.
+- [Drift](https://github.com/dadbodgeoff/drift): Detects patterns and conventions in a codebase and remembers decisions across sessions, through an MCP server and offline CLI. Made by dadbodgeoff. Works with all engines.
+- [e18e MCP server](https://mcp.e18e.dev/mcp): The e18e project's server, which checks npm dependencies so an agent avoids installing bloated packages and picks lighter alternatives. Made by e18e. Works with all engines.
+- [EDT MCP](https://github.com/DitriXNew/EDT-MCP): Lets an agent work with 1C:EDT projects. Made by DitriXNew. Works with all engines.
+- [Embedded Debugger MCP](https://github.com/Adancurusul/embedded-debugger-mcp): Lets an agent debug embedded boards through probe-rs or OpenOCD and diagnose crashes. Made by Adancurusul. Works with all engines.
+- [ESP MCP](https://github.com/horw/esp-mcp): Lets an agent run ESP32 and ESP-IDF commands. Made by horw. Works with all engines.
 - [Everything](https://github.com/modelcontextprotocol/servers/tree/main/src/everything): Test server that exercises prompts, resources and tools. Made by Model Context Protocol project. Works with any engine.
+- [ezeep MCP server](https://mcp.ezeep.com/mcp): Add ezeep cloud printing to apps while building them with an AI assistant. Made by ezeep. Works with all engines.
+- [Fennara Godot AI](https://github.com/fennaraOfficial/fennara-godot-ai): Lets an agent work inside the Godot game engine through MCP, with a built-in chat window. Made by fennaraOfficial. Works with all engines.
+- [FileScopeMCP](https://github.com/admica/FileScopeMCP): Ranks a codebase's files by dependency importance and draws diagrams so an agent knows where to look. Made by admica. Works with all engines.
+- [Foundry MCP Server](https://github.com/PraneshASP/foundry-mcp-server): Gives Solidity developers Foundry tools through MCP. Made by PraneshASP. Works with all engines.
+- [Funplay Cocos MCP](https://github.com/FunplayAI/funplay-cocos-mcp): Lets an agent work in the Cocos Creator editor, run JavaScript, take screenshots and check assets. Made by FunplayAI. Works with all engines.
+- [Funplay Unity MCP](https://github.com/FunplayAI/funplay-unity-mcp): Lets an agent work in the Unity Editor, run code, simulate input, take screenshots and control play mode. Made by FunplayAI. Works with all engines.
 - [generator](https://github.com/context-hub/generator): CTX: a tool that solves the context management gap when working with LLMs like ChatGPT or Claude. Made by context-hub. Works with all engines.
 - [GitNexus](https://github.com/abhigyanpatwari/GitNexus): GitNexus: The Zero Server Code Intelligence. Made by abhigyanpatwari. Works with all engines.
+- [Glade MCP](https://github.com/Glade-tool/glade-mcp): Connects agents to the Unity or Godot editor with many granular tools and game design document support. Made by Glade-tool. Works with all engines.
+- [Godot AI](https://github.com/hi-godot/godot-ai): Gives agents MCP tools for the Godot game engine. Made by hi-godot. Works with all engines.
+- [Godot MCP](https://github.com/DaxianLee/godot-mcp): Lets an agent perform common Godot engine operations. Made by DaxianLee. Works with all engines.
+- [Godot MCP](https://github.com/satelliteoflove/godot-mcp): Lets an agent edit Godot scenes, inject input and playtest games. Made by satelliteoflove. Works with all engines.
+- [Godot MCP](https://github.com/tomyud1/godot-mcp): Lets an agent inspect and edit Godot game projects through an editor plugin. Made by tomyud1. Works with all engines.
+- [Godot MCP](https://github.com/tugcantopaloglu/godot-mcp): Gives an agent control of the Godot 4 engine for GDScript and C\# game development. Made by tugcantopaloglu. Works with all engines.
+- [Godot MCP (IvanMurzak)](https://github.com/IvanMurzak/Godot-MCP): Gives agents tools for the Godot editor in C\#. Made by IvanMurzak. Works with all engines.
+- [Godot MCP Native](https://github.com/yurineko73/Godot-MCP-Native): Lets an agent operate the Godot engine through a native MCP plugin. Made by yurineko73. Works with all engines.
+- [Godot MCP Pro](https://github.com/youichi-uda/godot-mcp-pro): Gives an agent many tools for Godot 4 development: scenes, animation, physics, shaders, input simulation and testing. Made by youichi-uda. Works with all engines.
+- [Godot MCP Runtime](https://github.com/Erodenn/godot-mcp-runtime): Lets an agent run and drive the Godot 4 game engine. Made by Erodenn. Works with all engines.
 - [godot-mcp](https://github.com/Coding-Solo/godot-mcp): MCP server for interfacing with Godot game engine. Made by Coding-Solo. Works with all engines.
+- [GoPeak](https://github.com/HaD0Yun/Doyunha-Gopeak): Lets an agent manage Godot scenes, scripts and debugging. Made by HaD0Yun. Works with all engines.
+- [GrapeRoot](https://github.com/kunal12203/GrapeRoot): Builds a code graph that gives coding agents compounding context. Made by kunal12203. Works with all engines.
+- [HT MCP](https://github.com/memextech/ht-mcp): Gives an agent a headless terminal it can read and type into. Made by memextech. Works with all engines.
+- [Isaac Sim MCP](https://github.com/omni-mcp/isaac-sim-mcp): Lets an agent control NVIDIA Isaac Sim simulations. Made by omni-mcp. Works with all engines.
+- [JavaLens MCP](https://github.com/pzalutski-pixel/javalens-mcp): Gives agents semantic Java navigation, refactoring and metrics via Eclipse JDT. Made by pzalutski-pixel. Works with all engines.
+- [JetBrains Debugger MCP](https://github.com/hechtcarmel/jetbrains-debugger-mcp-plugin): Lets an agent use the JetBrains IDE debugger to set breakpoints, step and inspect state. Made by hechtcarmel. Works with all engines.
+- [JetBrains Index MCP Plugin](https://github.com/hechtcarmel/jetbrains-index-mcp-plugin): Lets coding agents use IntelliJ's code index. Made by hechtcarmel. Works with all engines.
+- [JetBrains MCP](https://github.com/JetBrains/mcp-jetbrains): Lets an agent work with JetBrains IDEs such as IntelliJ, PyCharm, WebStorm and Android Studio. Made by JetBrains. Works with all engines.
+- [JVM MCP Server](https://github.com/xzq-xu/jvm-mcp-server): Lets an agent inspect and diagnose running Java processes. Made by xzq-xu. Works with all engines.
+- [LabVIEW MCP](https://github.com/Zuehlke/labview-mcp): Lets an agent read and edit LabVIEW code and projects. Made by Zuhlke. Works with all engines.
 - [lsp-mcp](https://github.com/Tritlo/lsp-mcp): An MCP server that lets you interact with LSP servers. Made by Tritlo. Works with all engines.
+- [MCP Codebase Index](https://github.com/MikeRecognex/mcp-codebase-index): Lets an agent query functions, classes, imports and change impact in a codebase. Made by MikeRecognex. Works with all engines.
+- [MCP Debugger](https://github.com/debugmcp/mcp-debugger): Lets an agent debug running programs in several languages. Made by debugmcp. Works with all engines.
+- [MCP DevTools](https://github.com/sammcj/mcp-devtools): Gives coding agents a set of common developer tools. Made by sammcj. Works with all engines.
+- [MCP GDB](https://github.com/signal-slot/mcp-gdb): Lets an agent debug programs with GDB. Made by signal-slot. Works with all engines.
+- [MCP Jenkins](https://github.com/lanbaoshen/mcp-jenkins): Lets an agent work with Jenkins jobs and builds. Made by lanbaoshen. Works with all engines.
+- [MCP Packet Tracer](https://github.com/Mats2208/MCP-Packet-Tracer): Lets an agent generate, validate and deploy Cisco Packet Tracer network topologies from a plain description. Made by Mats2208. Works with all engines.
+- [MCP Server for Visual Studio](https://github.com/LadislavSopko/mcp-ai-server-visual-studio): Gives an agent Roslyn-powered code tools inside Visual Studio. Made by LadislavSopko. Works with all engines.
+- [MCP Server Tauri](https://github.com/hypothesi/mcp-server-tauri): Lets an agent build, inspect and drive Tauri v2 apps during development. Made by Hypothesi. Works with all engines.
+- [MCP Unity](https://github.com/CoderGamester/mcp-unity): Connects an agent to the Unity Editor so it can inspect and change scenes, objects and scripts. Made by CoderGamester. Works with all engines.
 - [mcp-language-server](https://github.com/isaacphi/mcp-language-server): mcp-language-server gives MCP enabled clients access semantic tools like get definition, references, rename. Made by isaacphi. Works with all engines.
+- [MCP-NixOS](https://github.com/utensils/mcp-nixos): Lets an agent look up NixOS packages, options and Home Manager settings. Made by utensils. Works with all engines.
+- [mcp-shell](https://github.com/sonirico/mcp-shell): Lets an agent run shell commands with audit logging and access control. Made by sonirico. Works with all engines.
+- [MCPX](https://github.com/opentokenz/mcpx): MCP gateway that lets clients understand a project, view diffs, edit code and run tasks. Made by opentokenz. Works with all engines.
 - [minecraft-mcp-server](https://github.com/yuniko-software/minecraft-mcp-server): A Minecraft MCP Server powered by Mineflayer API. Made by yuniko-software. Works with all engines.
+- [Monolith](https://github.com/tumourlove/monolith): Gives agents read and write access to Unreal Engine Blueprints, materials and animation. Made by tumourlove. Works with all engines.
+- [Narsil MCP](https://github.com/postrv/narsil-mcp): Gives agents code intelligence tools such as call graphs, symbol search and security scanning across many languages. Made by postrv. Works with all engines.
+- [Neovim MCP (linw1995)](https://github.com/linw1995/nvim-mcp): Lets an agent work with running Neovim instances. Made by linw1995. Works with all engines.
+- [Neovim MCP (paulburgess1357)](https://github.com/paulburgess1357/nvim-mcp): Connects an agent to your running Neovim over RPC. Made by paulburgess1357. Works with all engines.
 - [nia](https://github.com/nozomio-labs/nia): Nia is a context augmentation layer for agents, primarily designed for coding agents. Made by nozomio-labs. Works with all engines.
 - [open-ux-tools](https://github.com/SAP/open-ux-tools): Enable community collaboration to jointly promote and facilitate tooling capabilities. Made by SAP. Works with all engines.
+- [PAIML MCP Agent Toolkit](https://github.com/paiml/paiml-mcp-agent-toolkit): Gives coding agents analysis tools to make code work more deterministic. Made by paiml. Works with all engines.
+- [PiloTY](https://github.com/yiwenlu66/PiloTY): Lets an agent control interactive terminals. Made by yiwenlu66. Works with all engines.
 - [Probe](https://github.com/probelabs/probe): AI friendly semantic code search engine for large codebases. Made by probelabs. Works with all engines.
+- [RenderDoc MCP](https://github.com/halby24/RenderDocMCP): Lets an agent inspect RenderDoc graphics captures for GPU debugging. Made by halby24. Works with all engines.
+- [RenderDoc MCP](https://github.com/JiaboLi-GitHub/renderdoc-mcp): Lets an agent analyze RenderDoc GPU frame captures to debug graphics pipelines. Made by JiaboLi-GitHub. Works with all engines.
+- [RenderDoc MCP](https://github.com/Linkingooo/renderdoc-mcp): Lets an agent analyse RenderDoc GPU frame captures. Made by Linkingooo. Works with all engines.
+- [Reqable MCP](https://github.com/ElonJask/reqable-mcp): Lets an agent read HTTP traffic captured locally by Reqable. Made by ElonJask. Works with all engines.
+- [Roblox Studio MCP](https://github.com/Chrrxs/robloxstudio-mcp): Lets an agent debug Roblox Studio games, control playtests and take screenshots. Made by Chrrxs. Works with all engines.
+- [Roslyn CodeLens MCP](https://github.com/MarcelRoozekrans/roslyn-codelens-mcp): Gives agents semantic navigation, call graphs and diagnostics for .NET and C\# code. Made by MarcelRoozekrans. Works with all engines.
 - [sap-mdk-server](https://github.com/SAP/mdk-mcp-server): Model Context Protocol (MCP) server for AI assisted development ("vibe coding") of MDK applications. Made by SAP. Works with all engines.
+- [SDL-MCP](https://github.com/GlitterKill/sdl-mcp): Gives coding agents symbol-graph code intelligence with a context budget so they fetch only the code they need. Made by GlitterKill. Works with all engines.
+- [Serial MCP Server](https://github.com/Adancurusul/serial-mcp-server): Lets an agent talk to serial and UART devices and run timed macro workflows. Made by Adancurusul. Works with all engines.
+- [SharpLens MCP](https://github.com/pzalutski-pixel/sharplens-mcp): Gives agents Roslyn-powered C\# analysis and refactoring. Made by pzalutski-pixel. Works with all engines.
+- [SharpTools MCP](https://github.com/kooshi/SharpToolsMCP): Lets an agent analyse and change C\# solutions with Roslyn-backed tools. Made by kooshi. Works with all engines.
 - [sourcebot](https://github.com/sourcebot-dev/sourcebot): Sourcebot is a self hosted tool that helps humans and agents understand your codebase. Made by sourcebot-dev. Works with all engines.
 - [Sourcegraph](https://sourcegraph.com/docs/api/mcp#sourcegraph-mcp-server): Give Claude full enterprise scale codebase context. Made by Sourcegraph. Works with all engines.
+- [Srclight](https://github.com/srclight/srclight): Indexes code for agents with hybrid search, call graphs, git blame and hotspots across repos. Made by srclight. Works with all engines.
+- [SSH MCP Server](https://github.com/classfang/ssh-mcp-server): Lets an agent run commands on remote servers over SSH. Made by classfang. Works with all engines.
 - [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools): The official svelte MCP for all your agentic needs. Made by sveltejs. Works with all engines.
+- [Tenderly MCP server](https://mcp.tenderly.co/mcp): Simulate, debug and test blockchain transactions on 100+ networks with Tenderly. Made by Tenderly. Works with all engines.
+- [Termius MCP](https://github.com/dk23lhl/termius-mcp): Lets an agent read Termius terminals, run commands and track SFTP uploads on macOS. Made by dk23lhl. Works with all engines.
+- [TIA Portal MCP](https://github.com/Czarnak/tia-portal-mcp): Connects agents to Siemens TIA Portal V21. Made by Czarnak. Works with all engines.
+- [TIA Portal MCP](https://github.com/heilingbrunner/tiaportal-mcp): Lets an agent work with Siemens TIA Portal. Made by heilingbrunner. Works with all engines.
+- [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp): Gives an agent framework-aware code intelligence across many languages to read and review code with fewer tokens. Made by nikolai-vysotskyi. Works with all engines.
+- [UE Editor MCP](https://github.com/yangskin/UEEditorMCP): Lets an agent control the Unreal Engine editor. Made by yangskin. Works with all engines.
+- [UE MCP](https://github.com/db-lyon/ue-mcp): Exposes Unreal Engine development, including Blueprints and levels, to agents as MCP tools. Made by db-lyon. Works with all engines.
+- [UE5 UMG MCP](https://github.com/winyunq/UnrealMotionGraphicsMCP): Lets an agent build Unreal Engine UMG layouts, animations and blueprints. Made by winyunq. Works with all engines.
 - [UI5/mcp-server](https://github.com/UI5/mcp-server): The UI5 MCP server improves the developer experience when working with agentic AI and the UI5 framework. Made by UI5. Works with all engines.
+- [Unity MCP](https://github.com/IvanMurzak/Unity-MCP): Gives agents skills, MCP tools and a CLI to develop and test in the Unity engine. Made by IvanMurzak. Works with all engines.
+- [Unity MCP Plugin](https://github.com/AnkleBreaker-Studio/unity-mcp-plugin): Lets an agent control the Unity Editor. Made by AnkleBreaker-Studio. Works with all engines.
+- [Unity MCP Server](https://github.com/AnkleBreaker-Studio/unity-mcp-server): Gives Claude, Cursor or any MCP client hundreds of tools to work in the Unity Editor and Unity Hub. Made by AnkleBreaker-Studio. Works with all engines.
+- [UnityMCP (isuzu)](https://github.com/isuzu-shiranui/UnityMCP): Lets an agent drive the Unity Editor over MCP. Made by isuzu-shiranui. Works with all engines.
+- [Unreal Engine MCP](https://github.com/flopperam/unreal-engine-mcp): Lets an agent build and edit Unreal Engine scenes. Made by flopperam. Works with all engines.
+- [Unreal MCP](https://github.com/ChiR24/Unreal_mcp): Lets an agent control Unreal Engine through a native automation bridge plugin. Made by ChiR24. Works with all engines.
+- [Unreal MCP](https://github.com/GenOrca/unreal-mcp): Lets an agent control Unreal Engine 5. Made by GenOrca. Works with all engines.
 - [unreal-mcp](https://github.com/chongdashu/unreal-mcp): Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language. Made by chongdashu. Works with all engines.
+- [Vibing Steampunk](https://github.com/oisee/vibing-steampunk): Bridges SAP ADT to MCP so agents can write ABAP and AMDP code. Made by oisee. Works with all engines.
+- [Vivado MCP](https://github.com/mapleleavessssssss-wq/vivado-mcp): Lets an agent drive the local Vivado FPGA flow with tools, prompts, environment checks and timing diagnostics. Made by mapleleavessssssss-wq. Works with all engines.
 - [vscode-mcp-server](https://github.com/juehang/vscode-mcp-server): MCP server to expose VS Code editing features to an LLM for AI coding. Made by juehang. Works with all engines.
+- [Wave MCP](https://github.com/Tencent/wave-mcp): Lets an agent debug RTL waveforms and netlists for chip verification. Made by Tencent. Works with all engines.
+- [Weppy Roblox MCP](https://github.com/hope1026/weppy-roblox-mcp): Lets an agent script, build terrain and manage assets in Roblox Studio. Made by hope1026. Works with all engines.
 - [withastro/docs-mcp](https://github.com/withastro/docs-mcp): Astro Docs MCP Server. Made by withastro. Works with all engines.
+
+## Frontend and UI
+
+- [Antd Components MCP](https://github.com/zhixiaoqiang/antd-components-mcp): Lets an agent look up Ant Design component docs, APIs and examples to avoid made-up code. Made by zhixiaoqiang. Works with all engines.
+- [ApexCharts MCP server](https://apexcharts.com/docs/ai/mcp/apexcharts/): Generate and validate ApexCharts configurations for charts, grids, gantt, tree, sankey, stock and map views. Made by ApexCharts. Works with all engines.
+- [DayPilot MCP server](https://mcp.daypilot.org/): Look up DayPilot calendar and scheduling component references, release packages, CSS themes and starter projects. Made by DayPilot. Works with all engines.
+- [Elfsight MCP server](https://elfsight.com/): Browse, create, configure and publish Elfsight website widgets. Made by Elfsight. Works with all engines.
+- [Flowbite MCP](https://github.com/themesberg/flowbite-mcp): Lets an agent turn Figma designs into Flowbite code. Made by Themesberg (Flowbite). Works with all engines.
+- [Glide MCP server](https://www.glideapps.com/docs/os/mcp): Build, manage and operate Glide apps, data and workflows. Made by Glide. Works with all engines.
+- [Lighthouse MCP](https://github.com/priyankark/lighthouse-mcp): Lets an agent run Google Lighthouse audits on web pages. Made by priyankark. Works with all engines.
+- [Lingo.dev MCP server](https://mcp.lingo.dev/main): Get help implementing internationalization (i18n) with ICU MessageFormat. Made by Lingo.dev. Works with all engines.
+- [Magic UI MCP](https://github.com/magicuidesign/mcp): Lets an agent search and install Magic UI components from the editor. Made by Magic UI. Works with all engines.
+- [Mobiscroll MCP server](https://mobiscroll.com): Get version-aware Mobiscroll UI component schemas and examples, plus Connect REST API and SDK knowledge. Made by Mobiscroll. Works with all engines.
+- [Nuxt MCP Dev](https://github.com/antfu/nuxt-mcp-dev): Helps an agent understand a Vite or Nuxt app's structure. Made by antfu. Works with all engines.
+- [PageSpeed Insights MCP](https://github.com/ruslanlap/pagespeed-insights-mcp): Lets an agent analyze and compare web performance with PageSpeed Insights and Chrome UX Report data. Made by ruslanlap. Works with all engines.
+- [shadcn/ui MCP Server](https://github.com/Jpisnice/shadcn-ui-mcp-server): Gives agents context on shadcn/ui component structure, usage and installation. Made by Jpisnice. Works with all engines.
+- [Three.js DevTools MCP](https://github.com/DmitriyGolub/threejs-devtools-mcp): Lets an agent inspect and edit Three.js scenes live. Made by DmitriyGolub. Works with all engines.
+- [webforJ MCP server](https://mcp.webforj.com/mcp): Scaffold and develop webforJ apps with tools, resources and prompts. Made by webforJ. Works with all engines.
 
 ## Backend and APIs
 
+- [ABAP ADT API MCP](https://github.com/mario-andreschak/mcp-abap-abap-adt-api): Lets an agent read and work with SAP ABAP code through ADT. Made by mario-andreschak. Works with all engines.
+- [ABAP ADT MCP](https://github.com/mario-andreschak/mcp-abap-adt): Lets an agent read SAP ABAP source code and objects through ADT. Made by mario-andreschak. Works with all engines.
+- [API Agent](https://github.com/agoda-com/api-agent): Lets an agent query any GraphQL or REST API through one MCP server. Made by Agoda. Works with all engines.
+- [ARC-1](https://github.com/arc-mcp/arc-1): Connects agents to SAP ABAP systems through the ADT REST API. Made by arc-mcp. Works with all engines.
 - [Base44](https://docs.base44.com/developers/backend/overview/mcp-server): Build and manage Base44 apps. Made by Base44. Works with all engines.
+- [brainCloud MCP server](https://mcp.braincloudservers.com/mcp): Manage brainCloud apps, cloud code, hooks and servers, and look up its API to help write client code. Made by brainCloud. Works with all engines.
+- [D365 F&O MCP Server](https://github.com/dynamics365ninja/d365fo-mcp-server): Lets an agent check methods, fields, labels and form patterns against real Dynamics 365 Finance and Operations metadata before writing code. Made by dynamics365ninja. Works with all engines.
 - [fastapi\_mcp](https://github.com/tadata-org/fastapi_mcp): Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth. Made by tadata-org. Works with all engines.
+- [Formcarry MCP server](https://formcarry.com): Set up form handling for a website (email alerts, auto replies, webhooks) and query submissions. Made by Formcarry. Works with all engines.
 - [GraphOS MCP Tools](https://www.apollographql.com/docs/graphos/platform/graphos-mcp-tools): Search Apollo docs, specs, and best practices. Made by Apollo GraphQL. Works with all engines.
 - [Kong Konnect](https://global.mcp.konghq.com/): Manage Kong Konnect AI and API gateways, routes, plugins, and analytics from your agent. Made by konghq.com (name checked by the MCP registry). Works with all engines.
+- [MCP 1C](https://github.com/feenlace/mcp-1c): Lets an agent see a 1C:Enterprise configuration and write BSL code. Made by feenlace. Works with all engines.
+- [MCP OpenAPI Proxy](https://github.com/matthewhand/mcp-openapi-proxy): Exposes REST APIs from OpenAPI specs as tools an agent can call. Made by matthewhand. Works with all engines.
+- [MCP Swagger Server](https://github.com/zaizaizhao/mcp-swagger-server): Turns any OpenAPI or Swagger REST API into MCP tools an agent can call. Made by zaizaizhao. Works with all engines.
 - [mcp-graphql](https://github.com/blurrah/mcp-graphql): Model Context Protocol server for GraphQL. Made by blurrah. Works with all engines.
 - [mcp-openapi-server](https://github.com/ivo-toby/mcp-openapi-server): MCP Server (Model Context Protocol) for turning OpenAPI specifications into a MCP Resource. Made by ivo-toby. Works with all engines.
+- [OpenAPI Schema Explorer](https://github.com/kadykov/mcp-openapi-schema-explorer): Lets an agent explore OpenAPI and Swagger specs without loading them whole. Made by kadykov. Works with all engines.
 - [openapi-mcp-generator](https://github.com/harsha-iiiv/openapi-mcp-generator): A tool that converts OpenAPI specifications to MCP server. Made by harsha-iiiv. Works with all engines.
 - [openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server): Allow AI to wade through complex OpenAPIs using Simple Language. Made by janwilmake. Works with all engines.
+- [PocketBase MCP](https://github.com/mrwyndham/pocketbase-mcp): Lets an agent build PocketBase apps. Made by mrwyndham. Works with all engines.
+- [Postman MCP Server](https://github.com/delano/postman-mcp-server): Lets an agent work with Postman. Made by delano. Works with all engines.
+- [Rails AI Context](https://github.com/crisnahine/rails-ai-context): Gives coding agents read-only tools that describe a Rails app's models, routes, schema and conventions. Made by crisnahine. Works with all engines.
 - [Retool](https://docs.retool.com/education/labs/resources/mcp): Build production apps and manage Retool with AI agents. Made by Retool, Inc. Works with all engines.
+- [SashiDo MCP server](https://www.sashido.io/en/docs/developers/mcp): Manages a Parse Server backend on SashiDo: database, auth, realtime, push, files and cloud code. Made by SashiDo. Works with all engines.
+- [Stream MCP server](https://getstream.io/cli/docs/mcp/): Query and manage Stream Chat, Video, Feeds and Moderation apps. Made by Stream. Works with all engines.
 
 ## Mobile
 
+- [Android Agent](https://github.com/ghost-in-the-droid/android-agent): Lets an agent control Android phones over ADB and iPhones over WebDriverAgent, with a hub of app skills. Made by Ghost in the Droid. Works with all engines.
 - [Android Management API](https://androidmanagement.googleapis.com/mcp): Remote enterprise management of Android devices and apps. Made by androidmanagement.googleapis.com (name checked by the MCP registry). Works with all engines.
+- [Android MCP Server](https://github.com/martingeidobler/android-mcp-server): Lets an agent control Android emulators over ADB with screenshots, taps and logcat. Made by martingeidobler. Works with all engines.
+- [Android Proxy MCP](https://github.com/zhizhuodemao/android_proxy_mcp): Lets an agent capture and analyze an Android device's network traffic. Made by zhizhuodemao. Works with all engines.
+- [Android Remote Control MCP](https://github.com/danielealbano/android-remote-control-mcp): Lets an agent control an Android phone, read the screen, use the camera and download files, with a privacy mode. Made by danielealbano. Works with all engines.
+- [Android Skills MCP](https://github.com/skydoves/android-skills-mcp): Serves Google's official Android skills to agents through MCP and a CLI packager. Made by skydoves. Works with all engines.
 - [android-adb-mcp-server](https://github.com/landicefu/android-adb-mcp-server): An MCP server from landicefu. The research lists it under mobile, devices and test tooling. Made by landicefu. Works with all engines.
 - [android-mcp-server](https://github.com/minhalvp/android-mcp-server): An MCP server that provides control over Android devices via adb. Made by minhalvp. Works with all engines.
+- [App Publish MCP](https://github.com/mikusnuz/app-publish-mcp): Lets an agent manage App Store Connect and Google Play listings, releases and reviews. Made by mikusnuz. Works with all engines.
+- [App Store Connect MCP](https://github.com/zelentsov-dev/asc-mcp): Lets an agent manage apps, builds, TestFlight, subscriptions and Xcode Cloud in App Store Connect. Made by zelentsov-dev. Works with all engines.
+- [Appcircle MCP server](https://mcp.appcircle.io): Work with the Appcircle mobile CI/CD platform. Made by Appcircle. Works with all engines.
+- [Appfigures MCP server](https://appfigures.com): Access app analytics, app store optimization tools and app market intelligence in Appfigures. Made by Appfigures. Works with all engines.
+- [Capawesome MCP server](https://capawesome.io/): Search Capawesome documentation and work with Capawesome Cloud for Capacitor apps. Made by Capawesome. Works with all engines.
+- [DroidMind](https://github.com/hyperb1iss/droidmind): Lets an agent control Android devices over ADB. Made by hyperb1iss. Works with all engines.
+- [Droidpod](https://github.com/HyunSeob/droidpod): Turns a spare Android phone into a remote MCP server an agent can operate. Made by HyunSeob. Works with all engines.
+- [GoodBarber MCP server](https://www.goodbarber.com/mcp/): Manage a GoodBarber no-code app: shop, community, bookings and content. Made by GoodBarber. Works with all engines.
+- [iOS MCP](https://github.com/witchan/ios-mcp): Lets an agent read and operate an iPhone screen: UI tree, screenshots, OCR, taps, swipes, text input and logs. Made by witchan. Works with all engines.
+- [iPhone Use](https://github.com/leeguooooo/iphone-use): Lets agents drive a real iPhone over USB or Wi-Fi: read the screen, tap, type and swipe. Made by leeguooooo. Works with all engines.
 - [jmeter-mcp-server](https://github.com/QAInsights/jmeter-mcp-server): JMeter Meets AI Workflows: Introducing the JMeter MCP Server. Made by QAInsights. Works with all engines.
+- [Kotzilla MCP server](https://kotzilla.io): Give coding agents production runtime data for Android and Kotlin Multiplatform apps, such as startup times, ANRs and slow screens. Made by Kotzilla. Works with all engines.
+- [MaaMCP](https://github.com/MaaXYZ/MaaMCP): Gives agents Android and Windows desktop automation via MaaFramework. Made by MaaXYZ. Works with all engines.
+- [Marionette MCP](https://github.com/leancodepl/marionette_mcp): Lets agents inspect widgets, tap, type, scroll and take screenshots in a running Flutter app. Made by leancodepl. Works with all engines.
+- [MCP Flutter](https://github.com/Arenukvern/mcp_flutter): Lets an agent inspect and test a running Flutter app with visual and semantic feedback. Made by Arenukvern. Works with all engines.
 - [mcp-server-simulator-ios-idb](https://github.com/InditexTech/mcp-server-simulator-ios-idb): A Model Context Protocol (MCP) server that enables LLMs to interact with iOS simulators through natural language. Made by InditexTech. Works with all engines.
+- [Mirroir MCP](https://github.com/jfarcand/mirroir-mcp): Lets an agent use your real iPhone through macOS iPhone Mirroring. Made by jfarcand. Works with all engines.
+- [MobAI MCP](https://github.com/MobAI-App/mobai-mcp): Lets an agent control Android and iOS devices, emulators and simulators. Made by MobAI. Works with all engines.
+- [Phone Harness MCP](https://github.com/phone-harness/mcp): Connects AI agents to real iPhones and Android phones so they can operate apps on the device. Made by phone-harness. Works with all engines.
+- [Phone MCP](https://github.com/hao-cyber/phone-mcp): Lets an agent control an Android phone over ADB. Made by hao-cyber. Works with all engines.
+- [PhoneDriver](https://github.com/hridaya423/phonedriver): Lets agents see and control Android phones and iPhones by reading the screen as text, and asks before risky actions. Made by hridaya423. Works with all engines.
+- [scrcpy MCP](https://github.com/JuanCF/scrcpy-mcp): Gives agents vision and control of Android devices. Made by JuanCF. Works with all engines.
+- [Tapcart MCP server](https://www.tapcart.com): Read Tapcart mobile app analytics, work with App Studio blocks and components, and run push campaigns. Made by Tapcart. Works with all engines.
 - [testdino-mcp](https://github.com/testdino-hq/testdino-mcp): A MCP server that bridges TestDino with AI agents such as Cursor and Claude. Made by testdino-hq. Works with all engines.
+- [WeApp Dev MCP](https://github.com/yfmeii/weapp-dev-mcp): Lets an agent automate WeChat Mini Program developer tools. Made by yfmeii. Works with all engines.
+- [WeChat DevTools MCP](https://github.com/WaterTian/wechat-devtools-mcp): Lets an agent compile, preview, debug and test WeChat Mini Programs in WeChat DevTools. Made by WaterTian. Works with all engines.
+- [Xcode MCP Server](https://github.com/r-huijts/xcode-mcp-server): Lets an agent work with Xcode projects, builds and simulators. Made by r-huijts. Works with all engines.
 
 ## Databases
 
+- [1C MCP Toolkit](https://github.com/ROCTUP/1c-mcp-toolkit): Lets an agent read metadata and data from a 1C database. Made by ROCTUP. Works with all engines.
+- [Airtable MCP](https://github.com/rashidazarang/airtable-mcp): Lets an agent read and write Airtable bases and records. Made by rashidazarang. Works with all engines.
+- [ArcticDB MCP](https://github.com/YMuskrat/arcticdb_mcp): Lets an agent read and query ArcticDB time-series data. Made by YMuskrat. Works with all engines.
+- [Azure Data Explorer MCP](https://github.com/pab1it0/adx-mcp-server): Lets an agent query and analyze Azure Data Explorer databases. Made by pab1it0. Works with all engines.
+- [BetterDB Monitor](https://github.com/BetterDB-inc/monitor): Monitors Valkey and Redis, finds problems, proposes fixes and applies them after approval, with an MCP server for agents. Made by BetterDB. Works with all engines.
+- [Caspio MCP server](https://www.caspio.com/ai/mcp-server/): Give agents access to datasets stored in the Caspio low-code database platform. Made by Caspio. Works with all engines.
 - [CData Connect AI](https://cloud.cdata.com/docs/Claude-Client.html): Managed MCP platform for 350 sources. Made by CData. Works with all engines.
 - [chroma-mcp](https://github.com/chroma-core/chroma-mcp): A Model Context Protocol (MCP) server implementation that provides database capabilities for Chroma. Made by chroma-core. Works with all engines.
 - [data-api-builder](https://github.com/Azure/data-api-builder): Data API builder provides modern REST, GraphQL endpoints and MCP tools to your Azure Databases and on prem stores. Made by Azure. Works with all engines.
 - [Databricks](https://docs.databricks.com/aws/en/generative-ai/mcp/connect-external-services): Managed MCP servers with Unity Catalog and Mosaic AI. Made by Databricks. Works with all engines.
+- [DeepORG](https://github.com/dosco/deeporg): Lets one agent work across your databases, APIs, files and code over MCP. Made by dosco. Works with all engines.
 - [dolt-mcp](https://github.com/dolthub/dolt-mcp): The MCP server for Dolt. Made by dolthub. Works with all engines.
 - [doris-mcp-server](https://github.com/apache/doris-mcp-server): Apache Doris MCP Server. Made by apache. Works with all engines.
 - [Dremio Cloud](https://docs.dremio.com/cloud/sonar/mcp-server/): Analyze and get insights from your lakehouse data. Made by Dremio, Inc. Works with all engines.
 - [dremio-mcp](https://github.com/dremio/dremio-mcp): Dremio MCP server. Made by dremio. Works with all engines.
+- [Elasticsearch MCP Server](https://github.com/cr7258/elasticsearch-mcp-server): Lets an agent query and manage Elasticsearch and OpenSearch indices and documents. Made by cr7258. Works with all engines.
+- [Elasticsearch MCP Server](https://github.com/elastic/mcp-server-elasticsearch): Lets an agent query and explore Elasticsearch indices. Made by Elastic. Works with all engines.
 - [FalkorDB-MCPServer](https://github.com/FalkorDB/FalkorDB-MCPServer): FalkorDB-MCPServer is an MCP (Model Context Protocol) server that connects LLMs to FalkorDB. Made by FalkorDB. Works with all engines.
 - [FreePeak/db-mcp-server](https://github.com/FreePeak/db-mcp-server): A multi database server implementing the Model Context Protocol (MCP) to provide AI assistants. Made by FreePeak. Works with all engines.
 - [gateway](https://github.com/centralmind/gateway): Universal MCP-Server for your Databases optimized for LLMs and AI Agents. Made by centralmind. Works with all engines.
+- [GibsonAI MCP server](https://mcp.gibsonai.com/): Manage GibsonAI databases using natural language. Made by GibsonAI. Works with all engines.
+- [Go MCP MySQL](https://github.com/Zhwt/go-mcp-mysql): Lets an agent query and change MySQL databases from one binary. Made by Zhwt. Works with all engines.
 - [Google Bigtable admin](https://bigtableadmin.googleapis.com/mcp): Interact with your Google Bigtable resources using natural language commands. Made by bigtableadmin.googleapis.com (name checked by the MCP registry). Works with all engines.
 - [Google Cloud Composer](https://composer.googleapis.com/mcp): Interact with your Google Cloud Composer resources using natural language commands. Made by composer.googleapis.com (name checked by the MCP registry). Works with all engines.
 - [Google Cloud SQL admin](https://sqladmin.googleapis.com/mcp): Create, manage, and query your Google Cloud SQL resources. Made by sqladmin.googleapis.com (name checked by the MCP registry). Works with all engines.
@@ -79,7 +286,10 @@
 - [Google Firestore](https://firestore.googleapis.com/mcp): Interact with your Google Cloud Firestore resources using natural language commands. Made by firestore.googleapis.com (name checked by the MCP registry). Works with all engines.
 - [Google Memorystore](https://memorystore.googleapis.com/mcp): Provides tools to manage Memorystore for Valkey instances and backups. Made by memorystore.googleapis.com (name checked by the MCP registry). Works with all engines.
 - [greptimedb-mcp-server](https://github.com/GreptimeTeam/greptimedb-mcp-server): A Model Context Protocol (MCP) server for GreptimeDB. Made by GreptimeTeam. Works with all engines.
+- [InfluxDB MCP Server](https://github.com/idoru/influxdb-mcp-server): Lets an agent query InfluxDB. Made by idoru. Works with all engines.
 - [lancedb-mcp-server](https://github.com/lancedb/lancedb-mcp-server): An MCP server from lancedb. The research lists it under databases, warehouses, vector stores and data pipelines. Made by lancedb. Works with all engines.
+- [MCP BigQuery Server](https://github.com/ergut/mcp-bigquery-server): Lets an agent query BigQuery datasets read-only. Made by ergut. Works with all engines.
+- [MCP PostgreSQL Ops](https://github.com/call518/MCP-PostgreSQL-Ops): Lets an agent analyse PostgreSQL performance, bloat, locks, autovacuum and schema. Made by call518. Works with all engines.
 - [mcp-aiven](https://github.com/Aiven-Open/mcp-aiven): Model Context Protocol server for Aiven. Made by Aiven-Open. Works with all engines.
 - [mcp-alchemy](https://github.com/runekaagaard/mcp-alchemy): A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases. Made by runekaagaard. Works with all engines.
 - [mcp-database-server](https://github.com/executeautomation/mcp-database-server): MCP Database Server is a new MCP Server which helps connect with Sqlite, SqlServer and Posgresql Databases. Made by executeautomation. Works with all engines.
@@ -94,43 +304,102 @@
 - [mcp-sqlite](https://github.com/jparkerweb/mcp-sqlite): Model Context Protocol (MCP) server that provides comprehensive SQLite database interaction capabilities. Made by jparkerweb. Works with all engines.
 - [mcp-trino](https://github.com/tuannvm/mcp-trino): A high performance Model Context Protocol (MCP) server for Trino implemented in Go. Made by tuannvm. Works with all engines.
 - [memgraph/ai-toolkit](https://github.com/memgraph/ai-toolkit): Toolkit for building AI driven graph apps on Memgraph, with LangChain, MCP. Made by memgraph. Works with all engines.
+- [MongoDB Lens](https://github.com/furey/mongodb-lens): Lets an agent query and manage MongoDB databases. Made by furey. Works with all engines.
 - [MotherDuck](https://motherduck.com/docs/sql-reference/mcp/): Get answers from your data. Made by MotherDuck Corporation. Works with all engines.
+- [MSSQL MCP](https://github.com/Aaronontheweb/mssql-mcp): Lets an agent query Microsoft SQL Server. Made by Aaronontheweb. Works with all engines.
+- [MSSQL MCP Server](https://github.com/RichardHan/mssql_mcp_server): Lets an agent query Microsoft SQL Server through a controlled interface. Made by RichardHan. Works with all engines.
 - [mysql\_mcp\_server](https://github.com/designcomputer/mysql_mcp_server): A Model Context Protocol (MCP) server that enables secure interaction with MySQL databases. Made by designcomputer. Works with all engines.
 - [mysql\_mcp\_server\_pro](https://github.com/wenb1n-dev/mysql_mcp_server_pro): Model Context Protocol (MCP) server that supports secure interaction with MySQL databases and has anomaly analysis. Made by wenb1n-dev. Works with all engines.
 - [nile-mcp-server](https://github.com/niledatabase/nile-mcp-server): MCP server for Nile Database, Manage and query databases, tenants, users, auth using LLMs. Made by niledatabase. Works with all engines.
+- [NocoDB MCP Server](https://github.com/edwinbernadus/nocodb-mcp-server): Lets an agent read and write NocoDB tables. Made by edwinbernadus. Works with all engines.
+- [pgEdge Postgres MCP](https://github.com/pgEdge/pgedge-postgres-mcp): Lets an agent query PostgreSQL in plain language, with an agent CLI and web UI. Made by pgEdge. Works with all engines.
+- [pgmcp](https://github.com/subnetmarco/pgmcp): Lets an agent query any Postgres database in natural language. Made by subnetmarco. Works with all engines.
 - [Pinecone Assistant MCP](https://github.com/pinecone-io/assistant-mcp): Queries Pinecone Assistant knowledge bases and vector search indexes. Made by Pinecone. Works with all engines.
 - [planetscale/cli](https://github.com/planetscale/cli): The CLI for PlanetScale Database. Made by planetscale. Works with all engines.
+- [Postgres MCP Server](https://github.com/ericzakariasson/pg-mcp-server): Lets an agent query a Postgres database. Made by ericzakariasson. Works with all engines.
+- [pREST](https://github.com/prest/prest): Serves instant REST and MCP APIs over existing PostgreSQL and MySQL databases. Made by prest. Works with all engines.
 - [pytidb](https://github.com/pingcap/pytidb): TiDB AI SDK: Unified Multi Modal Data Platform for AI Apps & Agents. Made by pingcap. Works with all engines.
+- [SmartDB MCP](https://github.com/wenb1n-dev/SmartDB_MCP): Lets an agent query MySQL, PostgreSQL, SQL Server, Oracle, Redis and more. Made by wenb1n-dev. Works with all engines.
 - [Snowflake](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp): Retrieve both structured and unstructured data. Made by Snowflake. Works with all engines.
 - [sqlite-explorer-fastmcp-mcp-server](https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server): An MCP server that provides safe, read only access to SQLite databases through Model Context Protocol (MCP). Made by hannesrudolph. Works with all engines.
 - [Starburst](https://docs.starburst.io/starburst-galaxy/ai-workflows/mcp-server.html): Securely retrieve data from your federated data sources. Made by Starburst Data. Works with all engines.
+- [Supabase MCP Server](https://github.com/alexander-zuev/supabase-mcp-server): Lets an agent manage a Supabase project: run read and write queries, use the management API, version migrations and read logs. Made by alexander-zuev. Works with all engines.
+- [Tablestore MCP Server](https://github.com/aliyun/alibabacloud-tablestore-mcp-server): Lets an agent work with Alibaba Cloud Tablestore. Made by Alibaba Cloud. Works with all engines.
+- [Teable MCP server](https://teable.ai): Query and update Teable records, manage tables and call the Teable API. Made by Teable. Works with all engines.
 - [teradata-mcp-server](https://github.com/Teradata/teradata-mcp-server): The community development of a MCP server for a Teradata database. Made by Teradata. Works with all engines.
 - [Turso](https://github.com/tursodatabase/turso): A SQL database in Rust: SQLite compatible, now also speaking Postgres (experimental). The LLVM of databases. Made by Turso. Works with all engines.
 - [Typesense Cloud](https://cloud.typesense.org/mcp/v1): Add fast, typo tolerant search to your site or app, and run the Typesense clusters behind it. Made by typesense.org (name checked by the MCP registry). Works with all engines.
+- [Universal DB MCP](https://github.com/Anarkh-Lee/universal-db-mcp): Lets an agent query and analyze 17 databases, including MySQL, PostgreSQL, Oracle and MongoDB, in natural language. Made by Anarkh-Lee. Works with all engines.
 - [vectorize-mcp-server](https://github.com/vectorize-io/vectorize-mcp-server): Official Vectorize MCP Server. Made by vectorize-io. Works with all engines.
+- [Weaviate MCP Server](https://github.com/weaviate/mcp-server-weaviate): Lets an agent store and search data in Weaviate. Made by Weaviate. Works with all engines.
+- [XiYan MCP Server](https://github.com/XGenerationLab/xiyan_mcp_server): Lets an agent query databases in natural language through text-to-SQL. Made by XGenerationLab. Works with all engines.
 - [ydb-mcp](https://github.com/ydb-platform/ydb-mcp): An MCP server from ydb-platform. The research lists it under databases, warehouses, vector stores and data pipelines. Made by ydb-platform. Works with all engines.
 - [yugabytedb-mcp-server](https://github.com/yugabyte/yugabytedb-mcp-server): MCP Server to interact with data in YugabyteDB. Made by yugabyte. Works with all engines.
 
 ## Data and analytics
 
+- [Abstract API MCP server](https://docs.abstractapi.com/integrations/ai-assistants): Validate email addresses, phone numbers and IP addresses using your Abstract API plan. Made by Abstract API. Works with all engines.
+- [Airbtics MCP server](https://airbtics.com/airbtics-mcp-server/): Get Airbnb market, listing and cash-flow data for short-term rental analysis. Made by Airbtics. Works with all engines.
+- [AirNav Radar MCP server](https://www.airnavradar.com): Query live and historical flight tracking, aircraft, airport and airline data from AirNav Radar. Made by AirNav Radar. Works with all engines.
 - [alation-ai-agent-sdk](https://github.com/alation/alation-ai-agent-sdk): Python library for integrating the Alation API into agentic workflows. Made by alation. Works with all engines.
+- [Alibaba Cloud DataWorks MCP](https://github.com/aliyun/alibabacloud-dataworks-mcp-server): Lets an agent work with Alibaba Cloud DataWorks through its Open API. Made by Alibaba Cloud. Works with all engines.
+- [Apache Airflow MCP](https://github.com/yangkyeongmo/mcp-server-apache-airflow): Lets an agent manage Apache Airflow DAGs, runs and tasks. Made by yangkyeongmo. Works with all engines.
+- [API Ninjas MCP server](https://api-ninjas.com/mcp): Call over 140 data APIs covering finance, banking validation, geography, weather and text with one API key. Made by API Ninjas. Works with all engines.
+- [Apple Health MCP](https://github.com/the-momentum/apple-health-mcp-server): Lets an agent query Apple Health data in plain language using DuckDB. Made by the-momentum. Works with all engines.
+- [ArcGIS Pro MCP](https://github.com/Knight60/ArcGIS-Pro-MCP): Lets an agent drive an open ArcGIS Pro project and run geoprocessing tools in plain language. Made by Knight60. Works with all engines.
+- [Atlan Agent Toolkit](https://github.com/atlanhq/agent-toolkit): Lets an agent search and update the Atlan data catalog. Made by Atlan. Works with all engines.
 - [Aura](https://docs.getaura.ai/): Company intelligence & workforce analytics. Made by Aura Intelligence. Works with all engines.
+- [Auto.dev MCP server](https://www.auto.dev/agents): Get automotive data: VIN decoding, listings, specs, build data, recalls, payments and taxes. Made by Auto.dev. Works with all engines.
+- [Axion Planetary MCP](https://github.com/Dhenenjay/axion-planetary-mcp): Lets an agent run satellite imagery analysis. Made by Dhenenjay. Works with all engines.
+- [Bagel](https://github.com/Extelligence-ai/bagel): Lets an agent query robotics, drone and IoT data in plain English. Made by Extelligence. Works with all engines.
+- [BALLDONTLIE MCP server](https://mcp.balldontlie.io/mcp): Access live sports data and statistics from the BALLDONTLIE sports API. Made by BALLDONTLIE. Works with all engines.
+- [BGPKIT MCP server](https://mcp.bgpkit.com): Search public BGP MRT archives by time window and collector, and look up IP addresses and ASNs. Made by BGPKIT. Works with all engines.
+- [Chimnie MCP server](https://www.chimnie.com): Look up UK property data by address, UPRN or UDPRN: attributes, valuation, risk and planning. Made by Chimnie. Works with all engines.
 - [chip](https://github.com/collibra/chip): Collibra Model Context Protocol (MCP) Server. Made by collibra. Works with all engines.
 - [chronulus-mcp](https://github.com/ChronulusAI/chronulus-mcp): MCP Server for Chronulus AI Forecasting and Prediction Agents. Made by ChronulusAI. Works with all engines.
+- [ClaudeR](https://github.com/IMNMV/ClaudeR): Connects RStudio to coding agents so they can run R code and write manuscripts. Made by IMNMV. Works with all engines.
 - [colab-mcp](https://github.com/googlecolab/colab-mcp): An MCP server for interacting with Google Colab. Made by googlecolab. Works with all engines.
 - [comet-mcp](https://github.com/comet-ml/comet-mcp): Model Context Protocol (MCP) server for Comet ML experiment tracking: list, search, and analyze experiments. Made by comet-ml. Works with all engines.
 - [Contentsquare](https://api.contentsquare.com/mcp): Experience analytics platform for digital businesses. Made by Contentsquare. Works with all engines.
+- [Coresignal MCP server](https://mcp.coresignal.com/mcp/v2): Query company, employee and job posting records from Coresignal. Made by Coresignal. Works with all engines.
 - [Coupler.io](https://help.coupler.io/article/592-coupler-local-mcp-server): Access business data from hundreds of sources. Made by Coupler.io. Works with all engines.
+- [Databrain MCP server](https://www.usedatabrain.com): Query, build and embed Databrain dashboards and metrics. Made by Databrain. Works with all engines.
+- [Datalastic vessel tracking MCP server](https://mcp.datalastic.com/mcp): Look up vessel positions, ownership, inspections, port records and routes for 750,000+ ships. Made by Datalastic. Works with all engines.
+- [Dato Capital MCP server](https://api.datocapital.com/docs/mcp): Search companies, directors and filings from official business registers in 38 jurisdictions. Made by Dato Capital. Works with all engines.
 - [davidf9999/gx-mcp-server](https://github.com/davidf9999/gx-mcp-server): A Python server that exposes Great Expectations data quality tools to LLM agents via the Model Context Protocol (MCP). Made by davidf9999. Works with all engines.
+- [Deliverect MCP server](https://www.deliverect.com): Ask about a restaurant's sales, orders, menus and opening hours using live Deliverect data. Made by Deliverect. Works with all engines.
 - [DevCycleHQ/cli](https://github.com/DevCycleHQ/cli): An MCP server from DevCycleHQ. The research lists it under analytics, BI, product data and feature flags. Made by DevCycleHQ. Works with all engines.
+- [DICOM MCP](https://github.com/ChristianHinge/dicom-mcp): Lets an agent query and retrieve medical images from DICOM servers such as PACS. Made by ChristianHinge. Works with all engines.
+- [Dockflow MCP server](https://docs.dockflow.com/mcp/): Track containers and shipments in a Dockflow account. Made by Dockflow. Works with all engines.
 - [Dovetail](https://developers.dovetail.com/docs/mcp): Turn scattered feedback into decisions grounded in customer evidence. Made by Dovetail. Works with all engines.
+- [Edamam food MCP server](https://mcp.edamam.com/mcp/food): Look up food nutrition data by natural language, barcode or image from a database of 1,000,000+ foods. Made by Edamam. Works with all engines.
+- [Electricity Maps MCP server](https://app.electricitymaps.com/mcp): Get global electricity generation mix, day-ahead prices, load, flows, carbon intensity and forecasts. Made by Electricity Maps. Works with all engines.
+- [Enigma MCP server](https://mcp.enigma.com/http): Access Enigma's data on business identity and activity. Made by Enigma. Works with all engines.
 - [Enterpret](https://helpcenter.enterpret.com/en/articles/12665166-wisdom-mcp-server): Get answers from unified feedback of your customers. Made by Enterpret Inc. Works with all engines.
+- [eSankhyiki MCP](https://github.com/nso-india/esankhyiki-mcp): Lets an agent query official Indian statistics from the Ministry of Statistics. Made by NSO India. Works with all engines.
 - [flagsmith-mcp](https://github.com/Flagsmith/flagsmith-mcp): An MCP server from Flagsmith. The research lists it under analytics, BI, product data and feature flags. Made by Flagsmith. Works with all engines.
+- [Flint](https://github.com/microsoft/flint-chart): Lets agents create expressive charts from simple, editable chart specs. Made by Microsoft. Works with all engines.
+- [Gender-API MCP server](https://gender-api.com/en/app-integrations/mcp-server): Infer gender and country of origin from first names, full names and email addresses. Made by Gender-API. Works with all engines.
+- [GIS MCP](https://github.com/mahdin75/gis-mcp): Lets an agent run GIS operations such as geometry, projections and spatial analysis. Made by mahdin75. Works with all engines.
+- [Global Database MCP server](https://mcp.globaldatabase.com): Get company data from 400+ official registries: profiles, financials, ownership, directors and KYB checks. Made by Global Database. Works with all engines.
+- [Google Sheets MCP](https://github.com/freema/mcp-gsheets): Lets an agent read, write and format Google Sheets. Made by freema. Works with all engines.
 - [growthbook-mcp](https://github.com/growthbook/growthbook-mcp): Official GrowthBook MCP server for creating flags, getting experiments, and more. Made by growthbook. Works with all engines.
 - [Hex](https://learn.hex.tech/docs/administration/mcp-server): Answer questions with the Hex agent. Made by Hex. Works with all engines.
+- [Icecat MCP server](https://mcp.icecat.biz): Retrieve product specifications and technical details from Icecat's product content database. Made by Icecat. Works with all engines.
+- [INE MCP](https://github.com/es-ine/mcp): Lets an agent search and retrieve official Spanish statistics from the INE public API. Made by es-ine. Works with all engines.
+- [Intervals.icu MCP Server](https://github.com/mvilanova/intervals-mcp-server): Lets an agent read training data from Intervals.icu. Made by mvilanova. Works with all engines.
+- [Interzoid MCP server](https://mcp.interzoid.com/mcp): Call Interzoid's data quality, data matching and data enrichment APIs. Made by Interzoid. Works with all engines.
+- [ITASCA MCP](https://github.com/yusong652/itasca-mcp): Lets an agent run ITASCA geotechnical simulations such as PFC, FLAC and 3DEC. Made by yusong652. Works with all engines.
 - [jupyter-server-mcp](https://github.com/jupyter-ai-contrib/jupyter-server-mcp): An MCP interface/extension for Jupyter Server. Made by jupyter-ai-contrib. Works with all engines.
+- [Kubit MCP server](https://docs.kubit.ai/docs/mcp-server): Query product analytics in your data warehouse with natural language through Kubit. Made by Kubit. Works with all engines.
 - [label-studio-mcp-server](https://github.com/HumanSignal/label-studio-mcp-server): An MCP server from HumanSignal. The research lists it under data science, notebooks, ML platforms and data catalogs. Made by HumanSignal. Works with all engines.
+- [LogiSheets MCP](https://github.com/logisky/logisheets-mcp): Gives an agent a spreadsheet with Excel-compatible math and real xlsx output. Made by logisky. Works with all engines.
+- [Mammoth Analytics MCP server](https://mammoth.io): Explore, clean and transform data in Mammoth Analytics and automate it as workflows. Made by Mammoth Analytics. Works with all engines.
 - [matlab-mcp-server](https://github.com/matlab/matlab-mcp-server): Run MATLAB using AI applications with the official MATLAB MCP Server from MathWorks. Made by matlab. Works with all engines.
+- [Matrixify MCP server](https://matrixify.app/documentation/matrixify-mcp-server/): Manage Shopify store data through Matrixify with bulk import, export, update and migration. Made by Matrixify. Works with all engines.
+- [MCP Brasil](https://github.com/Mcp-Brasil/mcp-brasil): Gives an agent access to 70 Brazilian public government APIs. Made by Mcp-Brasil. Works with all engines.
+- [MCP Dashboards](https://github.com/KyuRish/mcp-dashboards): Turns data into interactive dashboards inside AI clients. Made by KyuRish. Works with all engines.
+- [MCP Superset](https://github.com/bintocher/mcp-superset): Lets an agent manage Apache Superset dashboards, charts, datasets and SQL Lab. Made by bintocher. Works with all engines.
 - [mcp-echarts](https://github.com/hustcc/mcp-echarts): Generate visual charts using ECharts with AI MCP dynamically, used for chart generation and data analysis. Made by hustcc. Works with all engines.
 - [mcp-server-calculator](https://github.com/githejie/mcp-server-calculator): A Model Context Protocol server for calculating. Made by githejie. Works with all engines.
 - [mcp-server-data-exploration](https://github.com/reading-plus-ai/mcp-server-data-exploration): An MCP server from reading-plus-ai. The research lists it under data science, notebooks, ML platforms and data catalogs. Made by reading-plus-ai. Works with all engines.
@@ -140,111 +409,271 @@
 - [mcp-vegalite-server](https://github.com/isaacwasserman/mcp-vegalite-server): An MCP server from isaacwasserman. The research lists it under data science, notebooks, ML platforms and data catalogs. Made by isaacwasserman. Works with all engines.
 - [MCP-wolfram-alpha](https://github.com/SecretiveShell/MCP-wolfram-alpha): Connect your chat repl to wolfram alpha computational intelligence. Made by SecretiveShell. Works with all engines.
 - [mcptools](https://github.com/posit-dev/mcptools): Model Context Protocol For R. Made by posit-dev. Works with all engines.
+- [Mdexa](https://github.com/mdexa-ai/mdexa-ai-native-database): Lets agents query cleaned biomedical datasets with codebooks and licence records. Made by Mdexa. Works with all engines.
 - [Metabase](https://www.metabase.com/docs/latest/ai/mcp): Query and explore your Metabase data. Made by Metabase. Works with all engines.
 - [Metabase MCP Server](https://github.com/easecloudio/mcp-metabase-server): Runs questions, executes SQL queries against Metabase, retrieves cards. Made by easecloudio. Works with all engines.
+- [Meteosource weather MCP server](https://mcp.meteosource.com): Get weather forecasts, severe-weather alerts, air quality, 20-year history and solar and wind production estimates. Made by Meteosource. Works with all engines.
+- [MLIT Geospatial MCP](https://github.com/chirikuuka/mlit-geospatial-mcp): Lets an agent query Japanese government (MLIT) geospatial and real estate data. Made by chirikuuka. Works with all engines.
 - [Monte Carlo](https://docs.getmontecarlo.com/docs/mcp-server): Data & AI observability. Made by Monte Carlo. Works with all engines.
 - [Motion Creative Analytics](https://help.motionapp.com/en/articles/14315735-motion-mcp): Analyze your Meta ad creative & competitor ad libraries. Made by Motion Creative Analytics. Works with all engines.
+- [Octoparse MCP server](https://www.octoparse.com): Discover Octoparse scraping templates, run cloud tasks and export structured data. Made by Octoparse. Works with all engines.
 - [Omni Analytics](https://docs.omni.co/ai/mcp): Query your data using natural language through Omni's semantic model. Made by Omni Analytics. Works with all engines.
+- [OMOP MCP](https://github.com/OHNLP/omop_mcp): Maps clinical terms to OMOP concepts for an agent. Made by OHNLP. Works with all engines.
+- [ontopoc](https://github.com/Longado/ontopoc): Checks a team's data definitions before AI answers from them. Made by Longado. Works with all engines.
 - [OpenMetadata](https://github.com/open-metadata/OpenMetadata): The Open Context Layer for Data and AI, OpenMetadata is the open platform for building trusted data context. Made by open-metadata. Works with all engines.
+- [OpenWeather MCP server](https://openweathermap.org/): Fetches OpenWeather data feeds and lets an agent list feeds, sign up, check its balance and get a top-up link. Made by OpenWeather. Works with all engines.
+- [Origin MCP](https://github.com/Ge-Shun/origin-mcp): Lets an agent drive Origin or OriginPro locally to process data, make plots and handle images. Made by Ge-Shun. Works with all engines.
+- [Origin Pro MCP Skill](https://github.com/leima-max/origin-pro-mcp-skill): Lets an agent make scientific plots in Origin Pro. Made by leima-max. Works with all engines.
 - [Orion by Gravity](https://g.runorion.com/mcp): Get insights from your autonomous AI analyst. Made by Gravity. Works with all engines.
 - [pandas-mcp-server](https://github.com/marlonluo2018/pandas-mcp-server): An MCP server from marlonluo2018. The research lists it under data science, notebooks, ML platforms and data catalogs. Made by marlonluo2018. Works with all engines.
 - [Pendo](https://support.pendo.io/hc/en-us/articles/41102236924955): Connect to Pendo for product and user insights. Made by Pendo. Works with all engines.
 - [Polar Analytics](https://intercom.help/polar-app/en/collections/17268490-polar-mcp): Bring all your data in one place & connect it to Claude. Made by Polar Analytics. Works with all engines.
 - [PostHog Official MCP](https://github.com/PostHog/posthog): Queries product analytics, inspects session replays, manages feature flags. Made by PostHog. Works with all engines.
+- [PowerMCP](https://github.com/Power-Agent/PowerMCP): Lets an agent drive power system software such as PowerWorld, PSSE and OpenDSS. Made by Power-Agent. Works with all engines.
+- [Predictive Maintenance MCP](https://github.com/LGDiMaggio/predictive-maintenance-mcp): Lets an agent run vibration analysis and bearing fault diagnosis for reliability engineers. Made by LGDiMaggio. Works with all engines.
+- [QGIS MCP](https://github.com/nkarasiak/qgis-mcp): Lets an agent work with QGIS projects, layers and processing tools. Made by nkarasiak. Works with all engines.
+- [Real Estate MCP](https://github.com/tae0y/real-estate-mcp): Lets an agent look up Korean apartment prices from government open data. Made by tae0y. Works with all engines.
+- [Recharge MCP server](https://support.getrecharge.com/hc/en-us/articles/43339934359319-Recharge-Analytics-MCP-Early-Adopter-Program): Reads Recharge subscription store analytics: metrics, dimensions and governed plain-language queries. Read-only. Made by Recharge. Works with all engines.
+- [RMCP](https://github.com/finite-sample/rmcp): Lets an agent run statistical and econometric analysis in R. Made by finite-sample. Works with all engines.
+- [SAP Data MCP](https://github.com/w1ccc/sap-data-mcp): Lets an agent query SAP S/4HANA read-only through RFC, BAPI and OData, with every call audited. Made by w1ccc. Works with all engines.
+- [SchoolDigger MCP server](https://developer.schooldigger.com/mcp): Returns US K-12 school and district data: rankings, test scores, demographics, finance and outcomes. Made by SchoolDigger. Works with all engines.
+- [Scispot MCP server](https://mcp.scispot.io/): Searches lab samples, tracks experiments and analyzes lab data in Scispot. Made by Scispot. Works with all engines.
+- [SemanticOps MCP](https://github.com/maxanatsko/mcp-engine-public): Lets an agent read and change Power BI models and run DAX queries. Made by maxanatsko. Works with all engines.
+- [Senzing MCP server](https://senzing.com): Helps with Senzing entity resolution: data mapping, SDK code generation, docs search and error troubleshooting. Made by Senzing. Works with all engines.
+- [Sequentum MCP server](https://mcp.sequentum.com/mcp): Turns web content into structured data for agents through Sequentum. Made by Sequentum. Works with all engines.
 - [Sigma](https://help.sigmacomputing.com/docs/use-sigma-mcp-server): Query, search, and explore your data with Sigma. Made by Sigma Computing. Works with all engines.
+- [Sisense MCP server](https://docs.sisense.com/main/SisenseLinux/mcp-server.htm): Queries Sisense data in natural language and builds charts, dashboards and Pulse workflows. Made by Sisense. Works with all engines.
+- [SkyFi MCP server](https://skyfi.com/en/mcp): Searches, tasks and orders SkyFi satellite imagery and geospatial analytics. Made by SkyFi. Works with all engines.
+- [SourceMedium MCP server](https://sourcemedium.com/docs/ai-analyst/connect-an-ai-assistant): Query a SourceMedium commerce data warehouse, connected Shopify stores and ad accounts. Made by SourceMedium. Works with all engines.
+- [Spark History Server MCP](https://github.com/kubeflow/mcp-apache-spark-history-server): Lets an agent debug Apache Spark applications from the Spark History Server. Made by Kubeflow. Works with all engines.
+- [Stata MCP](https://github.com/SepineTam/mcp-for-stata): Lets an agent run Stata in its loop with safety controls. Made by SepineTam. Works with all engines.
 - [Statsig](https://api.statsig.com/v1/mcp): MCP server for Statsig API, interact with Statsig's feature flags, experiments, and analytics. Made by statsig.com (name checked by the MCP registry). Works with all engines.
+- [Steep MCP server](https://steep.app): Query metrics, targets, entities and team data in a Steep workspace. Made by Steep. Works with all engines.
+- [Stimulsoft MCP server](https://www.stimulsoft.io): Create, edit and export Stimulsoft reports and dashboards and save them to the Stimulsoft cloud. Made by Stimulsoft. Works with all engines.
+- [Streamkap MCP server](https://streamkap.com): Manage Streamkap change data capture pipelines, sources, destinations and transforms. Made by Streamkap. Works with all engines.
 - [Supermetrics Marketing Analytics](https://mcp.supermetrics.com/docs): Google Ads, Facebook Ads & 200+ marketing platforms. Made by Supermetrics. Works with all engines.
 - [ThoughtSpot](https://agent.thoughtspot.app/sse): MCP Server for ThoughtSpot, provides OAuth authentication and tools for querying data. Made by thoughtspot.app (name checked by the MCP registry). Works with all engines.
 - [ThoughtSpot Spotter](https://developers.thoughtspot.com/docs/mcp-integration#_add_mcp_server_to_the_mcp_clients_config): Your AI data analyst, from question to trusted insights. Made by ThoughtSpot. Works with all engines.
 - [thoughtspot/mcp-server](https://github.com/thoughtspot/mcp-server): The ThoughtSpot MCP Server. Made by thoughtspot. Works with all engines.
+- [Tilebox MCP server](https://tilebox.com/docs/ai/mcp): Query geospatial datasets, manage workflow jobs, deploy releases and search Tilebox docs. Made by Tilebox. Works with all engines.
+- [Trackingplan MCP server](https://www.trackingplan.com/docs/mcp-endpoint): Ask questions about analytics tracking data in Trackingplan, with the queries behind each answer shown. Made by Trackingplan. Works with all engines.
 - [unleash-mcp](https://github.com/Unleash/unleash-mcp): An MCP server for Unleash feature flagging server, and your new best coding buddy. Made by Unleash. Works with all engines.
+- [Userpilot MCP server](https://docs.userpilot.com/ai/userpilot-mcp-server): Read Userpilot product analytics, user and company insights, surveys, NPS, reports and dashboards. Made by Userpilot. Works with all engines.
+- [Vincario MCP server](https://mcp.vincario.com/mcp): Decode VINs and look up vehicle specs, stolen checks and valuations. Made by Vincario. Works with all engines.
 - [Vizro MCP Server](https://github.com/mckinsey/vizro): Creates interactive data visualizations, dashboards, and charts. Made by McKinsey. Works with all engines.
 - [Windsor.ai](https://windsor.ai/introducing-windsor-mcp/#method-1-using-claude-desktop-3): Connect Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads + 320 more. Made by Windsor.ai. Works with all engines.
 - [Wolfram](https://www.wolfram.com/artificial-intelligence/mcp-service/): Inject precise, real time computation and knowledge. Made by Wolfram Research. Works with all engines.
+- [Zebra BI MCP server](https://zebrabi.com/): Draw business data as interactive IBCS-style Zebra BI charts and tables. Made by Zebra BI. Works with all engines.
 
 ## Cloud and infrastructure
 
+- [1Panel MCP](https://github.com/1Panel-dev/mcp-1panel): Lets an agent manage servers through 1Panel. Made by 1Panel. Works with all engines.
 - [aap-mcp-server](https://github.com/ansible/aap-mcp-server): An MCP server from ansible. The research lists it under cloud providers and infrastructure. Made by ansible. Works with all engines.
 - [alibaba-cloud-ops-mcp-server](https://github.com/aliyun/alibaba-cloud-ops-mcp-server): AlibabaCloud CloudOps MCP Server. Made by aliyun. Works with all engines.
+- [American Cloud MCP server](https://americancloud.com/docs/mcp): Manage American Cloud VMs, Kubernetes, databases, storage, networks and DNS. Made by American Cloud. Works with all engines.
 - [AWS Marketplace](https://docs.aws.amazon.com/marketplace/latest/APIReference/marketplace-mcp-server.html): Discover, evaluate, and buy solutions for the cloud. Made by AWS Marketplace. Works with all engines.
+- [AWS Pricing Calculator MCP](https://github.com/aws-samples/sample-aws-pricing-calculator-mcp): Lets an agent create, read and update AWS Pricing Calculator estimates. Made by AWS. Works with all engines.
 - [awslabs/mcp](https://github.com/awslabs/mcp): 59 server directories found in the README today. Made by AWS. Works with all engines.
+- [Back4app MCP server](https://mcp.back4app.com/mcp): Deploy any containerised app to Back4app and get a live HTTPS address. Made by Back4app. Works with all engines.
 - [Cloudflare Developer Platform](https://www.support.cloudflare.com/): Build applications with compute, storage, and AI. Made by Cloudflare. Works with all engines.
+- [Coolify MCP](https://github.com/StuMason/coolify-mcp): Lets an agent manage a self-hosted Coolify PaaS: apps, deployments and servers. Made by StuMason. Works with all engines.
+- [cyon hosting MCP server](https://www.cyon.ch): Build and publish websites on cyon hosting, including sites, domains, databases, HTTPS and deployment. Made by cyon. Works with all engines.
+- [Devopness](https://github.com/devopness/devopness): Lets an agent deploy apps, infrastructure and CI/CD on any cloud through one MCP. Made by Devopness. Works with all engines.
+- [Diagram MCP Server](https://github.com/andrewmoshu/diagram-mcp-server): Makes infrastructure diagrams for AWS, Azure, GCP and Kubernetes. Made by andrewmoshu. Works with all engines.
 - [docker-mcp](https://github.com/QuantGeekDev/docker-mcp): A docker MCP Server (modelcontextprotocol). Made by QuantGeekDev. Works with all engines.
 - [Dokploy/mcp](https://github.com/Dokploy/mcp): The Official MCP package for Dokploy. Made by Dokploy. Works with all engines.
+- [Dynadot MCP server](https://www.dynadot.com/domain/mcp): Check availability, register and renew domains, and manage domains and DNS with Dynadot. Made by Dynadot. Works with all engines.
+- [Edgegap MCP server](https://edgegap.com): Deploy and operate multiplayer game servers on Edgegap's edge network. Made by Edgegap. Works with all engines.
+- [EdgeOne Makers MCP](https://github.com/TencentEdgeOne/edgeone-makers-mcp): Lets an agent deploy HTML to EdgeOne Makers and get a public URL. Made by Tencent EdgeOne. Works with all engines.
+- [ESXi MCP Server](https://github.com/bright8192/esxi-mcp-server): Lets an agent manage VMware ESXi and vCenter virtual machines. Made by bright8192. Works with all engines.
 - [fastly/mcp](https://github.com/fastly/mcp): Model Context Protocol (MCP) server for AI powered Fastly CDN management. Made by fastly. Works with all engines.
+- [FFxF MCP](https://github.com/ffxfnet/mcp): Lets an agent manage FFxF cloud VMs, databases, networks and runners. Made by FFxF. Works with all engines.
+- [Floci UI](https://github.com/floci-io/floci-ui): Provides a web console and MCP server for local AWS, Azure, GCP and OCI emulators. Made by floci-io. Works with all engines.
 - [flux-operator](https://github.com/controlplaneio-fluxcd/flux-operator): GitOps on Autopilot Mode. Made by controlplaneio-fluxcd. Works with all engines.
+- [Fly.io MCP server](https://mcp.fly.io): Manage Fly.io apps, Machines, volumes, secrets, Managed Postgres and Sprites, signed in with OAuth. Made by Fly.io. Works with all engines.
 - [flymcp](https://github.com/superfly/flymcp): MCP server for Fly.io CLI integration with Claude Desktop. Made by superfly. Works with all engines.
+- [fortrabbit MCP server](https://www.fortrabbit.com/mcp): Read and create apps and environments on the fortrabbit PHP hosting platform. Made by fortrabbit. Works with all engines.
 - [gke-mcp](https://github.com/GoogleCloudPlatform/gke-mcp): An MCP server from GoogleCloudPlatform. The research lists it under cloud providers and infrastructure. Made by GoogleCloudPlatform. Works with all engines.
 - [GoDaddy](https://developer.godaddy.com/mcp): Search domains and check availability. Made by GoDaddy. Works with all engines.
 - [Google Cloud Run](https://run.googleapis.com/mcp): Deploy applications to Cloud Run. Made by run.googleapis.com (name checked by the MCP registry). Works with all engines.
 - [Google Compute Engine](https://cloud.google.com/docs): MCP server for Google Compute Engine. Made by Google. Works with all engines.
 - [Google Kubernetes Engine](https://container.googleapis.com/mcp): Provides read access to your GKE and Kubernetes resources. Made by container.googleapis.com (name checked by the MCP registry). Works with all engines.
 - [google/mcp](https://github.com/google/mcp): List of Google's hosted servers (AlloyDB, BigQuery, Bigtable, Cloud Resource Manager, Cloud SQL, Compute Engine, Developer Knowledge, Firestore, Maps Grounding Lite, Security Operations, GKE, Spanner, Cloud Run, Cloud Storage) and open source ones. Made by Google. Works with all engines.
+- [Hostinger MCP](https://github.com/hostinger/mcp): Lets an agent manage Hostinger hosting, domains and other services through the Hostinger API. Made by Hostinger. Works with all engines.
 - [hostinger/api-mcp-server](https://github.com/hostinger/api-mcp-server): An MCP server from hostinger. The research lists it under cloud providers and infrastructure. Made by hostinger. Works with all engines.
 - [IBM/mcp](https://github.com/IBM/mcp): A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM. Made by IBM. Works with all engines.
+- [K8s MCP Server](https://github.com/reza-gholizade/k8s-mcp-server): Lets an agent inspect and manage Kubernetes cluster resources. Made by reza-gholizade. Works with all engines.
 - [kagent](https://github.com/kagent-dev/kagent): Cloud Native Agentic AI \| Discord. Made by kagent-dev. Works with all engines.
 - [kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server): Published in CNCF Landscape: A MCP server for Kubernetes. Made by rohitg00. Works with all engines.
+- [Linux MCP Server](https://github.com/rhel-lightspeed/linux-mcp-server): Lets an agent inspect, diagnose and troubleshoot Linux systems remotely. Made by Red Hat. Works with all engines.
+- [MCP K8s](https://github.com/silenceper/mcp-k8s): Lets an agent work with Kubernetes clusters. Made by silenceper. Works with all engines.
+- [MCP SSH Manager](https://github.com/bvisible/mcp-ssh-manager): Lets Claude Code, Codex and other clients run commands and transfer files over SSH with approval and an encrypted vault. Made by bvisible. Works with all engines.
 - [mcp-hetzner](https://github.com/dkruyt/mcp-hetzner): A Model Context Protocol (MCP) server for interacting with the Hetzner Cloud API. Made by dkruyt. Works with all engines.
 - [mcp-k8s-go](https://github.com/strowk/mcp-k8s-go): MCP server connecting to Kubernetes. Made by strowk. Works with all engines.
 - [mcp-proxy-for-aws](https://github.com/aws/mcp-proxy-for-aws): AWS MCP Proxy Server. Made by aws. Works with all engines.
+- [MikroMCP](https://github.com/AliKarami/MikroMCP): Lets an agent manage MikroTik RouterOS routers and SwOS switches with safeguards. Made by AliKarami. Works with all engines.
+- [MikroTik MCP](https://github.com/wiresage/mikrotik-mcp): Lets an agent manage MikroTik RouterOS devices. Made by WireSage. Works with all engines.
 - [mkp](https://github.com/StacklokLabs/mkp): MKP is a Model Context Protocol (MCP) server for Kubernetes. Made by StacklokLabs. Works with all engines.
+- [NetBox MCP Server](https://github.com/netboxlabs/netbox-mcp-server): Lets an agent read NetBox network data. Made by NetBox Labs. Works with all engines.
 - [Netlify](https://docs.netlify.com/build/build-with-ai/netlify-mcp-server/): Create, deploy, manage, and secure websites on Netlify. Made by Netlify. Works with all engines.
+- [Nodecraft MCP server](https://nodecraft.com): Manage Nodecraft game servers: start, stop, files, backups, console, players and settings. Made by Nodecraft. Works with all engines.
+- [Nuon MCP server](https://docs.nuon.co/guides/agents/overview): Let a coding agent inspect, deploy and troubleshoot software running in customers' cloud accounts. Made by Nuon. Works with all engines.
 - [openshift-mcp-server](https://github.com/openshift/openshift-mcp-server): Model Context Protocol (MCP) server for Kubernetes and OpenShift. Made by openshift. Works with all engines.
 - [oracle/mcp](https://github.com/oracle/mcp): Repository containing MCP (Model Context Protocol) servers that provides a suite of tools. Made by Oracle. Works with all engines.
+- [Porkbun MCP server](https://porkbun.com/mcp): Manages domains, DNS, SSL, hosting and Cloudflare settings through the Porkbun API. Made by Porkbun. Works with all engines.
 - [Port IO](https://docs.port.io/ai-interfaces/port-mcp-server/overview-and-installation): Search your context lake and safely run actions. Made by Port IO. Works with all engines.
 - [portainer-mcp](https://github.com/portainer/portainer-mcp): Official Portainer MCP server. Made by portainer. Works with all engines.
+- [Pressable MCP server](https://pressable.com/mcp/): Manages Pressable WordPress hosting: sites, backups, plugins, caching, domains and logs. Made by Pressable. Works with all engines.
+- [Proxmox MCP](https://github.com/GethosTheWalrus/proxmox-mcp): Lets an agent manage Proxmox. Made by GethosTheWalrus. Works with all engines.
+- [Proxmox MCP Server](https://github.com/ry-ops/proxmox-mcp-server): Lets an agent manage Proxmox VE with read-only mode and dry runs. Made by ry-ops. Works with all engines.
+- [ProxmoxMCP-Plus](https://github.com/im-xiangda-li/ProxmoxMCP-Plus): Lets an agent manage Proxmox VE virtual machines, containers, backups and snapshots. Made by im-xiangda-li. Works with all engines.
+- [Puter MCP server](https://puter.com): Lets agents work with Puter to manage files, websites, workers and more. Made by Puter. Works with all engines.
+- [Radar](https://github.com/skyhook-io/radar): Shows Kubernetes issues, topology and changes in a UI with a built-in MCP server for agents. Made by Skyhook. Works with all engines.
 - [render-mcp-server](https://github.com/render-oss/render-mcp-server): The Official Render MCP Server. Made by render-oss. Works with all engines.
+- [Rivet MCP server](https://rivet.dev/docs): Manages Rivet Cloud namespaces and actors, runs Code Mode and opens the Rivet Actor Inspector. Made by Rivet. Works with all engines.
 - [sevalla-hosting/mcp](https://github.com/sevalla-hosting/mcp): Official remote MCP server for the Sevalla public API. Made by sevalla-hosting. Works with all engines.
+- [Sherweb MCP server](https://helpdesk.sherweb.com/en-us/knowledge-base/articles/KA-05021): Manages subscriptions and orders on the Sherweb platform, with OpenID Connect sign-in. Made by Sherweb. Works with all engines.
 - [Spacelift](https://github.com/spacelift-io/spacectl): An MCP server that ships inside Spacelift. The source page says how to turn it on. Made by Spacelift. Works with all engines.
+- [Tailscale MCP](https://github.com/HexSleeves/tailscale-mcp): Lets an agent manage and monitor a Tailscale network. Made by HexSleeves. Works with all engines.
+- [Tenten MCP server](https://tenten.vn/vi/mcp): Search .VN and global domains, run WHOIS lookups, and manage Tenten domains and DNS. Made by Tenten. Works with all engines.
+- [tfmcp](https://github.com/nwiizo/tfmcp): Lets an agent read, plan and apply Terraform configurations. Made by nwiizo. Works with all engines.
+- [Tigris MCP server](https://mcp.storage.dev): Manage Tigris object storage buckets and objects. Made by Tigris. Works with all engines.
+- [Tiiny Host MCP server](https://tiiny.host/feature/agent-friendly/): Publish web pages as live websites on Tiiny Host, and list, update or delete sites. Made by Tiiny Host. Works with all engines.
+- [UniFi MCP](https://github.com/sirkirby/unifi-mcp): Lets an agent manage UniFi Network, Protect and Access through MCP. Made by sirkirby. Works with all engines.
+- [UniFi MCP Server](https://github.com/enuno/unifi-mcp-server): Lets an agent manage UniFi networks through the official API. Made by enuno. Works with all engines.
+- [VMware AIops](https://github.com/vmware-skills/VMware-AIops): Lets an agent manage VMware vCenter and ESXi virtual machines with policy checks and audit logs. Made by vmware-skills. Works with all engines.
+- [Volcengine MCP Servers](https://github.com/volcengine/mcp-server): Lets an agent use Volcengine cloud services through a set of official MCP servers. Made by Volcengine. Works with all engines.
+- [VPSnet MCP server](https://www.vpsnet.com): Manage VPSnet servers, apps, private networks and Functions. Made by VPSnet. Works with all engines.
 - [vultr-mcp](https://github.com/vultr/vultr-mcp): An MCP server from vultr. The research lists it under cloud providers and infrastructure. Made by vultr. Works with all engines.
+- [Wodby MCP server](https://wodby.com/mcp): Deploy, diagnose and operate apps on the Wodby DevOps platform. Made by Wodby. Works with all engines.
 
 ## Monitoring and errors
 
 - [agentops-mcp](https://github.com/AgentOps-AI/agentops-mcp): An MCP server from AgentOps-AI. The research lists it under observability, incidents and LLM tracing. Made by AgentOps-AI. Works with all engines.
+- [Alibaba Cloud Observability MCP](https://github.com/aliyun/alibabacloud-observability-mcp-server): Lets an agent query Alibaba Cloud observability data. Made by Alibaba Cloud. Works with all engines.
+- [Apitally MCP server](https://docs.apitally.io/agents/mcp-server): Analyze API metrics, request logs and traces, and manage apps and alerts in Apitally. Made by Apitally. Works with all engines.
 - [appsignal-mcp](https://github.com/appsignal/appsignal-mcp): AppSignal MCP protocol server. Made by appsignal. Works with all engines.
+- [elmah.io MCP server](https://mcp.elmah.io/): Search logs, investigate errors, check deployments and monitor uptime for an elmah.io organisation. Made by elmah.io. Works with all engines.
 - [firehydrant-mcp](https://github.com/freshworks-oss/firehydrant-mcp): Official FireHydrant MCP server. Made by freshworks-oss. Works with all engines.
+- [Globalping MCP Server](https://github.com/jsdelivr/globalping-mcp-server): Lets an agent run ping, traceroute and other network checks from locations worldwide. Made by jsDelivr (Globalping). Works with all engines.
 - [Google Cloud Monitoring](https://monitoring.googleapis.com/mcp): Gain visibility into the performance, availability, and health of your apps and infrastructure. Made by monitoring.googleapis.com (name checked by the MCP registry). Works with all engines.
 - [incident.io](https://docs.incident.io/ai/remote-mcp): See and manage everything in incident.io. Made by incident.io. Works with all engines.
+- [Instatus MCP server](https://instatus.com/help/mcp): Manage status pages, incidents, monitors, uptime, maintenance windows and on-call on Instatus. Made by Instatus. Works with all engines.
 - [Jam](https://jam.dev/docs/debug-a-jam/mcp): Record screen and collect automatic context for issues. Made by Jam. Works with all engines.
+- [Kubeshark](https://github.com/kubeshark/kubeshark): Lets agents query Kubernetes network traffic indexed with full cluster context. Made by Kubeshark. Works with all engines.
+- [Langfuse MCP](https://github.com/avivsinai/langfuse-mcp): Lets an agent query Langfuse traces to debug LLM apps. Made by avivsinai. Works with all engines.
 - [last9-mcp-server](https://github.com/last9/last9-mcp-server): Last9 MCP Server. Made by last9. Works with all engines.
+- [Log Analyzer with MCP](https://github.com/awslabs/Log-Analyzer-with-MCP): Lets an agent search, analyse and correlate AWS CloudWatch Logs. Made by AWS. Works with all engines.
+- [LogChef](https://github.com/mr-karan/logchef): Lets an agent search and analyze logs in ClickHouse, VictoriaLogs and Loki through MCP. Made by mr-karan. Works with all engines.
 - [logfire-mcp](https://github.com/pydantic/logfire-mcp): The Logfire MCP Server is here.:tada:. Made by pydantic. Works with all engines.
 - [loki-mcp](https://github.com/grafana/loki-mcp): An MCP ( Model Context Protocol ) Server for Grafana Loki. Made by grafana. Works with all engines.
 - [mcp-server-langfuse](https://github.com/langfuse/mcp-server-langfuse): Model Context Protocol (MCP) Server for Langfuse Prompt Management. Made by langfuse. Works with all engines.
 - [mcp-server-raygun](https://github.com/MindscapeHQ/mcp-server-raygun): Give your AI coding assistants access to Raygun so they can investigate, explain, and help resolve errors for you. Made by MindscapeHQ. Works with all engines.
+- [Metoro MCP Server](https://github.com/metoro-io/metoro-mcp-server): Lets an agent query Metoro observability data about Kubernetes services. Made by Metoro. Works with all engines.
 - [mezmo-mcp](https://github.com/mezmo/mezmo-mcp): Mezmo MCP: A remote Model Context Provider (MCP) for AI assistants and IDEs to interact with the Mezmo observability. Made by mezmo. Works with all engines.
+- [Monoscope](https://github.com/monoscope-tech/monoscope): Stores logs, traces and metrics in S3-compatible buckets and lets an agent query them in natural language through MCP. Made by Monoscope. Works with all engines.
+- [Netdata](https://github.com/netdata/netdata): Lets an agent query full-stack infrastructure metrics, logs and alerts collected by Netdata. Made by Netdata. Works with all engines.
 - [newrelic/mcp-server](https://github.com/newrelic/mcp-server): An MCP server from newrelic. The research lists it under observability, incidents and LLM tracing. Made by newrelic. Works with all engines.
+- [OnlineOrNot MCP server](https://onlineornot.com/): Monitors websites, APIs, browser flows and scheduled jobs, and manages status pages in OnlineOrNot. Made by OnlineOrNot. Works with all engines.
 - [opentelemetry-mcp-server](https://github.com/traceloop/opentelemetry-mcp-server): Unified MCP server for querying OpenTelemetry traces across multiple backends. Made by traceloop. Works with all engines.
+- [Perfetto MCP](https://github.com/antarikshc/perfetto-mcp): Answers questions from Perfetto traces in natural language. Made by antarikshc. Works with all engines.
+- [Phare MCP server](https://phare.io/mcp): Manages uptime monitoring, incidents and status pages for a Phare organization. Made by Phare. Works with all engines.
 - [Phoenix](https://github.com/Arize-ai/phoenix): AI Observability & Evaluation. Made by Arize-ai. Works with all engines.
+- [Prometheus MCP](https://github.com/prometheus/prometheus-mcp): Lets an agent query Prometheus metrics. Made by Prometheus. Works with all engines.
 - [splunk-mcp-server2](https://github.com/splunk/splunk-mcp-server2): Unofficial. Splunk MCP server. Implemented in Python and TypeScript/JS. Made by splunk. Works with all engines.
+- [SquaredUp MCP server](https://docs.squaredup.com): Query and manage SquaredUp dashboards, data streams, the knowledge graph and KPIs (US region). Made by SquaredUp. Works with all engines.
+- [UptimeRobot MCP server](https://uptimerobot.com): Create monitors, triage incidents and query uptime stats for websites, APIs and servers. Made by UptimeRobot. Works with all engines.
+- [Zabbix MCP Server](https://github.com/mpeirone/zabbix-mcp-server): Lets an agent use the Zabbix monitoring API, with a read-only mode. Made by mpeirone. Works with all engines.
+- [Zabbix MCP Server (initMAX)](https://github.com/initMAX/zabbix-mcp-server): Lets an agent use the full Zabbix API across several servers. Made by initMAX. Works with all engines.
 
 ## Security
 
+- [APKTool MCP Server](https://github.com/zinja-coder/apktool-mcp-server): Lets an agent decode and rebuild Android APKs with APKTool for reverse engineering. Made by zinja-coder. Works with all engines.
+- [Arkana](https://github.com/JameZUK/Arkana): Gives an agent 250+ binary and malware analysis tools for reverse engineering and threat research. Made by JameZUK. Works with all engines.
+- [Binary Ninja Headless MCP](https://github.com/mrphrazer/binary-ninja-headless-mcp): Gives an agent reverse engineering tools through headless Binary Ninja. Made by mrphrazer. Works with all engines.
 - [binary\_ninja\_mcp](https://github.com/fosdickio/binary_ninja_mcp): A Binary Ninja plugin containing a MCP server that enables integration with your favorite LLM/MCP client. Made by fosdickio. Works with all engines.
+- [BLA](https://github.com/qybaihe/bla): Protects JS/TS, Electron, WASM, Python and native binaries from reverse engineering through an MCP server and CLI. Made by qybaihe. Works with all engines.
+- [BloodHound MCP](https://github.com/mwnickerson/bloodhound_mcp): Lets an agent query BloodHound data. Made by mwnickerson. Works with all engines.
+- [Bug Bounties](https://github.com/lissy93/bug-bounties): Lets an agent look up more than 3,000 active bug bounty and vulnerability disclosure programs through an MCP server or API. Made by lissy93. Works with all engines.
 - [bugsy](https://github.com/mobb-dev/bugsy): Automatic security vulnerability remediation for your code. Made by mobb-dev. Works with all engines.
+- [Burp AI Agent](https://github.com/six2dez/burp-ai-agent): Adds MCP tools and AI-assisted scanning to Burp Suite for authorised web security testing. Made by six2dez. Works with all engines.
+- [BurpMCP Ultra](https://github.com/Cy-S3c/BurpMCP-Ultra): Lets an agent drive Burp Suite Professional for authorised web security testing: proxy, scanner, fuzzing and recon. Made by Cy-S3c. Works with all engines.
+- [Caido MCP Server](https://github.com/c0tton-fluff/caido-mcp-server): Lets an agent browse and analyse HTTP traffic in the Caido proxy. Made by c0tton-fluff. Works with all engines.
 - [Clerk](https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server): Add authentication, organizations, and billing. Made by Clerk. Works with all engines.
+- [CodeBadger](https://github.com/qcri/codebadger): Gives agents queryable access to code structure and data flow. Made by QCRI. Works with all engines.
+- [CrowdSentinels AI MCP](https://github.com/thomasxm/CrowdSentinels-AI-MCP): Lets an agent hunt threats and respond to incidents across SIEM, event logs, packet captures and endpoints. Made by thomasxm. Works with all engines.
+- [CVE MCP Server](https://github.com/mukul975/cve-mcp-server): Gives an agent 27 security tools across CVE, EPSS, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal and more. Made by mukul975. Works with all engines.
+- [cve.now](https://github.com/sazabi/cve.now): Lets an agent look up vulnerabilities from a merged CVE, GHSA, OSV, CISA KEV and EPSS feed. Made by Sazabi. Works with all engines.
+- [CyberChef API MCP](https://github.com/slouchd/cyberchef-api-mcp-server): Lets an agent run CyberChef operations for encoding and decoding data. Made by slouchd. Works with all engines.
+- [CyberChef MCP](https://github.com/doublegate/CyberChef-MCP): Lets an agent run CyberChef operations. Made by doublegate. Works with all engines.
 - [cycode-cli](https://github.com/cycodehq/cycode-cli): Boost security in your dev lifecycle via SAST, SCA, Secrets & IaC scanning. Made by cycodehq. Works with all engines.
 - [DataGrail](https://docs.datagrail.io/docs/vera/vera-mcp/introduction-and-use): Secure AI orchestration for privacy. Made by DataGrail, Inc.. Works with all engines.
+- [Descope MCP server](https://docs.descope.com/mcp): Manage Descope authentication projects, flows, users and tenants. Made by Descope. Works with all engines.
+- [Didit MCP server](https://didit.me): Run KYC, KYB, AML screening, age, phone and email verification and transaction monitoring with Didit. Made by Didit. Works with all engines.
+- [dnSpy MCP Extension](https://github.com/KernelErr/dnSpy.Extension.MCP): Lets an agent inspect .NET assemblies in dnSpy. Made by KernelErr. Works with all engines.
+- [DnSpy MCP Server Extension](https://github.com/AgentSmithers/DnSpy-MCPserver-Extension): Lets an agent inspect .NET assemblies in dnSpyEx. Made by AgentSmithers. Works with all engines.
+- [DocSentinel](https://github.com/arthurpanhku/DocSentinel): Lets an agent assess security questionnaires, documents and reports for risk and compliance. Made by arthurpanhku. Works with all engines.
 - [dopplerhq/mcp-server](https://github.com/dopplerhq/mcp-server): An MCP server from dopplerhq. The research lists it under security scanning, secrets, identity and reverse engineering. Made by dopplerhq. Works with all engines.
 - [EnterpriseMCP](https://github.com/microsoft/EnterpriseMCP): An MCP server from microsoft. The research lists it under security scanning, secrets, identity and reverse engineering. Made by microsoft. Works with all engines.
+- [Ghidra Headless MCP](https://github.com/mrphrazer/ghidra-headless-mcp): Lets an agent reverse-engineer binaries with headless Ghidra. Made by mrphrazer. Works with all engines.
+- [Ghidra MCP](https://github.com/bethington/ghidra-mcp): Lets an agent drive Ghidra for reverse engineering with 200+ MCP tools. Made by bethington. Works with all engines.
+- [GhidraMCP](https://github.com/13bm/GhidraMCP): Lets an agent use Ghidra for reverse engineering over a socket. Made by 13bm. Works with all engines.
 - [GhidraMCP](https://github.com/LaurieWired/GhidraMCP): MCP Server for Ghidra. Made by LaurieWired. Works with all engines.
+- [GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP): Lets an agent drive the Ghidra reverse engineering tool through a native MCP extension. Made by symgraph. Works with all engines.
+- [h1-brain](https://github.com/PatrikFehrenbach/h1-brain): Connects agents to HackerOne data for authorised bug bounty work. Made by PatrikFehrenbach. Works with all engines.
 - [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai): HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously. Made by 0x4m4. Works with all engines.
+- [IDA MCP](https://github.com/Captain-AI-Hub/IDA-MCP): Lets an agent use IDA Pro. Made by Captain-AI-Hub. Works with all engines.
+- [IDA MCP RS](https://github.com/blacktop/ida-mcp-rs): Lets an agent analyze binaries with headless IDA Pro. Made by blacktop. Works with all engines.
+- [IDA MCP Server](https://github.com/HexRaysSA/ida-mcp): Lets an agent inspect and annotate binaries in IDA Pro. Made by Hex-Rays. Works with all engines.
+- [IDA Multi MCP](https://github.com/MeroZemory/ida-multi-mcp): Lets an agent analyze several binaries in IDA Pro at once through one MCP endpoint. Made by MeroZemory. Works with all engines.
+- [IIDA MCP](https://github.com/saileaxh/iida-mcp): Lets an agent use IDA Pro for reverse engineering. Made by saileaxh. Works with all engines.
+- [Infinite Gen 5](https://github.com/Minglink/dsh-infinite-gen-5): Automates binary reverse engineering with Ghidra and x64dbg through an MCP server. Made by Minglink. Works with all engines.
+- [ipapi.is MCP server](https://ipapi.is/): Look up IP intelligence: VPN, proxy, Tor and datacenter detection, abuser data, reverse DNS, ASN and geolocation. Made by ipapi.is. Works with all engines.
+- [JADX Headless MCP](https://github.com/1013503897/jadx-headless-mcp): Lets an agent statically analyse Android APKs with jadx. Made by 1013503897. Works with all engines.
+- [JADX MCP Server](https://github.com/zinja-coder/jadx-mcp-server): Lets an agent work with the JADX decompiler to analyse and reverse engineer Android apps for security review. Made by zinja-coder. Works with all engines.
 - [jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp): Plugin for JADX to integrate MCP server. Made by zinja-coder. Works with all engines.
+- [JEB MCP](https://github.com/flankerhqd/jebmcp): Lets an agent use the JEB decompiler. Made by flankerhqd. Works with all engines.
+- [JumpCloud MCP server](https://mcp.jumpcloud.com/v1): Manage JumpCloud directory, identity and device resources through its API. Made by JumpCloud. Works with all engines.
+- [Keycloak MCP (ChristophEnglisch)](https://github.com/ChristophEnglisch/keycloak-model-context-protocol): Lets an agent manage Keycloak users and realms. Made by ChristophEnglisch. Works with all engines.
+- [Keycloak MCP Server (sshaaf)](https://github.com/sshaaf/keycloak-mcp-server): Lets an agent manage Keycloak users, realms, clients and roles. Made by sshaaf. Works with all engines.
 - [Malwarebytes](https://help.malwarebytes.com/hc/en-us/articles/47985341083675-Using-Malwarebytes-in-Claude): Check links, phones, and emails for scams. Made by Malwarebytes. Works with all engines.
+- [MCP Kali Server](https://github.com/Wh0am123/MCP-Kali-Server): Connects an agent to a Kali Linux machine to run security tools for authorised penetration testing. Made by Wh0am123. Works with all engines.
+- [MCP ZAP Server](https://github.com/dtkmn/mcp-zap-server): Lets an agent run guided OWASP ZAP web security scans and read findings. Made by dtkmn. Works with all engines.
 - [mcp-contrast](https://github.com/Contrast-Security-OSS/mcp-contrast): MCP Server for Contrast Security. Made by Contrast-Security-OSS. Works with all engines.
 - [mcp-panther](https://github.com/panther-labs/mcp-panther): Write detections, investigate alerts, and query logs from your favorite AI agents. Made by panther-labs. Works with all engines.
 - [mcp-security](https://github.com/google/mcp-security): An MCP server from google. The research lists it under security scanning, secrets, identity and reverse engineering. Made by google. Works with all engines.
 - [mcp-shodan](https://github.com/w0h1v/mcp-shodan): MCP server for Shodan, search internet connected devices, IP reconnaissance, DNS lookups, and CVE/CPE vulnerability. Made by w0h1v. Works with all engines.
 - [mcp-virustotal](https://github.com/w0h1v/mcp-virustotal): MCP server for VirusTotal API, analyze URLs, files, IPs, and domains with comprehensive security reports. Made by w0h1v. Works with all engines.
+- [MetasploitMCP](https://github.com/GH05TCREW/MetasploitMCP): Lets an agent run Metasploit Framework modules, payloads and sessions for authorised penetration testing. Made by GH05TCREW. Works with all engines.
 - [Microsoft Sentinel data exploration](https://sentinel.microsoft.com/mcp/data-exploration): Find relevant security data from Sentinel data lake for building effective agents. More:aka.ms/s/de. Made by microsoft.com (name checked by the MCP registry). Works with all engines.
+- [Moderation API MCP server](https://docs.moderationapi.com): Run a Moderation API account: review queues, authors, policies, wordlists and analytics. Made by Moderation API. Works with all engines.
+- [OPNsense MCP](https://github.com/vespo92/OPNSenseMCP): Lets an agent manage an OPNsense firewall as infrastructure as code. Made by vespo92. Works with all engines.
+- [Pentest MCP](https://github.com/DMontgomery40/pentest-mcp): Gives professional pentesters nmap, gobuster, nikto, John the Ripper and more through MCP. Made by DMontgomery40. Works with all engines.
+- [Pentest-Tools.com MCP server](https://mcp.pentest-tools.com/mcp): Runs security scans and manages findings and reports in Pentest-Tools.com. Made by Pentest-Tools.com. Works with all engines.
+- [Prembly MCP server](https://prembly.com/): Runs identity verification, compliance and fraud detection checks through Prembly. Made by Prembly. Works with all engines.
 - [purple-mcp](https://github.com/sentinel-one/purple-mcp): Access SentinelOne's Purple AI and security services through the Model Context Protocol (MCP). Made by sentinel-one. Works with all engines.
+- [pyghidra-mcp](https://github.com/clearbluejar/pyghidra-mcp): Lets an agent analyze binaries with Ghidra from the command line. Made by clearbluejar. Works with all engines.
 - [radare2-mcp](https://github.com/radareorg/radare2-mcp): MCP stdio server for radare2. Made by radareorg. Works with all engines.
+- [RE MCP](https://github.com/jtsylve/re-mcp): Lets an agent run IDA Pro and Ghidra headless for reverse engineering. Made by jtsylve. Works with all engines.
+- [ReVA](https://github.com/cyberkaida/reverse-engineering-assistant): Lets an agent analyze binaries in Ghidra for reverse engineering. Made by cyberkaida. Works with all engines.
+- [Reversecore MCP](https://github.com/sjkim1127/Reversecore_MCP): Lets an agent do reverse engineering, malware analysis and forensics with Radare2, YARA and related tools. Made by sjkim1127. Works with all engines.
+- [Robtex MCP server](https://mcp.robtex.com/mcp): Looks up DNS, IP, AS and domain reputation data, plus Lightning Network data, across 44 tools. Made by Robtex. Works with all engines.
+- [Seal Security MCP server](https://app.sealsecurity.io): Scans projects for vulnerabilities, searches sealed packages and manages sealing rules and reports. Made by Seal Security. Works with all engines.
 - [secops-mcp](https://github.com/securityfortech/secops-mcp): All in one security testing toolbox that brings together popular open source tools through a single MCP interface. Made by securityfortech. Works with all engines.
+- [Security Detections MCP](https://github.com/MHaggis/Security-Detections-MCP): Helps defenders search, write and review security detection rules from an agent. Made by MHaggis. Works with all engines.
 - [slither-mcp](https://github.com/trailofbits/slither-mcp): MCP server for Slither static analysis of Solidity smart contracts. Made by trailofbits. Works with all engines.
 - [Snyk](https://github.com/snyk/snyk-ls): Language Server used by IDEs as Snyk Backend for Frontends. Made by Snyk. Works with all engines.
 - [stackhawk-mcp](https://github.com/stackhawk/stackhawk-mcp): An MCP server from stackhawk. The research lists it under security scanning, secrets, identity and reverse engineering. Made by stackhawk. Works with all engines.
 - [Stytch](https://stytch.com/docs/workspace-management/stytch-mcp): Manage your Stytch Project. Made by Stytch. Works with all engines.
 - [trivy-mcp](https://github.com/aquasecurity/trivy-mcp): Trivy plugin for starting an MCP server. Made by aquasecurity. Works with all engines.
 - [vet](https://github.com/safedep/vet): Protect against malicious open source packages. Made by safedep. Works with all engines.
+- [Wazuh MCP Server](https://github.com/gensecaihq/Wazuh-MCP-Server): Lets an agent triage Wazuh alerts, hunt threats and check compliance. Made by gensecaihq. Works with all engines.
+- [Wireshark MCP](https://github.com/bx33661/Wireshark-MCP): Lets an agent analyze packet capture files and answer questions about the traffic. Made by bx33661. Works with all engines.
+- [WorkOS MCP server](https://workos.com/docs/mcp): Manage a WorkOS workspace: organisations, users, SSO, Directory Sync and AuthKit. Made by WorkOS. Works with all engines.
+- [x64dbg MCP](https://github.com/SetsunaYukiOvO/x64dbg-mcp): Lets AI agents control the x64dbg debugger over JSON-RPC. Made by SetsunaYukiOvO. Works with all engines.
+- [x64Dbg MCP Server](https://github.com/AgentSmithers/x64DbgMCPServer): Lets Claude, Windsurf or Cursor drive the x64dbg debugger. Made by AgentSmithers. Works with all engines.
+- [x64dbg MCP Server](https://github.com/duty1g/x64dbg-mcp-server): Exposes the x64dbg debugger to agents over MCP. Made by duty1g. Works with all engines.
+- [x64dbgMCP](https://github.com/Wasdubya/x64dbgMCP): Lets an agent control x64dbg and x32dbg debuggers. Made by Wasdubya. Works with all engines.
 - [zeropath-mcp-server](https://github.com/ZeroPathAI/zeropath-mcp-server): Open source MCP server for querying ZeroPath security issues, patches, and scans using Claude, Cursor, Windsurf. Made by ZeroPathAI. Works with all engines.
 
 ## Sandboxes and code execution
@@ -252,256 +681,908 @@
 - [blaxel-mcp-server](https://github.com/blaxel-ai/blaxel-mcp-server): An MCP server from blaxel-ai. The research lists it under sandboxes and code execution. Made by blaxel-ai. Works with all engines.
 - [code-sandbox-mcp](https://github.com/Automata-Labs-team/code-sandbox-mcp): An MCP server to create secure code sandbox environment for executing code within Docker containers. Made by Automata-Labs-team. Works with all engines.
 - [E2B Code Interpreter (Docker MCP)](https://github.com/e2b-dev/code-interpreter): Executes arbitrary Python and Node.js code inside secure ephemeral cloud microVMs. Made by E2B. Works with all engines.
+- [MCP JS](https://github.com/r33drichards/mcp-js): Runs agent JavaScript in a sandboxed V8 isolate with policy-gated host access. Made by r33drichards. Works with all engines.
 - [microsandbox](https://github.com/superradcompany/microsandbox): Easy, fast, programmable and local first microVM runtime and library. Made by superradcompany. Works with all engines.
 - [Modal MCP Server](https://github.com/george-bobby/mcp-modal): Deploys serverless cloud functions and triggers GPU workloads on Modal infrastructure. Made by george-bobby. Works with all engines.
 - [node-code-sandbox-mcp](https://github.com/alfonsograziano/node-code-sandbox-mcp): A Node.js-based Model Context Protocol server that spins up disposable Docker containers. Made by alfonsograziano. Works with all engines.
 - [riza-mcp](https://github.com/riza-io/riza-mcp): An MCP server from riza-io. The research lists it under sandboxes and code execution. Made by riza-io. Works with all engines.
+- [Windows Sandbox MCP](https://github.com/shanselman/sandbox-mcp): Lets an agent create throwaway Windows Sandbox machines through MCP or a CLI to install and test apps. Made by shanselman. Works with all engines.
 - [yepcode/mcp-server-js](https://github.com/yepcode/mcp-server-js): MCP server that exposes YepCode processes as callable tools for AI platforms. Made by yepcode. Works with all engines.
 
 ## Browsers and scraping
 
+- [Agent Browser MCP](https://github.com/Azheyc/agent-browser-mcp): Lets an agent operate a real Chrome browser with page scans, CDP, screenshots and physical input. Made by Azheyc. Works with all engines.
+- [Auto Browser](https://github.com/LvcidPsyche/auto-browser): Gives an agent a real browser with a person able to step in. Made by LvcidPsyche. Works with all engines.
+- [axuse](https://github.com/ctoldigital/axuse): Gives agents browser and computer use through the accessibility tree over Chrome DevTools Protocol instead of screenshots. Made by ctoldigital. Works with all engines.
+- [Browser Control MCP](https://github.com/eyalzh/browser-control-mcp): Lets an agent control your Firefox browser through an extension. Made by eyalzh. Works with all engines.
 - [browser-use-mcp-server](https://github.com/kontext-security/browser-use-mcp-server): Browse the web, directly from Cursor etc. Made by kontext-security. Works with all engines.
+- [Browserless MCP server](https://docs.browserless.io/mcp/browserless-mcp-server/setup): Automate hosted browsers for scraping, screenshots and PDF generation. Made by Browserless. Works with all engines.
+- [BrowserMCP](https://github.com/jackwener/BrowserMCP): Connects agents to your logged-in Chrome with a persistent JavaScript workspace, browser automation and reusable site adapters. Made by jackwener. Works with all engines.
 - [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp): Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser. Made by BrowserMCP. Works with all engines.
+- [CDP Bridge MCP](https://github.com/Unagi-cq/cdp-bridge-mcp): Lets one agent workspace operate several signed-in Chrome profiles. Made by Unagi-cq. Works with all engines.
+- [Charlotte](https://github.com/TickTockBent/charlotte): Gives agents a token-efficient, structured view of web pages for browsing. Made by TickTockBent. Works with all engines.
+- [Comet MCP](https://github.com/hanzili/comet-mcp): Connects an agent to the Perplexity Comet browser. Made by hanzili. Works with all engines.
 - [crawl4ai](https://github.com/unclecode/crawl4ai): Open source web crawler and scraper for LLMs and AI agents: any website into clean, LLM ready Markdown. Made by unclecode. Works with all engines.
 - [Decodo/mcp-server](https://github.com/Decodo/mcp-server): The Decodo MCP server which enables MCP clients to interface with services. Made by Decodo. Works with all engines.
+- [DrissionPage MCP](https://github.com/jumodada/Drissionpage-MCP-Server): Lets an agent automate a browser with DrissionPage. Made by jumodada. Works with all engines.
+- [DrissionPage MCP](https://github.com/wxhzhwxhzh/DrissionPageMCP): Lets an agent automate a browser with DrissionPage. Made by wxhzhwxhzh. Works with all engines.
 - [fetch-mcp](https://github.com/zcaceres/fetch-mcp): A flexible HTTP fetching Model Context Protocol server. Made by zcaceres. Works with all engines.
+- [Fetcher MCP](https://github.com/jae-jae/fetcher-mcp): Fetches web page content with a headless Playwright browser. Made by jae-jae. Works with all engines.
+- [Firefox MCP](https://github.com/mozilla/firefox-mcp): Lets AI agents browse the web and debug pages with Firefox. Made by Mozilla. Works with all engines.
+- [Flyto Core](https://github.com/flytohub/flyto-core): Records browser automation runs with replayable evidence so you can check that an agent really finished a task. Made by Flyto. Works with all engines.
+- [Geekflare MCP server](https://geekflare.com/mcp/): Run web scraping, search, screenshots and website checks with Geekflare's API. Made by Geekflare. Works with all engines.
+- [Geonode MCP server](https://geonode.com): Extract web pages, crawl websites, discover URLs and search the web through Geonode. Made by Geonode. Works with all engines.
+- [Glance](https://github.com/DebugBase/glance): Lets Claude Code navigate, click, screenshot and test in a browser. Made by DebugBase. Works with all engines.
+- [Huashu Chrome](https://github.com/alchaincyf/huashu-chrome): Lets Claude Code, Codex, Cursor or Gemini CLI drive your own Chrome with your existing logins through MCP and an extension. Made by alchaincyf. Works with all engines.
 - [hyperbrowserai/mcp](https://github.com/hyperbrowserai/mcp): A MCP server implementation for hyperbrowser. Made by hyperbrowserai. Works with all engines.
+- [Kernel MCP server](https://www.kernel.sh/docs/reference/mcp-server): Lets an agent use websites in a Kernel cloud browser: navigate, sign in, fill forms and download files. Made by Kernel. Works with all engines.
+- [Kitsune](https://github.com/junyeong-nero/kitsune): Lets an agent use the Firefox you already have open through an add-on. Made by junyeong-nero. Works with all engines.
 - [Lightpanda browser](https://github.com/lightpanda-io/browser): Lightpanda: the headless browser designed for AI and automation. Made by Lightpanda. Works with all engines.
+- [MCP Browser Agent](https://github.com/imprvhub/mcp-browser-agent): Lets Claude Desktop drive a browser on its own. Made by imprvhub. Works with all engines.
+- [MCP Pointer](https://github.com/etsd-tech/mcp-pointer): Lets you point at a DOM element in the browser so the coding agent sees what you mean. Made by etsd-tech. Works with all engines.
+- [MCP Read Website Fast](https://github.com/just-every/mcp-read-website-fast): Reads web pages and turns them into Markdown for agents. Made by just-every. Works with all engines.
 - [mcp-browser-use](https://github.com/Saik0s/mcp-browser-use): An MCP server from Saik0s. The research lists it under browsers, web automation and scraping. Made by Saik0s. Works with all engines.
 - [mcp-chrome](https://github.com/hangwin/mcp-chrome): Chrome MCP Server is a Chrome extension based Model Context Protocol (MCP) server that exposes your Chrome browser. Made by hangwin. Works with all engines.
 - [mcp-playwright](https://github.com/executeautomation/mcp-playwright): Playwright Model Context Protocol Server, Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE. Made by executeautomation. Works with all engines.
 - [mcp-selenium](https://github.com/angiejones/mcp-selenium): An MCP implementation for Selenium WebDriver. Made by angiejones. Works with all engines.
 - [notte](https://github.com/nottelabs/notte): Cloud browser infrastructure and web automation platform for your AI and coding agents. Made by nottelabs. Works with all engines.
 - [olostep-mcp-server](https://github.com/olostep/olostep-mcp-server): MCP server for Olostep, the web scraping, crawling, and search infrastructure used by top AI companies. Made by olostep. Works with all engines.
+- [OpenDia](https://github.com/aeonfun/opendia): Connects your Chrome, Arc or Firefox to AI models over MCP so an agent can browse and act in your browser. Made by aeonfun. Works with all engines.
+- [Pagecast](https://github.com/mcpware/pagecast): Lets an agent record a browser page as a GIF or video. Made by mcpware. Works with all engines.
 - [playwright-mcp](https://github.com/cloudflare/playwright-mcp): Playwright MCP fork that works with Cloudflare Browser Rendering. Made by cloudflare. Works with all engines.
 - [puppeteer-mcp-server](https://github.com/merajmehrabi/puppeteer-mcp-server): This MCP server provides browser automation capabilities through Puppeteer, allowing interaction with both new browser. Made by merajmehrabi. Works with all engines.
+- [Real Browser MCP](https://github.com/ofershap/real-browser-mcp): Lets an agent control your real browser with its existing logins through an extension. Made by ofershap. Works with all engines.
+- [Safari MCP](https://github.com/achiya-automation/safari-mcp): Lets an agent automate Safari on macOS while keeping logins. Made by achiya-automation. Works with all engines.
 - [scrapeless-mcp-server](https://github.com/scrapeless-ai/scrapeless-mcp-server): Scrapeless Mcp Server. Made by scrapeless-ai. Works with all engines.
 - [scrapfly-mcp](https://github.com/scrapfly/scrapfly-mcp): Official Scrapfly MCP server for Cursor, Claude Desktop, and any MCP compatible client. Made by scrapfly. Works with all engines.
+- [ScrapingBee MCP server](https://www.scrapingbee.com/mcp/): Scrapes web pages, runs Google, Amazon, Walmart and YouTube searches and extracts data through the ScrapingBee API. Made by ScrapingBee. Works with all engines.
+- [Screenshot Website Fast](https://github.com/just-every/mcp-screenshot-website-fast): Takes webpage screenshots sized for an agent to read. Made by Just Every. Works with all engines.
 - [skyvern](https://github.com/Skyvern-AI/skyvern): Automate browser based workflows with AI. Made by Skyvern-AI. Works with all engines.
+- [Spider MCP server](https://spider.cloud/mcp): Crawl and scrape websites, search the web and automate browsers through Spider's cloud. Made by Spider. Works with all engines.
 - [spider-cloud-mcp-server](https://github.com/spider-rs/spider-cloud-mcp-server): MCP server for the Spider Cloud web crawling and scraping API. Made by spider-rs. Works with all engines.
+- [Turbo Browser MCP](https://github.com/Tthanh2k6/turbo-browser-mcp): Lets an agent drive Playwright with fewer turns, form filling and a submit guard. Made by Tthanh2k6. Works with all engines.
+- [Ui.Vision RPA](https://github.com/A9T9/RPA): Lets an agent automate websites and desktop apps with recorded macros, JavaScript, OCR and image recognition through an MCP server. Made by Ui.Vision. Works with all engines.
+- [webclaw](https://github.com/0xMassi/webclaw): Extracts web content for LLMs, scraping, crawling and returning structured data via CLI, REST API and MCP. Made by 0xMassi. Works with all engines.
+- [WebdriverIO MCP](https://github.com/webdriverio/mcp): Lets an agent drive browsers and mobile apps with WebdriverIO. Made by WebdriverIO. Works with all engines.
+- [Webshare MCP server](https://apidocs.webshare.io/mcp): Manage Webshare proxies, usage, plans and billing. Made by Webshare. Works with all engines.
 - [zenrows-mcp](https://github.com/zenrows/zenrows-mcp): Official ZenRows MCP integration. Made by zenrows. Works with all engines.
+- [Zyte MCP server](https://docs.zyte.com/zyte-web-data/mcp.html): Fetch web pages, extract structured data, search the web and manage Scrapy Cloud jobs with Zyte. Made by Zyte. Works with all engines.
 
 ## Web search
 
+- [Ace MCP Node](https://github.com/yeuxuan/Ace-Mcp-Node): Indexes a codebase for semantic search by agents. Made by yeuxuan. Works with all engines.
+- [Agent Search MCP](https://github.com/lennney/agent-search-mcp): Gives an agent Chinese and English web search from keyless sources with visible evidence. Made by lennney. Works with all engines.
+- [AnySearch MCP Server](https://github.com/anysearch-ai/anysearch-mcp-server): Lets an agent run web and vertical searches, batch queries in parallel and extract full page content from URLs. Made by anysearch-ai. Works with all engines.
+- [Autosearch](https://github.com/0xmariowu/Autosearch): Gives an agent web search and deep research across many channels without API keys. Made by 0xmariowu. Works with all engines.
+- [Axon MCP Server](https://github.com/ali-kamali/Axon.MCP.Server): Turns a codebase into a searchable knowledge base for coding agents. Made by ali-kamali. Works with all engines.
+- [Bilibili MCP](https://github.com/adoresever/bilibili-mcp): Lets an agent search Bilibili and read comments, subtitles and danmaku. Made by adoresever. Works with all engines.
+- [Bilibili MCP JS](https://github.com/34892002/bilibili-mcp-js): Lets an agent search Bilibili videos. Made by 34892002. Works with all engines.
+- [Bonsai MCP server](https://bonsai.io): Manage Bonsai hosted Elasticsearch and OpenSearch clusters and search their data. Made by Bonsai. Works with all engines.
+- [Brave Search MCP](https://github.com/mikechao/brave-search-mcp): Lets an agent search the web, news, images, videos and local places through the Brave Search API. Made by mikechao. Works with all engines.
+- [ChunkHound](https://github.com/chunkhound/chunkhound): Indexes code locally and gives an agent semantic and regex search for research across large codebases. Made by chunkhound. Works with all engines.
+- [CodeGraph](https://github.com/Jakedismo/codegraph-rust): Builds a code graph from the AST and serves code analysis and search tools to agents over MCP. Made by Jakedismo. Works with all engines.
+- [Crawl4AI MCP Server](https://github.com/weidwonder/crawl4ai-mcp-server): Lets an agent search the web and fetch page content. Made by weidwonder. Works with all engines.
+- [Crawlbase MCP](https://github.com/crawlbase/crawlbase-mcp): Lets an agent fetch and scrape live web pages through Crawlbase. Made by Crawlbase. Works with all engines.
+- [CRW](https://github.com/fastcrw/crw): Scrapes, crawls and searches the web through a Firecrawl-compatible API and an MCP server. Made by fastcrw. Works with all engines.
 - [dappier-mcp](https://github.com/DappierAI/dappier-mcp): Enable fast, free real time web search and access premium data from trusted media brands, news. Made by DappierAI. Works with all engines.
+- [DevRAG](https://github.com/tomohiro-owada/devrag): Lets an agent search markdown files in natural language with local embeddings. Made by tomohiro-owada. Works with all engines.
 - [erithwik/mcp-hn](https://github.com/erithwik/mcp-hn): MCP Server for Hackernews. Made by erithwik. Works with all engines.
+- [Free Search MCP](https://github.com/sweetcornna/free-search-mcp): Lets an agent search the web, fetch pages and read documents with no API key. Made by sweetcornna. Works with all engines.
+- [Glean Remote MCP Server](https://github.com/gleanwork/remote-mcp-server): Connects an agent to your company context in Glean. Made by Glean. Works with all engines.
+- [Google News MCP](https://github.com/ChanMeng666/server-google-news): Lets an agent search Google News through SerpAPI with automatic topic categories. Made by ChanMeng666. Works with all engines.
+- [Google Surf MCP](https://github.com/HarimxChoi/google-surf-mcp): Turns Google Search, papers and code results into a local knowledge graph for agents. Made by HarimxChoi. Works with all engines.
+- [Gortex](https://github.com/zzet/gortex): Gives agents graph-based code intelligence across 257 languages and many repos. Made by zzet. Works with all engines.
 - [gptr-mcp](https://github.com/assafelovic/gptr-mcp): MCP server for enabling LLM applications to perform deep research via the MCP protocol. Made by assafelovic. Works with all engines.
+- [Iran MCP](https://github.com/sepehr071/iran-mcp): Gives agents access to Iranian web services such as shopping, travel, maps, jobs, video and laws through MCP servers. Made by sepehr071. Works with all engines.
+- [jCodeMunch MCP](https://github.com/jgravelle/jcodemunch-mcp): Fetches the exact function or symbol an agent needs instead of whole files. Made by jgravelle. Works with all engines.
+- [Kindly Web Search MCP](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server): Lets coding agents search the web and fetch page content reliably. Made by Shelpuk AI. Works with all engines.
+- [Knowledge RAG](https://github.com/lyonzin/knowledge-rag): Gives agents local hybrid search over your files and code with reranking and automatic re-indexing. Made by lyonzin. Works with all engines.
+- [Listen Notes MCP server](https://www.listennotes.com/api/mcp/): Search podcasts, find PR leads, monitor media and get speaker-labeled transcriptions. Made by Listen Notes. Works with all engines.
+- [MCP Local RAG](https://github.com/shinpr/mcp-local-rag): Runs local semantic and keyword search over code and technical docs for an agent. Made by shinpr. Works with all engines.
+- [MCP Omnisearch](https://github.com/spences10/mcp-omnisearch): Gives an agent one interface to Tavily, Brave, Kagi, Exa and other search tools. Made by spences10. Works with all engines.
+- [MCP SearXNG](https://github.com/SecretiveShell/MCP-searxng): Lets an agent search the web through a SearXNG instance. Made by SecretiveShell. Works with all engines.
+- [MCP SearXNG Enhanced](https://github.com/OvertliDS/mcp-searxng-enhanced): Lets an agent search through SearXNG by category and scrape pages. Made by OvertliDS. Works with all engines.
+- [MCP Server Webcrawl](https://github.com/pragmar/mcp-server-webcrawl): Lets an agent search web crawl data and archives. Made by pragmar. Works with all engines.
 - [mcp-reddit](https://github.com/adhikasp/mcp-reddit): A Model Context Protocol (MCP) server that provides tools for fetching and analyzing Reddit content. Made by adhikasp. Works with all engines.
 - [mcp-server-serper](https://github.com/marcopesani/mcp-server-serper): Serper MCP Server supporting search and webpage scraping. Made by marcopesani. Works with all engines.
+- [mcpsurfr](https://github.com/nkapila6/mcpsurfr): Lets an agent search the web with local reranking. Made by nkapila6. Works with all engines.
+- [Minima](https://github.com/Minima-AI-Inc/minima): Runs on-premises RAG over your documents that agents can query. Made by Minima-AI-Inc. Works with all engines.
+- [Naver Search MCP](https://github.com/isnow890/naver-search-mcp): Lets an agent search Naver web, news, blogs and shopping and read DataLab trends. Made by isnow890. Works with all engines.
+- [NewsCatcher MCP server](https://newscatcherapi.com/): Search news in any language, track coverage over time, and research companies and events. Made by NewsCatcher. Works with all engines.
+- [o3 Search MCP](https://github.com/yoshiko-pg/o3-search-mcp): Lets an agent search the web with OpenAI o3. Made by yoshiko-pg. Works with all engines.
 - [one-search-mcp](https://github.com/yokingma/one-search-mcp): OneSearch MCP Server: Web Search & Scraper & Extract, Support agent-browser, SearXNG, Tavily, DuckDuckGo, Bing, etc. Made by yokingma. Works with all engines.
+- [Online Components MCP server](https://mcp.onlinecomponents.com/mcp): Searches live stock, pricing and specs for electronic components sold on OnlineComponents.com. Made by Online Components. Works with all engines.
+- [OpenSERP](https://github.com/karust/openserp): Searches Google, Bing, DuckDuckGo and others from a self-hosted service and returns ranked results and page Markdown to agents. Made by karust. Works with all engines.
+- [OpenZIM MCP](https://github.com/cameronrye/openzim-mcp): Lets an agent search offline ZIM knowledge bases such as Wikipedia. Made by cameronrye. Works with all engines.
+- [Oxylabs MCP](https://github.com/oxylabs/oxylabs-mcp): Lets an agent fetch and extract web pages through Oxylabs. Made by Oxylabs. Works with all engines.
+- [PageIndex MCP](https://github.com/VectifyAI/pageindex-mcp): Lets an agent use PageIndex reasoning-based RAG over long documents. Made by VectifyAI. Works with all engines.
+- [PCB Parts MCP](https://github.com/Averyy/pcbparts-mcp): Lets an agent search electronic components for PCB assembly. Made by Averyy. Works with all engines.
+- [RivalSearchMCP](https://github.com/damionrashford/RivalSearchMCP): Gives an agent web, social, academic and news search with entity profiles and conflict detection for research. Made by damionrashford. Works with all engines.
+- [RU Marketplace MCP](https://github.com/Vladimir-Human/ru-marketplace-mcp): Lets an agent compare prices and read listings across Russian and Chinese online stores, read-only. Made by Vladimir-Human. Works with all engines.
+- [Search1API MCP](https://github.com/superagents-lab/search1api-mcp): Lets an agent search the web and news, crawl pages, read sitemaps and see trends. Made by Search1API. Works with all engines.
+- [search2ai](https://github.com/fatwang2/search2ai): Gives agents unified web search, news and page extraction with provider fallback through REST or MCP. Made by fatwang2. Works with all engines.
+- [searxNcrawl](https://github.com/DasDigitaleMomentum/searxNcrawl): Gives agents web search through SearXNG and Markdown crawling of pages and sites. Made by DasDigitaleMomentum. Works with all engines.
 - [semantic-scholar-fastmcp-mcp-server](https://github.com/zongmin-yu/semantic-scholar-fastmcp-mcp-server): A FastMCP server implementation for the Semantic Scholar API, providing comprehensive access to academic paper data. Made by zongmin-yu. Works with all engines.
+- [Semble](https://github.com/MinishLab/semble): Searches code for agents with fewer tokens than grep and read. Made by MinishLab. Works with all engines.
+- [Skiplagged MCP server](https://skiplagged.com): Searches flights and hotels and helps with travel planning through Skiplagged. Made by Skiplagged. Works with all engines.
+- [Smart Coding MCP](https://github.com/omar-haris/smart-coding-mcp): Gives agents semantic code search with local models. Made by omar-haris. Works with all engines.
+- [SocratiCode](https://github.com/giancarloerra/SocratiCode): Gives agents codebase intelligence with hybrid semantic search over large codebases, as a plugin, skill or MCP server. Made by giancarloerra. Works with all engines.
 - [valyu-mcp](https://github.com/valyuAI/valyu-mcp): The Valyu MCP Server is a Model Context Protocol (MCP) tool that enables AI models to retrieve high quality context. Made by valyuAI. Works with all engines.
+- [Web Scout MCP](https://github.com/pinkpixel-dev/web-scout-mcp): Lets an agent search DuckDuckGo and extract page content. Made by pinkpixel-dev. Works with all engines.
 - [web-search](https://github.com/pskill9/web-search): Web search using free google search (NO API KEYS REQUIRED). Made by pskill9. Works with all engines.
 - [web-search-mcp](https://github.com/mrkrsl/web-search-mcp): A simple, locally hosted Web Search MCP server for use with Local LLMs. Made by mrkrsl. Works with all engines.
+- [WebRouter](https://github.com/Nimbleway/webrouter): Connects an agent to web search and page fetching through one routing layer. Made by Nimble. Works with all engines.
+- [WebScraping.AI MCP](https://github.com/webscraping-ai/webscraping-ai-mcp-server): Lets an agent fetch and extract web data through WebScraping.AI. Made by WebScraping.AI. Works with all engines.
+- [WeChat Search MCP](https://github.com/fancyboi999/weixin_search_mcp): Lets an agent search WeChat official account articles and read their content. Made by fancyboi999. Works with all engines.
+- [wigolo](https://github.com/KnockOutEZ/wigolo): Gives coding agents local web search, fetch, crawl and research over MCP without API keys. Made by KnockOutEZ. Works with all engines.
 - [wikipedia-mcp](https://github.com/Rudra-ravi/wikipedia-mcp): A Model Context Protocol (MCP) server that retrieves information from Wikipedia to provide context to LLMs. Made by Rudra-ravi. Works with all engines.
+- [xerj](https://github.com/xerj-org/xerj): Indexes code, docs, logs, CSV and PDFs for full-text, vector and hybrid search that agents query over MCP or CLI. Made by xerj-org. Works with all engines.
 
 ## Research
 
 - [AdisInsight](https://adisinsight-mcp.springer.com): Pharmaceutical drug & clinical trial intelligence. Made by Springer Nature. Works with all engines.
+- [Agent Cockpit](https://github.com/chutingyean/Agent-Cockpit): Keeps an evidence-chain whiteboard for research agents so every conclusion traces back to the run and code that produced it. Made by chutingyean. Works with all engines.
+- [AI Safety HOT](https://github.com/wuyoscar/AISafetyHot): Lets an agent pull daily AI safety news, papers and incidents, such as jailbreaks, evals and governance, through MCP or RSS. Made by wuyoscar. Works with all engines.
+- [arXiv LaTeX MCP](https://github.com/takashiishida/arxiv-latex-mcp): Fetches arXiv LaTeX sources for exact math. Made by takashiishida. Works with all engines.
+- [Attest MCP server](https://developers.askattest.com/docs/connecting-via-mcp): Read Attest survey results and interview findings: studies, boards, key findings and quotes. Made by Attest. Works with all engines.
 - [Benchling](https://help.benchling.com/hc/en-us/articles/40342713479437-Benchling-MCP): Connect to R&D data, source experiments, and notebooks. Made by Benchling. Works with all engines.
 - [Benevity](https://support.claude.com/en/articles/12923227-using-the-benevity-connector-in-claude): Find and engage with verified nonprofits. Made by Benevity. Works with all engines.
 - [BioRender](https://mcp.services.biorender.com/mcp): Search for and use scientific templates and icons. Made by BioRender. Works with all engines.
 - [bioRxiv](https://claude.com/resources/tutorials/using-the-biorxiv-and-medrxiv-connector-in-claude): Access bioRxiv and medRxiv preprint data. Made by Anthropic. Works with all engines.
+- [BioTuring MCP server](https://mcp.bioturing.com/mcp): Query BioTuring's biological databases using its GPU compute engine. Made by BioTuring. Works with all engines.
+- [BlockSurvey MCP server](https://blocksurvey.io): Create, edit and publish surveys in a BlockSurvey team workspace. Made by BlockSurvey. Works with all engines.
 - [Candid](https://support.claude.com/en/articles/12923235-using-the-candid-connector-in-claude): Research nonprofits and funders using Candid's data. Made by Candid. Works with all engines.
+- [ChatSpatial](https://github.com/cafferychen777/ChatSpatial): Lets an agent run spatial transcriptomics analysis in plain language. Made by cafferychen777. Works with all engines.
 - [ChEMBL](https://claude.com/resources/tutorials/using-the-chembl-connector-in-claude): Access the ChEMBL Database. Made by Anthropic. Works with all engines.
+- [Claude Skills MCP](https://github.com/K-Dense-AI/claude-skills-mcp): Searches and retrieves scientific agent skills by vector search. Made by K-Dense AI. Works with all engines.
 - [Clinical Trials](https://claude.com/resources/tutorials/using-the-clinicaltrials-gov-connector-in-claude): Access ClinicalTrials.gov data. Made by Anthropic. Works with all engines.
+- [Clootrack MCP server](https://www.clootrack.com): Analyze customer feedback from reviews, surveys and calls into themes and sentiment. Made by Clootrack. Works with all engines.
 - [CMS Coverage](https://claude.com/resources/tutorials/using-the-cms-coverage-connector-in-claude): Access the CMS Coverage Database. Made by Anthropic. Works with all engines.
+- [COMSOL Multiphysics MCP](https://github.com/wjc9011/COMSOL_Multiphysics_MCP): Lets an agent drive COMSOL Multiphysics simulations. Made by wjc9011. Works with all engines.
 - [Consensus](https://docs.consensus.app/docs/mcp): Explore scientific research. Made by Consensus. Works with all engines.
 - [data360-mcp](https://github.com/worldbank/data360-mcp): Model Context Protocol (MCP) server that gives LLM agents and chatbots direct access to the World Bank's Data360. Made by worldbank. Works with all engines.
 - [datagouv-mcp](https://github.com/datagouv/datagouv-mcp): Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore. Made by datagouv. Works with all engines.
+- [Deep Research](https://github.com/u14app/deep-research): Runs deep research with any LLM and exposes it through an SSE API and MCP server. Made by u14app. Works with all engines.
+- [Deep Research MCP](https://github.com/pminervini/deep-research-mcp): Lets an agent run deep research through OpenAI, Gemini, Tavily or self-hosted research models. Made by pminervini. Works with all engines.
+- [DocsAgent](https://github.com/docsagent/docsagent): Lets Claude, Cursor or Cline search your Zotero library privately. Made by docsagent. Works with all engines.
 - [fhir-mcp-server](https://github.com/wso2/fhir-mcp-server): FHIR MCP Server, helping you expose any FHIR Server or API as a MCP Server. Made by wso2. Works with all engines.
+- [FlyBase MCP server](https://wiki.flybase.org/wiki/FlyBase:MCP): Query Drosophila genetics and genomics data from FlyBase: stocks, ontologies, RNA-seq, orthologs and BLAST. Made by FlyBase. Works with all engines.
 - [fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server): Open source FRED MCP Server (Federal Reserve Economic Data). Made by stefanoamorelli. Works with all engines.
 - [GovTribe](https://docs.govtribe.com/user-guide/integrations/govtribe-mcp): Search government procurement & spending data. Made by Government Executive Media Group LLC. Works with all engines.
 - [Granted](https://grantedai.com/mcp): Discover every grant opportunity in existence. Made by Granted AI. Works with all engines.
 - [ICD-10 Codes](https://claude.com/resources/tutorials/using-the-icd-10-connector-in-claude): Access ICD-10-CM and ICD-10-PCS code sets. Made by Anthropic. Works with all engines.
+- [Idea Reality MCP](https://github.com/mnemox-ai/idea-reality-mcp): Checks whether a product idea already exists before you build it by searching GitHub, Hacker News, npm, PyPI and Product Hunt. Made by mnemox-ai. Works with all engines.
 - [Kindora Funder Discovery](https://kindora.co/mcp): Find funders who support causes like yours. Made by Kindora. Works with all engines.
+- [Lacuna Research MCP](https://github.com/tiptreesystems/lacuna-research-mcp): Lets an agent search machine learning research directions, papers, authors and venues. Made by tiptreesystems. Works with all engines.
 - [Learning Commons Knowledge Graph](https://docs.learningcommons.org/knowledge-graph/integrations/claude): K-12 standards, skills, and learning progressions. Made by Learning Commons Knowledge Graph. Works with all engines.
+- [Lyssna MCP server](https://www.lyssna.com/features/mcp-server/): Query and summarize user research data across Lyssna tests and surveys. Made by Lyssna. Works with all engines.
+- [MCP Scholarly](https://github.com/adityak74/mcp-scholarly): Lets an agent search for academic articles. Made by adityak74. Works with all engines.
+- [MCP Simple PubMed](https://github.com/andybrandt/mcp-simple-pubmed): Lets an agent search and read PubMed medical papers. Made by andybrandt. Works with all engines.
+- [MCP.science](https://github.com/pathintegral-institute/mcp.science): Gives agents a set of MCP servers for scientific research. Made by Path Integral Institute. Works with all engines.
+- [mcptube](https://github.com/0xchamin/mcptube): Turns YouTube videos into a searchable knowledge base with transcripts and vision analysis. Made by 0xchamin. Works with all engines.
+- [Medical MCP](https://github.com/JamesANZ/medical-mcp): Lets an agent look up medical information from FDA, WHO, PubMed, Google Scholar and RxNorm. Made by JamesANZ. Works with all engines.
 - [Medidata](https://learn.medidata.com/en-US/bundle/mcp-server-documentation/page/medidata_mcp_server_documentation.html): Clinical trial software and site ranking tools. Made by Medidata Solutions. Works with all engines.
+- [Mendeley MCP](https://github.com/pallaprolus/mendeley-mcp): Lets an agent search and manage your Mendeley reference library. Made by pallaprolus. Works with all engines.
+- [Moodle MCP](https://github.com/Faixiang/Moodle-MCP): Lets an agent read Moodle courses, assignments, quizzes, deadlines and files. Made by Faixiang. Works with all engines.
 - [MoSPI](https://www.datainnovation.mospi.gov.in/mospi-mcp): India's official statistics via natural language. Made by Ministry of Statistics and Programme Implementation (MoSPI), Government of India. Works with all engines.
+- [Northcinder](https://github.com/cinderline/northcinder): Lets an agent compare products and asks the buyer before any purchase. Made by cinderline. Works with all engines.
+- [NotebookLM MCP CLI](https://github.com/jacob-bd/gemini-notebook-mcp-cli): Gives agents programmatic access to NotebookLM through a CLI, MCP server and skills. Made by jacob-bd. Works with all engines.
+- [NotebookLM MCP Secure](https://github.com/Pantheon-Security/notebooklm-mcp-secure): Lets an agent query Google NotebookLM notebooks with security hardening. Made by Pantheon-Security. Works with all engines.
 - [NPI Registry](https://claude.com/resources/tutorials/using-the-npi-registry-connector-in-claude): Access US National Provider Identifier (NPI) Registry. Made by Anthropic. Works with all engines.
+- [OnCo](https://github.com/judegomila/OnCo): Gives agents a cited oncology knowledge graph of cancers, treatments, targets and trials. Made by judegomila. Works with all engines.
+- [Open Deep Research MCP](https://github.com/teelaitila/deep-research-mcp): Has an agent run iterative deep research on a topic with search and scraping, and write a report. Made by teelaitila. Works with all engines.
+- [Open Library MCP](https://github.com/8enSmith/mcp-open-library): Lets an agent search books and authors through the Internet Archive's Open Library. Made by 8enSmith. Works with all engines.
 - [Open Targets](https://github.com/opentargets/open-targets-platform-mcp): Drug target discovery and prioritisation platform. Made by OpenTargets. Works with all engines.
+- [OpenAlex MCP server](https://help.openalex.org/access/connector/): Searches over 250M research papers, citations and author profiles in OpenAlex, using a free account and OAuth sign-in. Made by OpenAlex. Works with all engines.
+- [OpenNutrition MCP](https://github.com/deadletterq/mcp-opennutrition): Lets an agent look up foods, nutrition data and barcodes. Made by deadletterq. Works with all engines.
 - [Owkin](https://docs.owkin.com/core-features-and-usage): Interact with AI agents built for biology. Made by Owkin. Works with all engines.
+- [Paper Search MCP (Node.js)](https://github.com/Dianel555/paper-search-mcp-nodejs): Lets an agent search and download papers from sources such as arXiv, bioRxiv, Web of Science and Google Scholar. Made by Dianel555. Works with all engines.
+- [PaperGraph MCP](https://github.com/lotchuazzz-crypto/papergraph-mcp): Turns math papers into evidence-based reading maps for agents. Made by lotchuazzz-crypto. Works with all engines.
+- [PatSnap Patent Search MCP](https://github.com/patsnap/patent-literature-search-mcp): Lets an agent search patents across major offices together with scientific literature. Made by PatSnap. Works with all engines.
+- [PickFu MCP server](https://www.pickfu.com/docs/integrations/mcp-server): Gets feedback from real people on ideas, images, names and copy through PickFu polls. Made by PickFu. Works with all engines.
+- [Product Hunt MCP server](https://www.producthunt.com/mcp/install): Discovers apps, AI tools and MCP servers, compares alternatives, and manages Product Hunt launches and ads. Made by Product Hunt. Works with all engines.
 - [PubMed](https://support.claude.com/en/): Search biomedical literature from PubMed. Made by Anthropic. Works with all engines.
 - [pubmed-mcp-server](https://github.com/cyanheads/pubmed-mcp-server): Search PubMed/Europe PMC, fetch articles and full text (PMC/EPMC/Unpaywall), citations, MeSH terms via MCP. Made by cyanheads. Works with all engines.
+- [Raindrop.io MCP](https://github.com/hiromitsusasaki/raindrop-io-mcp-server): Lets an agent search and manage Raindrop.io bookmarks. Made by hiromitsusasaki. Works with all engines.
+- [Readwise MCP](https://github.com/readwiseio/readwise-mcp): Lets an agent search and read your Readwise highlights. Made by Readwise. Works with all engines.
+- [Reddit MCP](https://github.com/Arindam200/reddit-mcp): Lets an agent read Reddit posts and comments through the Reddit API. Made by Arindam200. Works with all engines.
+- [Reddit MCP Buddy](https://github.com/karanb192/reddit-mcp-buddy): Lets an agent browse Reddit posts, search content and look at user activity. Made by karanb192. Works with all engines.
+- [Reddit MCP Server](https://github.com/Hawstein/mcp-server-reddit): Lets an agent read Reddit posts, subreddits and comments. Made by Hawstein. Works with all engines.
+- [Reddit MCP Server](https://github.com/jordanburke/reddit-mcp-server): Lets an agent browse subreddits, read threads and manage your own posts and replies. Made by jordanburke. Works with all engines.
+- [Reddit Research MCP](https://github.com/dialog-tools/reddit-research-mcp): Turns Reddit discussions into cited insights for market research and customer discovery. Made by dialog-tools. Works with all engines.
+- [Rephonic MCP server](https://rephonic.com): Researches 3M+ podcasts with audience data, contacts, episodes, transcripts, charts and sponsors. Made by Rephonic. Works with all engines.
 - [SandboxAQ](https://docs.aisim.sandboxaq.com/): Large Quantitative Models for scientific discovery. Made by SandboxAQ. Works with all engines.
 - [Scholar Gateway](https://docs.scholargateway.ai): Enhance responses with scholarly research and citations. Made by John Wiley & Sons Inc.. Works with all engines.
+- [Scholar Search MCP](https://github.com/Silung/scholar-search-mcp): Lets an agent search academic papers and fetch their metadata. Made by Silung. Works with all engines.
+- [Scientific.Net MCP server](https://mcp.scientific.net/mcp): Searches 400,000+ peer-reviewed materials science and engineering papers with counts and citations. Made by Scientific.Net. Works with all engines.
 - [Scite](https://scite.ai/mcp): Evidence based answers grounded in research. Made by Scite. Works with all engines.
+- [Simple arXiv MCP](https://github.com/andybrandt/mcp-simple-arxiv): Lets an agent search and read arXiv papers. Made by andybrandt. Works with all engines.
+- [STRING MCP server](https://mcp.string-db.org/): Query the STRING database for protein interactions, enrichment, annotations, homology and PPI networks. Made by STRING. Works with all engines.
 - [Synapse.org](https://github.com/susheel/synapse-mcp?tab=readme-ov-file#synapse-mcp-server): Search and metadata tools for Synapse scientific data. Made by Sage Bionetworks. Works with all engines.
 - [Synthesize Bio](https://app.synthesize.bio/mcp/docs): Generate gene expression from a virtual human. Made by Synthesize Bio. Works with all engines.
 - [Tango](https://tango.makegov.com/docs/mcp/): Search for US Government Contracting Data. Made by MakeGov Inc. Works with all engines.
 - [ToolUniverse](https://github.com/mims-harvard/ToolUniverse): Democratizing AI scientists with ToolUniverse. Made by mims-harvard. Works with all engines.
+- [Trends Hub MCP](https://github.com/baranwang/mcp-trends-hub): Gives an agent trending topics aggregated from many sites. Made by baranwang. Works with all engines.
 - [us-census-bureau-data-api-mcp](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp): The U.S. Census Bureau Data API MCP connects AI Assistants with official Census Bureau statistics. Made by uscensusbureau. Works with all engines.
+- [Userbrain MCP server](https://mcp.userbrain.com/mcp): Explore Userbrain user test data and summarise feedback. Made by Userbrain. Works with all engines.
 - [usgpo/api](https://github.com/usgpo/api): Services to access GovInfo content and metadata. Made by usgpo. Works with all engines.
+- [VC Sheet MCP server](https://www.vcsheet.com): Find VC funds and investors by stage, sector, check size and city. Made by VC Sheet. Works with all engines.
+- [Virtual Fly Brain MCP server](https://virtualflybrain.org): Query Drosophila neuroscience data from Virtual Fly Brain. Made by Virtual Fly Brain. Works with all engines.
+- [Web Researcher MCP](https://github.com/zoharbabin/web-researcher-mcp): Lets an agent search the web and primary sources, read full pages and check every citation. Made by zoharbabin. Works with all engines.
+- [World Intel MCP](https://github.com/marc-shade/world-intel-mcp): Gives an agent 160 tools for real-time public data on markets, filings, conflict and more. Made by marc-shade. Works with all engines.
+- [World Monitor](https://github.com/koala73/worldmonitor): Gives an agent live global intelligence data on geopolitics, conflicts, shipping chokepoints, markets and country risk through a REST API and MCP server. Made by koala73. Works with all engines.
+- [X Reader](https://github.com/runesleo/x-reader): Lets an agent read and extract content from more than ten platforms. Made by runesleo. Works with all engines.
+- [zenfeed](https://github.com/glidea/zenfeed): Filters and summarizes RSS feeds with AI and exposes them to agents through an MCP server. Made by glidea. Works with all engines.
+- [Zigpoll MCP server](https://mcp.zigpoll.com/mcp): Analyse Zigpoll survey responses and track trends. Made by Zigpoll. Works with all engines.
+- [Zotero MCP](https://github.com/cookjohn/zotero-mcp): Lets an agent search, read and annotate your Zotero library through a Zotero plugin. Made by cookjohn. Works with all engines.
+- [Zotero MCP](https://github.com/kujenga/zotero-mcp): Lets an agent work with your Zotero library. Made by kujenga. Works with all engines.
+- [Zoteus](https://github.com/oscardvs/zoteus): Lets an agent search Zotero, cite, add items by DOI and read PDF pages. Made by oscardvs. Works with all engines.
 
 ## Documents and office files
 
+- [Airparser MCP server](https://airparser.com): Extract structured JSON data from invoices, receipts, PDFs, scans and emails. Made by Airparser. Works with all engines.
+- [Apple Notes MCP](https://github.com/sweetrb/apple-notes-mcp): Lets an agent read, search, create, edit and export Apple Notes on macOS. Made by sweetrb. Works with all engines.
+- [Bear Notes MCP](https://github.com/vasylenko/bear-notes-mcp): Lets an agent read, search and write Bear notes. Made by vasylenko. Works with all engines.
+- [Carbone MCP server](https://carbone.io): Generate documents from templates and convert between formats such as PDF, Office and HTML. Made by Carbone. Works with all engines.
+- [DocsAutomator MCP server](https://docsautomator.co/features/ai-and-agents/): Generate branded documents from your data and send them for acceptance or signature. Made by DocsAutomator. Works with all engines.
+- [DocSpring MCP server](https://docspring.com/connect-your-ai): Fill PDF and Word templates, generate documents and collect e-signatures. Made by DocSpring. Works with all engines.
+- [Docx MCP](https://github.com/SecurityRonin/docx-mcp): Lets an agent read and edit Word documents with track changes, comments and footnotes. Made by SecurityRonin. Works with all engines.
+- [eBook MCP](https://github.com/onebirdrocks/ebook-mcp): Lets an agent read EPUB and PDF ebooks. Made by onebirdrocks. Works with all engines.
+- [EdiFabric MCP server](https://www.edifabric.com/docs/edifabric-native/introduction.html): Validate, parse, build and acknowledge X12 and HIPAA EDI documents. Made by EdiFabric. Works with all engines.
+- [Evernote MCP server](https://dev.evernote.com/mcp): Search and edit Evernote notes, attachments and tasks. Made by Evernote. Works with all engines.
+- [Excel MCP Server](https://github.com/sbroenne/mcp-server-excel): Lets an agent automate real Microsoft Excel, including Power Query, DAX, VBA, PivotTables and charts. Made by sbroenne. Works with all engines.
 - [excel-mcp-server](https://github.com/negokaz/excel-mcp-server): A Model Context Protocol (MCP) server that reads and writes MS Excel data. Made by negokaz. Works with all engines.
+- [Extend MCP server](https://docs.extend.ai/mcp): Turn documents into structured data: parse, extract, classify, split and fill PDF forms. Made by Extend. Works with all engines.
+- [GistPad MCP](https://github.com/lostintangent/gistpad-mcp): Lets an agent manage personal notes, daily notes and reusable prompts stored as GitHub Gists. Made by lostintangent. Works with all engines.
 - [Glean](https://docs.glean.com/administration/platform/mcp/about): Bring enterprise context to Claude and your AI tools. Made by glean. Works with all engines.
 - [Goodnotes](https://claude-mcp-api.ml.goodnotes.com/mcp): Turn AI insights into documents. Made by Goodnotes. Works with all engines.
+- [Google Slides MCP](https://github.com/matteoantoci/google-slides-mcp): Lets an agent create, read and edit Google Slides presentations. Made by matteoantoci. Works with all engines.
 - [google-docs-mcp](https://github.com/a-bonus/google-docs-mcp): The Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. Made by a-bonus. Works with all engines.
 - [graphlit-mcp-server](https://github.com/graphlit/graphlit-mcp-server): Model Context Protocol (MCP) Server for Graphlit Platform. Made by graphlit. Works with all engines.
+- [HWP MCP](https://github.com/jkf87/hwp-mcp): Lets an agent create and edit Hangul HWP documents. Made by jkf87. Works with all engines.
+- [Joplin MCP](https://github.com/alondmnt/joplin-mcp): Lets an agent read and write notes in Joplin. Made by alondmnt. Works with all engines.
+- [Lara Translate MCP](https://github.com/translated/lara-mcp): Lets an agent translate text with Lara and use translation memories and glossaries. Made by Translated (Lara). Works with all engines.
 - [Lumin](https://github.com/luminpdf/lumin-mcp-server): Manage documents, send signature requests, and convert Markdown to PDF. Made by Lumin PDF. Works with all engines.
 - [markdownify-mcp](https://github.com/zcaceres/markdownify-mcp): A Model Context Protocol server for converting almost anything to Markdown. Made by zcaceres. Works with all engines.
+- [Markmap MCP Server](https://github.com/jinzcdev/markmap-mcp-server): Converts Markdown into interactive mind maps and exports images. Made by jinzcdev. Works with all engines.
+- [Matryoshka](https://github.com/yogthos/Matryoshka): Lets an agent analyse large documents with few tokens by keeping REPL state. Made by yogthos. Works with all engines.
 - [mcp-google-sheets](https://github.com/xing5/mcp-google-sheets): This MCP server integrates with your Google Drive and Google Sheets, to enable creating and modifying spreadsheets. Made by xing5. Works with all engines.
 - [Mem](https://docs.mem.ai/mcp/overview): The AI notebook for everything on your mind. Made by Mem Labs, Inc.. Works with all engines.
+- [Notion MCP Server (awkoy)](https://github.com/awkoy/notion-mcp-server): Lets an agent read and edit Notion pages, databases, comments and files. Made by awkoy. Works with all engines.
+- [Nutrient Document Engine MCP](https://github.com/PSPDFKit/nutrient-document-engine-mcp-server): Lets an agent process documents with Nutrient Document Engine: extract, convert, redact and edit. Made by Nutrient. Works with all engines.
+- [Nutrient MCP server](https://www.nutrient.io/api/mcp-server-pdf-automation-llm/): Run hosted document tools: extract, parse, classify, convert, OCR, sign and redact documents. Made by Nutrient. Works with all engines.
+- [Obsidian Web MCP](https://github.com/jimprosser/obsidian-web-mcp): Lets an agent read and edit an Obsidian vault remotely over a secure MCP server. Made by jimprosser. Works with all engines.
+- [OpenDocsWork MCP](https://github.com/Aimino-Tech/opendocswork-mcp): Lets an agent read and edit Excel, Word and PowerPoint files locally. Made by Aimino-Tech. Works with all engines.
+- [Overleaf MCP](https://github.com/mjyoo2/OverleafMCP): Lets an agent read Overleaf projects, parse LaTeX and push changes. Made by mjyoo2. Works with all engines.
+- [Padlet MCP server](https://padlet.com): Reads, searches, creates and edits Padlet boards, including posts, sections, comments, settings and sharing. Made by Padlet. Works with all engines.
+- [PDF MCP](https://github.com/jztan/pdf-mcp): Lets an agent search and read PDFs with page-level evidence, tables, OCR and charts. Made by jztan. Works with all engines.
+- [PDF Tools](https://github.com/Open-Document-Alliance/PDF-Tools): Lets an agent fill, sign, merge, split and extract PDFs. Made by Open Document Alliance. Works with all engines.
+- [pdfctx](https://github.com/StanislavV01/pdfctx): Lets an agent retrieve passages from PDF, Word, PowerPoint and HTML documents through a local MCP server. Made by StanislavV01. Works with all engines.
+- [PrintFriendly MCP server](https://www.printfriendly.com/help/api-mcp): Reads clean versions of web pages and creates PDF, Word and Markdown documents with a PrintFriendly API key. Made by PrintFriendly. Works with all engines.
 - [ragie-mcp-server](https://github.com/ragieai/ragie-mcp-server): Ragie Model Context Protocol Server. Made by ragieai. Works with all engines.
+- [RELAYTO MCP server](https://relayto.com): Searches, creates, organizes, shares and measures interactive content in a RELAYTO workspace. Made by RELAYTO. Works with all engines.
+- [reMarkable MCP](https://github.com/SamMorrowDrums/remarkable-mcp): Lets an agent read files and highlights from a reMarkable tablet. Made by SamMorrowDrums. Works with all engines.
+- [Sapling MCP server](https://sapling.ai/docs/mcp/): Checks grammar, detects AI-generated text, paraphrases and offers other writing tools from Sapling. Made by Sapling. Works with all engines.
+- [Scrivener MCP](https://github.com/writerslogic/scrivener-mcp): Lets an agent read and manage Scrivener manuscripts and screenplays. Made by writerslogic. Works with all engines.
+- [Slides.com MCP server](https://slides.com/docs/connect-ai-tools): Creates, edits and visually checks Slides.com presentations, then shares them by link and tracks visits. Made by Slides.com. Works with all engines.
+- [Slop Guard](https://github.com/eric-tramel/slop-guard): Scores text for AI-style slop so an agent can improve its writing. Made by eric-tramel. Works with all engines.
+- [Smartling MCP server](https://mcp.smartling.com/mcp): Smartling's own MCP server for working with a Smartling translation account. Made by Smartling. Works with all engines.
+- [Storydoc MCP server](https://mcp.storydoc.com/mcp): Generate and manage Storydoc presentations. Made by Storydoc. Works with all engines.
+- [Suppr MCP](https://github.com/WildDataX/suppr-mcp): Translates PDF, DOCX and PPTX documents and searches PubMed. Made by WildData. Works with all engines.
+- [Typst MCP](https://github.com/johannesbrandenburger/typst-mcp): Lets an agent write and check Typst documents and convert LaTeX to Typst. Made by johannesbrandenburger. Works with all engines.
 - [UNS-MCP](https://github.com/Unstructured-IO/UNS-MCP): An MCP server from Unstructured-IO. The research lists it under docs, notes, knowledge bases and office files. Made by Unstructured-IO. Works with all engines.
+- [Word MCP Live](https://github.com/ykarapazar/word-mcp-live): Lets an agent edit Word documents while they are open, with tracked changes and undo. Made by ykarapazar. Works with all engines.
+- [WordPress Remote MCP](https://github.com/Automattic/mcp-wordpress-remote): Lets an agent manage WordPress sites, posts and pages through a remote MCP connection. Made by Automattic. Works with all engines.
+- [WPS MCP](https://github.com/ELDment/wps-mcp): Lets an agent edit documents, spreadsheets and presentations in WPS Office. Made by ELDment. Works with all engines.
+- [zhtw-mcp](https://github.com/sysprog21/zhtw-mcp): Lets an agent lint Traditional Chinese (Taiwan) text for wording, terminology and localization problems. Made by sysprog21. Works with all engines.
 
 ## Documentation
 
+- [1C BSL Platform Context MCP](https://github.com/alkoleft/mcp-bsl-platform-context): Gives an agent 1C:Enterprise syntax and object model reference. Made by alkoleft. Works with all engines.
+- [AFFiNE MCP Server](https://github.com/DAWNCR0W/affine-mcp-server): Lets an agent read and edit AFFiNE workspaces, documents and databases. Made by DAWNCR0W. Works with all engines.
+- [Agility CMS MCP server](https://mcp.agilitycms.com/api/mcp): Access and manage content in the Agility headless CMS. Made by Agility CMS. Works with all engines.
+- [Apple Doc MCP](https://github.com/MightyDillah/apple-doc-mcp): Lets an agent search Apple Developer Documentation. Made by MightyDillah. Works with all engines.
+- [Apple Docs MCP](https://github.com/kimsungwhee/apple-docs-mcp): Searches Apple developer docs, WWDC videos and API references. Made by kimsungwhee. Works with all engines.
+- [Apple RAG MCP](https://github.com/BingoWon/apple-rag-mcp): Lets an agent search Apple developer docs and WWDC transcripts and browse SwiftUI and UIKit topics. Made by BingoWon. Works with all engines.
+- [Arkon](https://github.com/nduckmink/arkon): Lets agents query a self-hosted team knowledge base with access policies over MCP. Made by nduckmink. Works with all engines.
+- [Atlassian Confluence MCP](https://github.com/aashari/mcp-server-atlassian-confluence): Lets an agent search and read Confluence spaces and pages as Markdown. Made by aashari. Works with all engines.
+- [Augments MCP Server](https://github.com/augmnt/augments-mcp-server): Gives Claude Code current framework documentation with caching and multi-source lookup. Made by augmnt. Works with all engines.
+- [Claude Mermaid](https://github.com/veelenga/claude-mermaid): Previews Mermaid diagrams with live reload while an agent writes them. Made by veelenga. Works with all engines.
+- [CometChat Docs MCP](https://github.com/cometchat/docs-mcp): Lets a coding agent search CometChat docs to add chat, voice and video to an app. Made by CometChat. Works with all engines.
+- [Context MCP](https://github.com/dodopayments/context-mcp): Serves your own documentation to agents from a self-hosted MCP server. Made by Dodo Payments. Works with all engines.
+- [Cosmic CMS MCP server](https://www.cosmicjs.com): Manage Cosmic CMS content, media and object types, and use its AI generation. Made by Cosmic. Works with all engines.
+- [Dash MCP Server](https://github.com/Kapeli/dash-mcp-server): Lets an agent search API documentation sets installed in Dash on macOS. Made by Kapeli. Works with all engines.
+- [DeepWiki MCP](https://github.com/regenrek/deepwiki-mcp): Fetches DeepWiki pages for repositories so an agent can read up-to-date docs. Made by regenrek. Works with all engines.
+- [Easy Notion MCP](https://github.com/Grey-Iris/easy-notion-mcp): Lets an agent read and write Notion in Markdown with fewer tokens. Made by Grey-Iris. Works with all engines.
+- [Effect MCP](https://github.com/tim-smart/effect-mcp): Gives an agent access to Effect library documentation through MCP. Made by tim-smart. Works with all engines.
+- [Feishu MCP](https://github.com/cso1z/Feishu-MCP): Lets an agent read and edit Feishu or Lark documents and tasks, as an MCP server or a CLI with a skill. Made by cso1z. Works with all engines.
+- [Football Docs](https://github.com/withqwerty/football-docs): Gives coding agents searchable documentation for football data providers. Made by withqwerty. Works with all engines.
+- [godoc-mcp](https://github.com/mrjoshuak/godoc-mcp): Gives coding agents structured Go package documentation instead of whole source files, saving context. Made by mrjoshuak. Works with all engines.
+- [Google Keep MCP](https://github.com/feuerdev/keep-mcp): Lets an agent read, create and update notes in Google Keep. Made by feuerdev. Works with all engines.
+- [HackMD MCP](https://github.com/yuna0x0/hackmd-mcp): Lets an agent read and write HackMD notes. Made by yuna0x0. Works with all engines.
+- [jDocMunch MCP](https://github.com/jgravelle/jdocmunch-mcp): Lets an agent fetch just the documentation section it needs from Markdown, RST, OpenAPI and other formats. Made by jgravelle. Works with all engines.
+- [Librarian MCP](https://github.com/ngmeyer/librarian-mcp): Gives Claude a librarian for your Obsidian vault with links and graph traversal. Made by ngmeyer. Works with all engines.
+- [MCP Documentation Server](https://github.com/andrea9293/mcp-documentation-server): Lets an agent store documents and search them semantically, with Gemini integration. Made by andrea9293. Works with all engines.
+- [MCP Logseq](https://github.com/ergut/mcp-logseq): Lets an agent read and write Logseq pages. Made by ergut. Works with all engines.
+- [MCP Outline](https://github.com/Vortiago/mcp-outline): Lets an agent read and write documents in Outline. Made by Vortiago. Works with all engines.
+- [MCP SAP Docs](https://github.com/marianfoo/mcp-sap-docs): Lets an agent search SAP documentation. Made by marianfoo. Works with all engines.
+- [MCP UniFi Applications](https://github.com/KallistoX/mcp-unifi-applications): Lets an agent search the official UniFi API documentation. Made by KallistoX. Works with all engines.
+- [MCPVault](https://github.com/bitbonsai/mcpvault): Gives an agent safe read and write access to an Obsidian vault. Made by bitbonsai. Works with all engines.
+- [MDN MCP](https://github.com/mdn/mcp): Lets an agent look up MDN web documentation. Made by MDN. Works with all engines.
+- [MediaWiki MCP Server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server): Lets an agent read and edit any MediaWiki. Made by Professional Wiki. Works with all engines.
 - [Mintlify](https://www.mintlify.com/docs/ai/mintlify-mcp): Search, read, and edit your documentation. Made by Mintlify. Works with all engines.
+- [Notion MCP Server](https://github.com/suekou/mcp-notion-server): Lets an agent read and update Notion pages and databases. Made by suekou. Works with all engines.
+- [Obsidian MCP](https://github.com/StevenStavrakis/obsidian-mcp): Lets an agent read, search and edit notes in an Obsidian vault. Made by StevenStavrakis. Works with all engines.
+- [Obsidian MCP Plugin](https://github.com/aaronsb/obsidian-mcp-plugin): Gives agents direct access to an Obsidian vault for reading, searching and editing notes. Made by aaronsb. Works with all engines.
+- [Rust Docs MCP](https://github.com/snowmead/rust-docs-mcp): Lets an agent explore Rust crate docs and source code. Made by snowmead. Works with all engines.
+- [Seekstone](https://github.com/shaqmughal/seekstone): Lets an agent search and read an Obsidian vault from disk. Made by shaqmughal. Works with all engines.
+- [SurveyJS MCP server](https://surveyjs.io/documentation/surveyjs-mcp-server): Search SurveyJS docs and API references to build forms and surveys. Made by SurveyJS. Works with all engines.
+- [Tailor MCP server](https://docs.tailor.tech): Search, list and read Tailor Platform documentation. Made by Tailor. Works with all engines.
+- [Uno Platform MCP server](https://mcp.platform.uno/v1): Provides up-to-date Uno Platform documentation and prompts to coding agents. Made by Uno Platform. Works with all engines.
+- [Vaadin MCP server](https://mcp.vaadin.com/docs/): Search Vaadin documentation and get help with Vaadin development tasks. Made by Vaadin. Works with all engines.
+- [Vault Cortex](https://github.com/aliasunder/vault-cortex): Lets an agent search and edit an Obsidian vault with memory and tasks, locally or remotely. Made by aliasunder. Works with all engines.
+- [VisioForge MCP server](https://www.visioforge.com/): Look up VisioForge .NET SDK API references, code examples and deployment guides. Made by VisioForge. Works with all engines.
+- [Yuque MCP Server](https://github.com/yuque/yuque-mcp-server): Lets an agent read and write Yuque knowledge bases and documents. Made by Yuque. Works with all engines.
+- [Zig MCP](https://github.com/zig-wasm/zig-mcp): Gives an agent current docs for the Zig standard library and builtins. Made by zig-wasm. Works with all engines.
 
 ## Design
 
+- [3DOptix MCP server](https://www.3doptix.com): Run optical design, simulation and ray-tracing analysis in 3DOptix, with import from Zemax and CAD files. Made by 3DOptix. Works with all engines.
+- [3ds Max MCP](https://github.com/cl0nazepamm/3dsmax-mcp): Lets an agent work with scenes in Autodesk 3ds Max. Made by cl0nazepamm. Works with all engines.
+- [Abyssale MCP server](https://abyssale.com): Browse, generate and import Abyssale designs such as banners, videos and PDFs. Made by Abyssale. Works with all engines.
 - [Adobe for creativity](https://developer.adobe.com/adobe-for-creativity/): Ideate, create, and deliver with Adobe pro tools. Made by Adobe Inc.. Works with all engines.
+- [Adobe MCP](https://github.com/mikechambers/adb-mcp): Lets an agent control Adobe apps such as Photoshop and Premiere Pro. Made by mikechambers. Works with all engines.
+- [Altium Designer MCP](https://github.com/embedded-society/altium-designer-mcp): Lets an agent manage Altium Designer component libraries. Made by embedded-society. Works with all engines.
+- [Altium MCP](https://github.com/coffeenmusic/altium-mcp): Lets an agent read and edit Altium designs through scripts. Made by coffeenmusic. Works with all engines.
+- [Approval Studio MCP server](https://approval.studio): Work with Approval Studio online proofing for creative teams reviewing designs. Made by Approval Studio. Works with all engines.
+- [ARCAT MCP server](https://mcp.arcat.com/mcp): Search building products and manufacturers, with CAD, BIM and specs organised by CSI, from arcat.com. Made by ARCAT. Works with all engines.
+- [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist): Lets a coding agent draw, inspect, animate and export pixel art inside an open Aseprite window, through an MCP server plus skills. Made by with-pebbly. Works with all engines.
+- [Aseprite MCP](https://github.com/diivi/aseprite-mcp): Lets an agent create and edit pixel art and animations in Aseprite. Made by diivi. Works with all engines.
+- [AutoCAD MCP](https://github.com/puran-water/autocad-mcp): Lets an agent draw and edit in AutoCAD LT by running AutoLISP, with undo and P&ID symbol support. Made by puran-water. Works with all engines.
+- [AutoCAD MCP](https://github.com/U-C4N/Autocad-MCP): Lets an agent draw, edit and read DWG and DXF drawings, live in AutoCAD or headless. Made by U-C4N. Works with all engines.
 - [Autodesk Product Help](https://help.autodesk.com/view/ADSKMCP/ENU/?guid=ADSKMCP_KnowledgeMcp_autodesk_product_help_mcp_server_html): Securely access Autodesk's help documentation. Made by Autodesk, Inc.. Works with all engines.
+- [Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp): Lets an agent search award-winning websites for design inspiration. Made by INSANE0777. Works with all engines.
+- [Bambu Printer MCP](https://github.com/DMontgomery40/bambu-printer-mcp): Lets an agent edit STL files, slice and print on Bambu Lab 3D printers. Made by DMontgomery40. Works with all engines.
+- [Better Design](https://github.com/marvkr/better-design): Serves design systems, tokens, UI principles and accessibility rules to coding agents, plus a shadcn/ui registry. Made by marvkr. Works with all engines.
+- [Blender MCP Bridge](https://github.com/seehiong/blender-mcp-bridge): Lets an agent model, sculpt and prepare 3D prints in Blender. Made by seehiong. Works with all engines.
+- [Blenderwright](https://github.com/HoldMyBeer-gg/blenderwright): Lets an agent model, texture and render in Blender. Made by HoldMyBeer-gg. Works with all engines.
+- [Blockbench MCP Plugin](https://github.com/jasonjgardner/blockbench-mcp-plugin): Adds an MCP server to Blockbench so agents can build and edit 3D models. Made by jasonjgardner. Works with all engines.
+- [Blueprint MCP](https://github.com/ArcadeAI/blueprint-mcp): Generates diagrams that explain a codebase and its system architecture. Made by Arcade AI. Works with all engines.
+- [Boxicons MCP server](https://boxicons.com): Search Boxicons and get icon code for React, Vue, Svelte, JavaScript and the icon font. Made by Boxicons. Works with all engines.
+- [Brandfetch MCP server](https://docs.brandfetch.com/mcp/overview): Search brands and get their logos, colors and company data from Brandfetch. Made by Brandfetch. Works with all engines.
+- [build123d MCP](https://github.com/pzfreo/build123d-mcp): Helps an agent build 3D CAD models with build123d. Made by pzfreo. Works with all engines.
+- [CAD MCP](https://github.com/daobataotie/CAD-MCP): Lets an agent draw and edit CAD drawings through commands sent to CAD software. Made by daobataotie. Works with all engines.
+- [CATIA V5 MCP](https://github.com/daiemon12/catia-v5-mcp-server): Lets an agent control CATIA V5 CAD models. Made by daiemon12. Works with all engines.
+- [Cinema 4D MCP](https://github.com/ttiimmaacc/cinema4d-mcp): Lets Claude build and change 3D scenes in Cinema 4D. Made by ttiimmaacc. Works with all engines.
+- [Claude Talk to Figma MCP](https://github.com/arinspunk/claude-talk-to-figma-mcp): Lets Claude and other AI tools read, analyse and modify Figma designs. Made by arinspunk. Works with all engines.
+- [Copper KiCad MCP](https://github.com/claynicholson/copper-kicad-mcp): Lets an agent design orderable KiCad boards: schematic, parts, routing, checks and fab files. Made by claynicholson. Works with all engines.
+- [Creative Market MCP server](https://creativemarket.com): Search fonts, templates and graphics from creators on Creative Market. Read-only, no account needed. Made by Creative Market. Works with all engines.
+- [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons): Lets an agent find and use thousands of curated dashboard icons and logos from a free CDN. Made by homarr-labs. Works with all engines.
+- [Design System Extractor](https://github.com/freema/mcp-design-system-extractor): Lets an agent pull component HTML and styles from Storybook design systems. Made by freema. Works with all engines.
+- [Design Systems MCP](https://github.com/southleft/design-systems-mcp): Answers an agent's questions about design system components, tokens and patterns. Made by Southleft. Works with all engines.
+- [divRIOTS (html.to.design) MCP server](https://divriots.com/mcp/): Convert web pages, HTML and design or document files into Figma layers, PDF, PowerPoint and other formats. Made by divRIOTS. Works with all engines.
+- [draw.io Scientific Illustrator](https://github.com/icebird1998/drawio-scientific-illustrator): Lets an agent draw scientific illustrations step by step on a live draw.io canvas. Made by icebird1998. Works with all engines.
+- [EDA Agent](https://github.com/salitronic/eda-agent): Lets an agent edit an open Altium Designer, KiCad or EasyEDA Pro design in place. Made by salitronic. Works with all engines.
 - [editor-mcp-server](https://github.com/playcanvas/editor-mcp-server): MCP Server for AI automation of the PlayCanvas Editor. Made by playcanvas. Works with all engines.
+- [EPLAN MCP](https://github.com/Canary-ECAD/eplan-mcp): Lets an agent drive EPLAN Electric P8 through actions, scripts, its data model and exports. Made by Canary ECAD. Works with all engines.
 - [Eraser](https://docs.eraser.io/docs/mcp): Generate, manage, and update Eraser diagrams and files. Made by Eraser. Works with all engines.
 - [Excalidraw](https://github.com/excalidraw/excalidraw-mcp): MCP for creating interactive hand drawn diagrams in Excalidraw. Made by excalidraw. Works with all engines.
+- [Excalidraw Architect MCP](https://github.com/BV-Venky/excalidraw-architect-mcp): Turns your architecture into a queryable graph and draws it as Excalidraw diagrams. Made by BV-Venky. Works with all engines.
+- [Figma Console MCP](https://github.com/southleft/figma-console-mcp): Connects agents to Figma to extract, create and debug design system components. Made by southleft. Works with all engines.
+- [Figma Flutter MCP](https://github.com/mhmzdev/figma-flutter-mcp): Gives coding agents Figma design tokens so they can write Flutter code. Made by mhmzdev. Works with all engines.
+- [Figma MCP Bridge](https://github.com/gethopp/figma-mcp-bridge): Connects Figma through a plugin to avoid REST API limits. Made by gethopp. Works with all engines.
+- [Figma MCP Server](https://github.com/Antonytm/figma-mcp-server): Lets an agent read and work with Figma designs. Made by Antonytm. Works with all engines.
+- [Figma UI MCP](https://github.com/TranHoaiHung/figma-ui-mcp): Lets an agent draw UI on the Figma canvas and read designs back as data. Made by TranHoaiHung. Works with all engines.
+- [Figwright](https://github.com/awdr74100/figwright): Turns Figma designs into framework-aware code and pushes code changes back to the canvas through a two-way MCP server. Made by awdr74100. Works with all engines.
+- [FreeCAD Robust MCP](https://github.com/spkane/freecad-addon-robust-mcp-server): Lets an agent build and edit FreeCAD models. Made by spkane. Works with all engines.
 - [freecad-mcp](https://github.com/neka-nat/freecad-mcp): FreeCAD MCP(Model Context Protocol) server. Made by neka-nat. Works with all engines.
+- [Frontitude MCP server](https://www.frontitude.com/mcp): Write UX copy that matches your product using your team's approved wording and translations in Frontitude. Made by Frontitude. Works with all engines.
+- [Fusion 360 MCP Server](https://github.com/faust-machines/fusion360-mcp-server): Lets an agent work in Autodesk Fusion 360. Made by faust-machines. Works with all engines.
 - [Gamma](https://mcp.gamma.app/mcp): Create presentations, docs, socials, and sites with AI. Made by Gamma. Works with all engines.
+- [GIMP MCP](https://github.com/gimp-mcp/gimp-mcp): Lets an agent edit images in GIMP through a plugin and MCP server. Made by gimp-mcp. Works with all engines.
 - [Google Design](https://design.googleapis.com/mcp): Provides UX capabilities to enhance the design output and understanding of AI systems. Made by design.googleapis.com (name checked by the MCP registry). Works with all engines.
 - [Google Stitch](https://stitch.googleapis.com/mcp): Interact with the Stitch API using natural language commands. Made by stitch.googleapis.com (name checked by the MCP registry). Works with all engines.
 - [heroui-mcp](https://github.com/heroui-inc/heroui-mcp): MCP servers for HeroUI React v3 and HeroUI Native. Made by heroui-inc. Works with all engines.
+- [Icon Composer MCP](https://github.com/ethbak/icon-composer-mcp): Lets an agent create and edit Apple Icon Composer bundles with Liquid Glass rendering. Made by ethbak. Works with all engines.
+- [Icons8 MCP server](https://icons8.com/mcp): Search and fetch Icons8 icons and Ouch illustrations as SVG, PNG or animation files. Made by Icons8. Works with all engines.
+- [Illustrator MCP](https://github.com/krVatsal/illustrator-mcp): Lets an agent work with Adobe Illustrator through MCP. Made by krVatsal. Works with all engines.
+- [Illustrator MCP Server](https://github.com/ie3jp/illustrator-mcp-server): Lets an agent read, create and export Adobe Illustrator designs. Made by ie3jp. Works with all engines.
+- [Jeda.ai MCP server](https://jeda.ai): Generate visual strategy artifacts such as SWOT analyses, flowcharts, mind maps and Gantt diagrams as SVG. Made by Jeda.ai. Works with all engines.
+- [KiCad MCP Pro](https://github.com/oaslananka/kicad-mcp-pro): Lets an agent work on KiCad schematics and PCBs, run checks and prepare manufacturing files. Made by oaslananka. Works with all engines.
+- [KiCAD MCP Server](https://github.com/mixelpixx/KiCAD-MCP-Server): Lets an agent work directly with KiCAD electronics design projects. Made by mixelpixx. Works with all engines.
+- [Kiln](https://github.com/codeofaxel/Kiln): Lets an agent design, slice and print 3D models on common printers. Made by codeofaxel. Works with all engines.
+- [Lanhu MCP](https://github.com/dsphper/lanhu-mcp): Lets agents read requirements and download assets from Lanhu design collaboration. Made by dsphper. Works with all engines.
+- [Lanhu MCP](https://github.com/MrDgbot/lanhu-mcp): Lets an agent read Lanhu design files. Made by MrDgbot. Works with all engines.
+- [Logo.dev MCP server](https://www.logo.dev/docs/mcp/introduction): Find brands, logos and brandmarks, and manage Logo.dev brand subscriptions and webhooks. Made by Logo.dev. Works with all engines.
 - [Lucid](https://mcp.lucid.app/mcp): Ideate, diagram, and align teams. Made by Lucid Software. Works with all engines.
 - [Magic Patterns](https://www.magicpatterns.com/docs/documentation/features/mcp-server/overview): Discuss and iterate on Magic Patterns designs. Made by Magic Patterns. Works with all engines.
+- [MasterGo Magic MCP](https://github.com/mastergo-design/mastergo-magic-mcp): Connects MasterGo design files to agents. Made by MasterGo. Works with all engines.
+- [MCP Server for Revit](https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python): Lets an agent read and change Autodesk Revit models. Made by mcp-servers-for-revit. Works with all engines.
 - [Mermaid Chart](https://docs.mermaidchart.com/ai/mcp-server): Validates Mermaid syntax, renders diagrams as high quality SVG, and displays them instantly in an interactive. Made by Mermaid Chart Inc. Works with all engines.
 - [mermaid-mcp-server](https://github.com/peng-shawn/mermaid-mcp-server): A Model Context Protocol (MCP) server that converts Mermaid diagrams to PNG images. Made by peng-shawn. Works with all engines.
+- [MifBlender](https://github.com/mifsopo1/MifBlender): Lets an agent model, rig, animate and render in Blender. Made by mifsopo1. Works with all engines.
 - [Miro](https://developers.miro.com/docs/miro-mcp): Access and create new content on Miro boards. Made by Miro. Works with all engines.
 - [miro-ai](https://github.com/miroapp/miro-ai): Official Miro AI developer tools and integrations. Made by miroapp. Works with all engines.
+- [multiCAD MCP](https://github.com/AnCode666/multiCAD-mcp): Lets an agent drive CAD software such as AutoCAD and ZWCAD. Made by AnCode666. Works with all engines.
+- [Muzli MCP server](https://muz.li/mcp/): Design pages from a library of real design work and host them. Made by Muzli. Works with all engines.
+- [Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io): Lets an agent draw and edit draw.io diagrams by chat, through a web app, desktop app or MCP server. Made by DayuanJiang. Works with all engines.
+- [NX MCP](https://github.com/DreamEnding/NX_MCP): Lets an agent control Siemens NX through dozens of CAD tools. Made by DreamEnding. Works with all engines.
+- [Octopus.do sitemaps MCP server](https://octopus.do/docs): Read and edit octopus.do visual sitemaps: pages, blocks and review notes. Made by Octopus.do. Works with all engines.
+- [Onshape MCP](https://github.com/hedless/onshape-mcp): Lets an agent work with Onshape CAD documents. Made by hedless. Works with all engines.
+- [OpenSCAD MCP](https://github.com/RobertCoop/openscad-mcp): Lets an agent create and render 3D models with OpenSCAD. Made by RobertCoop. Works with all engines.
 - [OpenSCAD-MCP-Server](https://github.com/jhacksman/OpenSCAD-MCP-Server): Devin's attempt at creating an OpenSCAD MCP Server that takes a user prompt and generates a preview image and 3d file. Made by jhacksman. Works with all engines.
+- [OrcaSlicer MCP](https://github.com/MaxEllis/orcaslicer-mcp): Lets an agent drive OrcaSlicer to load 3D models, tune print settings, slice and analyze the result. Made by MaxEllis. Works with all engines.
+- [Photopea MCP Server](https://github.com/attalla1/photopea-mcp-server): Lets an agent edit images in Photopea. Made by attalla1. Works with all engines.
+- [Photoshop MCP](https://github.com/alisaitteke/photoshop-mcp): Lets an agent control Adobe Photoshop with 118 tools. Made by alisaitteke. Works with all engines.
+- [Photoshop MCP Server](https://github.com/loonghao/photoshop-python-api-mcp-server): Lets an agent edit images in Adobe Photoshop. Made by loonghao. Works with all engines.
+- [RhinoAI](https://github.com/mcneel/RhinoAI): Adds AI features and an MCP connection to Rhino so agents can work with 3D models. Made by McNeel. Works with all engines.
+- [RVT MCP](https://github.com/bimwright/rvt-mcp): Lets an agent query and edit Autodesk Revit BIM elements, views, schedules and families. Made by bimwright. Works with all engines.
+- [Savee MCP server](https://savee.com): Reads Savee saves, boards, feed and comments, searches the library and saves items to boards. Made by Savee. Works with all engines.
+- [Seeed KiCad MCP Server](https://github.com/Seeed-Studio/kicad-mcp-server): Lets an agent analyze KiCad schematics and PCBs, trace pin connections and edit designs. Made by Seeed Studio. Works with all engines.
+- [SketchUp MCP](https://github.com/mhyrr/sketchup-mcp): Lets an agent create and edit 3D models in SketchUp. Made by mhyrr. Works with all engines.
+- [SolidWorks MCP](https://github.com/alisamsam/Solidworks-MCP): Lets an agent create SolidWorks parts, sketches and features. Made by alisamsam. Works with all engines.
+- [SolidWorks MCP](https://github.com/hjbaard/SolidWorks-MCP): Lets an agent build, measure and check parts and assemblies in a running SolidWorks. Made by hjbaard. Works with all engines.
+- [SolidWorks MCP TS](https://github.com/vespo92/SolidworksMCP-TS): Lets an agent automate SolidWorks. Made by vespo92. Works with all engines.
+- [Spline MCP server](https://docs.spline.design/generate/spline-mcp-server): Build and edit Spline 3D scenes: create files and generate 3D models and images. Made by Spline. Works with all engines.
+- [Supernova MCP server](https://supernova.io): Access and maintain design system docs, tokens, components and context in Supernova. Made by Supernova. Works with all engines.
+- [SVGator MCP server](https://mcp.svgator.com/mcp): Browse, create, edit and export animated SVG projects in an SVGator account. Made by SVGator. Works with all engines.
+- [theSVG](https://github.com/glincker/thesvg): Lets agents search and use thousands of official brand logos and cloud icons as SVG. Made by glincker. Works with all engines.
 - [Three.js 3D Viewer](https://github.com/modelcontextprotocol/ext-apps/blob/main/examples/pdf-server/README.md): Demo 3D viewer that renders interactive 3D scenes and models using Three.js. Made by Model Context Protocol Community. Works with all engines.
 - [tldraw](https://tldraw.notion.site/tldraw-mcp-app): Let Claude sketch, draw, and diagram with you. Made by tldraw. Works with all engines.
 - [Trimble SketchUp](https://help.sketchup.com/en/sketchup-claude-connector): Create and iterate 3D models for use in SketchUp. Made by Trimble SketchUp. Works with all engines.
+- [Whimsical MCP server](https://whimsical.com/mcp): Create and edit flowcharts, mind maps, wireframes and docs in Whimsical, or search a workspace. Made by Whimsical. Works with all engines.
 - [zeplin/mcp-server](https://github.com/zeplin/mcp-server): MCP server for Zeplin, used for screen and component code generation. Made by zeplin. Works with all engines.
+- [zeroheight MCP server](https://help.zeroheight.com/hc/en-us/articles/48004395674011-zeroheight-MCP-overview): Read zeroheight design system styleguides. Made by zeroheight. Works with all engines.
 
 ## Video, audio and images
 
+- [Ableton Live MCP](https://github.com/bschoepke/ableton-live-mcp): Lets an agent control Ableton Live sessions, tracks and clips. Made by bschoepke. Works with all engines.
+- [Ableton MCP Extended](https://github.com/uisato/ableton-mcp-extended): Lets an agent control Ableton Live. Made by uisato. Works with all engines.
+- [Adobe Premiere Pro MCP](https://github.com/ayushozha/AdobePremiereProMCP): Lets an agent edit in Adobe Premiere Pro. Made by ayushozha. Works with all engines.
+- [After Effects MCP](https://github.com/Dakkshin/after-effects-mcp): Lets an agent control Adobe After Effects. Made by Dakkshin. Works with all engines.
+- [After Effects MCP](https://github.com/kumoproductions/mcp-aftereffects): Lets an agent inspect and edit Adobe After Effects projects and render frames. Made by kumoproductions. Works with all engines.
+- [Agent Storyboard](https://github.com/Yuuhann1999/agent-storyboard): Lets agents write storyboards and generate images, video and voice over MCP. Made by Yuuhann1999. Works with all engines.
+- [AI Studios MCP server](https://www.aistudios.com): Create AI avatar videos, dub videos, and generate images and clips from your AI Studios account. Made by DeepBrain AI. Works with all engines.
 - [AllVoiceLab-MCP](https://github.com/allvoicelab/AllVoiceLab-MCP): Official AllVoiceLab Model Context Protocol (MCP) server, supporting interaction with text to speech. Made by allvoicelab. Works with all engines.
+- [Angelcam MCP server](https://mcp.angelcam.com): Read-only access to Angelcam security cameras: live snapshots, recordings and camera health. Made by Angelcam. Works with all engines.
+- [Argil MCP server](https://docs.argil.ai/v2/mcp): Make videos such as ads, explainers and films from a brief with a video agent, plus images and clips. Made by Argil. Works with all engines.
 - [assemblyai-mcp](https://github.com/AssemblyAI/assemblyai-mcp): An MCP server from AssemblyAI. The research lists it under media: image, video, audio, speech. Made by AssemblyAI. Works with all engines.
+- [Audacity MCP](https://github.com/xDarkzx/Audacity-MCP): Lets an agent edit audio in Audacity. Made by xDarkzx. Works with all engines.
+- [AudD MCP server](https://docs.audd.io/mcp/): Identify songs, monitor audio streams for music and call the AudD music recognition API. Made by AudD. Works with all engines.
 - [Audible](https://help.audible.com/s/article/connect-audible-to-claude?language=en_US): Ask for audiobook recommendations. Made by Audible. Works with all engines.
+- [Audio Studio MCP](https://github.com/kanaworksai-hue/audio-studio-mcp): Generates songs with vocals, background music and sound effects locally for Claude Code and other MCP clients. Made by kanaworksai-hue. Works with all engines.
+- [Bunny Studio MCP server](https://bunnystudio.com/integrations/mcp/): Hire professional voice actors and order human voice-overs and audio ads. Made by Bunny Studio. Works with all engines.
+- [Clipy MCP](https://github.com/clipy-recorder/clipy-mcp): Lets an agent search your Clipy screen recordings and read their transcripts. Made by Clipy. Works with all engines.
 - [Cloudinary](https://cloudinary.com/documentation/cloudinary_llm_mcp#available_mcp_servers): Manage, transform and deliver your images & videos. Made by Cloudinary. Works with all engines.
+- [Comfy MCP](https://github.com/Comfy-Org/comfy-mcp): Lets agents run workflows on your local ComfyUI. Made by Comfy. Works with all engines.
+- [Comfy Pilot](https://github.com/ConstantineB6/comfy-pilot): Lets Claude Code see and edit ComfyUI workflows. Made by ConstantineB6. Works with all engines.
+- [ComfyUI MCP](https://github.com/artokun/comfyui-mcp): Lets an agent generate images, video and audio in ComfyUI and author, run and edit its workflows. Made by artokun. Works with all engines.
 - [comfyui-mcp-server](https://github.com/joenorton/comfyui-mcp-server): Lightweight Python based MCP (Model Context Protocol) server for local ComfyUI. Made by joenorton. Works with all engines.
+- [DaVinci Resolve MCP](https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp): Lets an agent edit a DaVinci Resolve timeline, cut clips and grade color. Made by flamexnreal. Works with all engines.
+- [DaVinci Resolve MCP](https://github.com/hiteshK03/davinci-resolve-mcp): Lets an agent read and edit DaVinci Resolve projects and timelines, with local transcription. Made by hiteshK03. Works with all engines.
 - [Descript](https://help.descript.com/hc/en-us/articles/45008080343053-Connect-Descript-to-Claude): Import, edit, or create video with prompts. Made by Descript. Works with all engines.
+- [DINO-X MCP](https://github.com/IDEA-Research/DINO-X-MCP): Lets an agent detect, locate and caption objects in images with the DINO-X vision model. Made by IDEA Research. Works with all engines.
+- [earshot](https://github.com/Leonxlnx/earshot): Generates sound effects in code from plain-language requests, CPU-only. Made by Leonxlnx. Works with all engines.
+- [Embody](https://github.com/dylanroscover/Embody): Lets an agent build and edit TouchDesigner projects. Made by dylanroscover. Works with all engines.
 - [ffmpeg-mcp](https://github.com/egoist/ffmpeg-mcp): An MCP server for FFmpeg. Made by egoist. Works with all engines.
 - [ffmpeg-mcp](https://github.com/video-creator/ffmpeg-mcp): Using ffmpeg command line to achieve an mcp server, can be very convenient, through the dialogue to achieve the local. Made by video-creator. Works with all engines.
+- [FileSpin MCP server](https://developers.filespin.io/api-reference/tools/mcp-server/): Search, upload, edit, transform and share images, videos and documents in the FileSpin digital asset manager. Made by FileSpin. Works with all engines.
+- [Final Cut Pro MCP](https://github.com/DareDev256/fcp-mcp-server): Lets an agent read, edit and generate Final Cut Pro timelines through FCPXML. Made by DareDev256. Works with all engines.
+- [FL Studio MCP](https://github.com/karl-andres/fl-studio-mcp): Lets an agent control FL Studio. Made by karl-andres. Works with all engines.
+- [FL Studio MCP](https://github.com/rosasynthesiz/flstudio-mcp): Lets an agent control FL Studio for mixing and production. Made by rosasynthesiz. Works with all engines.
+- [Flow MCP](https://github.com/GTAI-1/flow-mcp): Lets Claude or Codex generate videos and images in Google Flow using your Google AI subscription. Made by GTAI-1. Works with all engines.
+- [foriio MCP server](https://www.foriio.com): Search creators, publish portfolio works, view analytics and manage jobs on foriio. Made by foriio. Works with all engines.
+- [FXHoudini MCP](https://github.com/healkeiser/fxhoudinimcp): Lets an agent build and edit scenes in SideFX Houdini. Made by healkeiser. Works with all engines.
+- [Game Asset MCP](https://github.com/sato942/game-asset-mcp): Lets an agent make 2D and 3D game assets from text with Hugging Face models. Made by sato942. Works with all engines.
 - [genmedia-creative-studio](https://github.com/GoogleCloudPlatform/genmedia-creative-studio): GenMedia Creative Studio is a generative media user experience highlighting the use of Gemini, Gemini Omni. Made by GoogleCloudPlatform. Works with all engines.
+- [gflow](https://github.com/ffroliva/gflow-cli): Lets an agent generate videos with Veo and images with Nano Banana through Google Flow, from text or images, via an MCP server or CLI. Made by ffroliva. Works with all engines.
 - [gladia-mcp](https://github.com/gladiaio/gladia-mcp): Speech to text for AI assistants. Made by gladiaio. Works with all engines.
 - [HeyGen](https://developers.heygen.com/mcp/overview): Avatar and voice video generation. Made by HeyGen. Works with all engines.
+- [Houdini MCP](https://github.com/capoomgit/houdini-mcp): Lets an agent control SideFX Houdini. Made by capoomgit. Works with all engines.
+- [Human MCP](https://github.com/mrgoonie/human-mcp): Gives agents vision, speech and image generation abilities. Made by mrgoonie. Works with all engines.
 - [imagesorcery-mcp](https://github.com/sunriseapps/imagesorcery-mcp): An MCP server providing tools for image processing operations. Made by sunriseapps. Works with all engines.
+- [Jellypod MCP server](https://www.jellypod.com/mcp): Create, import and publish Jellypod podcast episodes. Made by Jellypod. Works with all engines.
+- [JSON2Video MCP server](https://json2video.com/docs/v2/help-for-ai-agents/mcp-server?utm_source=mcp-registry&utm_medium=mcp-directory&utm_campaign=mcp-listing): Produce videos through the JSON2Video API with templates, AI voiceovers, subtitles and AI images. Made by JSON2Video. Works with all engines.
+- [Kinocut](https://github.com/KyaniteLabs/kinocut): Lets an agent edit and repurpose video with FFmpeg under guardrails. Made by KyaniteLabs. Works with all engines.
+- [Kive MCP server](https://kive.ai): Create on-brand AI product photography, images and videos from a Kive workspace. Made by Kive. Works with all engines.
+- [Kollus MCP server](https://docs.kollus.com): Query a Kollus video platform account in natural language: VOD content, analytics and docs. Made by Kollus. Works with all engines.
+- [Leonardo.Ai MCP server](https://leonardo.ai/leonardo-mcp): Create images and creative projects with Leonardo.Ai. Made by Leonardo.Ai. Works with all engines.
+- [Lightroom MCP](https://github.com/Automaat/lightroom-mcp): Lets an agent work with Adobe Lightroom Classic. Made by Automaat. Works with all engines.
+- [Live Coding Music MCP](https://github.com/williamzujkowski/live-coding-music-mcp): Lets an agent make music in Strudel. Made by williamzujkowski. Works with all engines.
+- [Logic Pro MCP](https://github.com/MongLong0214/logic-pro-mcp): Lets an agent control Logic Pro and read the project back. Made by MongLong0214. Works with all engines.
+- [Ludo.ai game assets MCP server](https://ludo.ai): Generate game assets: sprites, animations, rigged 3D models, video, music, sound effects and voices. Made by Ludo.ai. Works with all engines.
+- [MaxMSP MCP Server](https://github.com/tiianhk/MaxMSP-MCP-Server): Lets an agent build and edit Max patches. Made by tiianhk. Works with all engines.
+- [MCP Image](https://github.com/shinpr/mcp-image): Lets an agent generate and edit images. Made by shinpr. Works with all engines.
+- [MCP Video Analyzer](https://github.com/guimatheus92/mcp-video-analyzer): Turns videos from YouTube, Loom and other sources into transcripts, key frames and OCR text. Made by guimatheus92. Works with all engines.
 - [mcp-server-stability-ai](https://github.com/tadasant/mcp-server-stability-ai): MCP Server integrating MCP Clients with Stability AI powered image manipulation functionalities. Made by tadasant. Works with all engines.
 - [mcp-youtube](https://github.com/anaisbetts/mcp-youtube): A Model Context Protocol Server for YouTube. Made by anaisbetts. Works with all engines.
+- [MeiGen AI Design MCP](https://github.com/jau123/MeiGen-AI-Design-MCP): Lets an agent find visual inspiration and generate images and videos with current models. Made by jau123. Works with all engines.
 - [Melon](https://tech.kakaoent.com/ai/using-melon-mcp-server-en/): Browse music charts & your personalized music picks. Made by Kakao Entertainment. Works with all engines.
+- [MemeCub](https://github.com/liyupi/memecub): Lets an agent find reaction memes and GIFs. Made by liyupi. Works with all engines.
+- [MeshMuse](https://github.com/liebridunin1973/meshmuse): Lets an AI build objects, materials and lights in Blender, and lets external AI clients connect. Made by liebridunin1973. Works with all engines.
+- [Mubert music MCP server](https://mcp.mubert.com): Generate, edit and stream royalty-free music, or search a licensed catalogue. Made by Mubert. Works with all engines.
+- [Mux MCP server](https://mcp.mux.com): Work with the Mux video API through Mux's own MCP server. Made by Mux. Works with all engines.
 - [mux-ts](https://github.com/muxinc/mux-ts): Official Mux API wrapper for Node projects, supporting both Mux Data and Mux Video. Made by muxinc. Works with all engines.
+- [Nano Banana MCP Server](https://github.com/zhongweili/nanobanana-mcp-server): Lets an agent generate images with Google Gemini. Made by zhongweili. Works with all engines.
+- [OpenReality](https://github.com/reality-opened/openreality): Turns phone video into 3D scenes that Claude, Codex or Cursor can query through MCP tools. Made by reality-opened. Works with all engines.
+- [OpenSubtitles MCP server](https://mcp.opensubtitles.com): Searches, inspects and downloads subtitles for movies and TV shows from OpenSubtitles.com. Made by OpenSubtitles. Works with all engines.
+- [Panda Video MCP server](https://www.pandavideo.com): Uploads, organizes and configures hosted videos in Panda Video, with analytics, AI subtitles and Shorts. Made by Panda Video. Works with all engines.
+- [PiAPI MCP Server](https://github.com/apinetwork/piapi-mcp-server): Lets an agent generate images, video and music through PiAPI. Made by apinetwork. Works with all engines.
+- [Pixelle MCP](https://github.com/ATH-MaaS/Pixelle-MCP): Lets an agent generate images, video and audio through ComfyUI workflows. Made by ATH-MaaS. Works with all engines.
 - [Play Sheet Music](https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/sheet-music-server): Ask Claude to generate and play some sheet music for you with a visual component. Made by Model Context Protocol Community. Works with all engines.
+- [Podpage MCP server](https://www.podpage.com/mcp/): Reads and manages Podpage podcast websites, including episodes and pages. Made by Podpage. Works with all engines.
+- [Premiere Pro MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP): Lets an agent edit video in Adobe Premiere Pro. Made by hetpatel-11. Works with all engines.
+- [Premiere Pro MCP](https://github.com/leancoderkavy/premiere-pro-mcp): Lets Claude, Codex or Cursor work in Adobe Premiere Pro through a local CEP bridge. Made by leancoderkavy. Works with all engines.
+- [Qencode MCP server](https://qencode.com): Analyzes, transcodes, edits, protects, stores and delivers video, including live streaming, through Qencode. Made by Qencode. Works with all engines.
+- [REAPER Daemon](https://github.com/wretcher207/reaper-daemon): Lets an agent read and set REAPER plugins and write automation. Made by wretcher207. Works with all engines.
+- [REAPER MCP](https://github.com/bonfire-systems/reaper-mcp): Lets an agent create, mix and master tracks in REAPER. Made by bonfire-systems. Works with all engines.
+- [REAPER MCP](https://github.com/TwelveTake-Studios/reaper-mcp): Lets an agent control REAPER for mixing, mastering, MIDI composition and music production. Made by TwelveTake Studios. Works with all engines.
+- [Reaper MCP](https://github.com/xDarkzx/Reaper-MCP): Lets an agent produce music in REAPER. Made by xDarkzx. Works with all engines.
+- [Reka MCP server](https://mcp.reka.ai/mcp): Searches videos, answers questions about them and extracts insights with Reka AI. Made by Reka. Works with all engines.
+- [remocn](https://github.com/Remocn/remocn): Gives an agent ready-made Remotion animations, transitions and scenes, installable through an MCP server, for building product demo videos. Made by Remocn. Works with all engines.
+- [Replicate Flux MCP](https://github.com/awkoy/replicate-flux-mcp): Lets an agent generate images and SVG assets with Flux models on Replicate. Made by awkoy. Works with all engines.
+- [Resolve Claude MCP](https://github.com/barckley75/resolve-claude-mcp): Lets Claude work with DaVinci Resolve Studio projects. Made by barckley75. Works with all engines.
+- [RunAPI MCP](https://github.com/runapi-ai/mcp): Lets an agent find models, check prices and create image, video and audio tasks on RunAPI. Made by RunAPI. Works with all engines.
+- [Runway MCP server](https://runway.com/mcp): Generates and edits video, images, audio and 3D with a Runway account. Made by Runway. Works with all engines.
+- [Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp): Lets an agent control Blender for 3D modeling. Made by EL4CTEO. Works with all engines.
+- [Scenario for Blender](https://github.com/scenario-labs/blender-plugin): Generates images, video, 3D models and PBR materials inside Blender, with a local MCP server so agents can drive it. Made by Scenario. Works with all engines.
+- [Shotstack MCP server](https://mcp.shotstack.io/): Generates, edits and renders videos through the Shotstack video editing API. Made by Shotstack. Works with all engines.
+- [Sonic Match MCP](https://github.com/js713-lab/sonic-match-mcp): Finds licence-safe music matches for video footage. Made by js713-lab. Works with all engines.
 - [Splice](https://support.splice.com/en/articles/14442749-getting-started-with-the-splice-mcp-server-beta): Search Splice's sounds catalog, build stacks & more. Made by Splice. Works with all engines.
 - [Spotify](https://support.spotify.com/): Music and podcast recommendations, just for you. Made by Spotify. Works with all engines.
 - [spotify-mcp](https://github.com/varunneal/spotify-mcp): MCP to connect your LLM with Spotify. Made by varunneal. Works with all engines.
+- [Suno MCP](https://github.com/AceDataCloud/SunoMCP): Lets an agent generate music, lyrics and covers with Suno through Ace Data Cloud. Made by AceDataCloud. Works with all engines.
+- [Supadata MCP](https://github.com/supadata-ai/mcp): Lets an agent get video transcripts and scrape web pages through Supadata. Made by Supadata. Works with all engines.
+- [Supercut MCP server](https://supercut.ai/agents/mcp-setup-guides): Read Supercut recordings, transcripts, frames and comments, within the user's permissions. Made by Supercut. Works with all engines.
+- [SuperStock MCP server](https://www.superstock.com/page/mcp): Search and license stock photography, vintage images and fine art from SuperStock. Made by SuperStock. Works with all engines.
+- [TouchDesigner MCP](https://github.com/8beeeaaat/touchdesigner-mcp): Lets an agent create and edit TouchDesigner networks and operators. Made by 8beeeaaat. Works with all engines.
+- [TouchDesigner MCP](https://github.com/Pantani/tdmcp): Lets an agent build TouchDesigner node networks from a description. Made by Pantani. Works with all engines.
+- [TwelveLabs MCP server](https://twelvelabs.io): Index, search and analyse video and create video embeddings with TwelveLabs. Made by TwelveLabs. Works with all engines.
+- [Unsplash MCP](https://github.com/cevatkerim/unsplash-mcp): Lets an agent search Unsplash photos with attribution. Made by cevatkerim. Works with all engines.
+- [Unsplash MCP Server](https://github.com/hellokaton/unsplash-mcp-server): Lets an agent search Unsplash images. Made by hellokaton. Works with all engines.
+- [Viddler MCP server](https://viddler.com/for-agents): List Viddler videos, manage access control and pull proof-of-viewing analytics. Made by Viddler. Works with all engines.
 - [video-audio-mcp](https://github.com/misbahsy/video-audio-mcp): An FFMPEG powered MCP server for basic Video and Audio editing. Made by misbahsy. Works with all engines.
 - [video-db/agent-toolkit](https://github.com/video-db/agent-toolkit): An open source agent toolkit that auto syncs SDK versions, docs, and examples, built for integration. Made by video-db. Works with all engines.
 - [video-editing-mcp](https://github.com/burningion/video-editing-mcp): MCP Interface for Video Jungle. Made by burningion. Works with all engines.
+- [WaveSpeed MCP Server](https://github.com/WaveSpeedAI/mcp-server): Lets an agent run image, video, audio and 3D models on WaveSpeed. Made by WaveSpeedAI. Works with all engines.
+- [Wondercraft MCP server](https://docs.wondercraft.ai/mcp-server): Create podcasts, voiceovers, music, sound effects, images and videos with Wondercraft. Made by Wondercraft. Works with all engines.
+- [YouTube Transcript MCP](https://github.com/jkawamoto/mcp-youtube-transcript): Lets an agent fetch the transcript of a YouTube video. Made by jkawamoto. Works with all engines.
+- [YouTube Uploader MCP](https://github.com/anwerj/youtube-uploader-mcp): Lets an agent upload, update and schedule YouTube videos. Made by anwerj. Works with all engines.
 - [youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server): MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics. Made by ZubeidHendricks. Works with all engines.
+- [yt-dlp MCP](https://github.com/kevinwatt/yt-dlp-mcp): Lets an agent search, inspect and download video and audio content, including subtitles, using yt-dlp. Made by kevinwatt. Works with all engines.
 
 ## Memory and knowledge
 
+- [Activity Frames](https://github.com/nossa-y/activity-frames): Records your workday locally into structured workflows that agents can recall and execute over MCP. Made by nossa-y. Works with all engines.
 - [agent-memory-server](https://github.com/redis/agent-memory-server): Fast and flexible memory for agents and AI applications using Redis. Made by redis. Works with all engines.
+- [AgentRecall](https://github.com/Goldentrii/AgentRecall-X): Gives agents persistent memory that learns from corrections, through an MCP server, SDK and CLI. Made by Goldentrii. Works with all engines.
+- [AKB](https://github.com/dnotitia/akb): Gives agents shared organisational memory of docs, tables and files over MCP. Made by dnotitia. Works with all engines.
+- [Anamnesis](https://github.com/Trapezohe/Anamnesis): Gives agents a local-first memory layer they can read and write over MCP. Made by Trapezohe. Works with all engines.
+- [ArcRift](https://github.com/Eshaan-Nair/ArcRift): Syncs context and decisions from browser chats with Claude, ChatGPT and DeepSeek into a local memory that IDE agents read over MCP. Made by Eshaan-Nair. Works with all engines.
+- [Auto Ontology MCP](https://github.com/gogoymh/auto-ontology-mcp): Serves a semantic layer and personal knowledge base to Claude, ChatGPT and other MCP clients. Made by gogoymh. Works with all engines.
+- [Claude Historian MCP](https://github.com/Vvkmnn/claude-historian-mcp): Lets an agent search and retrieve past Claude Code conversation history. Made by Vvkmnn. Works with all engines.
+- [Claude Self-Reflect](https://github.com/ramakay/claude-self-reflect): Lets Claude search past conversations by meaning so it remembers earlier work. Made by ramakay. Works with all engines.
+- [Claudex](https://github.com/kunwar-shah/claudex): Indexes Claude Code conversation history so an agent can search it, with a web UI. Made by kunwar-shah. Works with all engines.
+- [ClawMem](https://github.com/yoloshii/ClawMem): Gives agents on-device memory through hooks, MCP and hybrid search. Made by yoloshii. Works with all engines.
+- [Context Sync](https://github.com/Intina47/context-sync): Gives AI coding tools a shared local memory of project context. Made by Intina47. Works with all engines.
+- [ContextKeep](https://github.com/mordang7/ContextKeep): Gives agents long-term memory. Made by mordang7. Works with all engines.
+- [CORE](https://github.com/RedPlanetHQ/core): Gives agents a shared personal memory and automations across tools through MCP. Made by RedPlanetHQ. Works with all engines.
+- [Cortex](https://github.com/cdeust/Cortex): Gives local agents persistent memory stored in SQLite or Postgres. Made by cdeust. Works with all engines.
 - [Craft](https://documents.craft.me/jWeCVJrSfxFRuA): Notes & second brain. Made by Craft Docs Ltd. Works with all engines.
+- [deja-vu](https://github.com/vshulcz/deja-vu): Indexes coding agent session logs on disk and lets agents search past work locally. Made by vshulcz. Works with all engines.
+- [Engraph](https://github.com/devwhodevs/engraph): Gives agents a local knowledge graph and hybrid search over Obsidian vaults. Made by devwhodevs. Works with all engines.
+- [Engrim](https://github.com/timgordontg/engrim): Gives coding agents local, project-scoped episodic memory in SQLite. Made by timgordontg. Works with all engines.
+- [Forgetful](https://github.com/ScottRBK/forgetful): Gives agents open source long-term memory over MCP. Made by ScottRBK. Works with all engines.
+- [GraphMind](https://github.com/aouicher/graphmind): Turns a codebase into a knowledge graph an agent can query and remember. Made by aouicher. Works with all engines.
 - [Guru](https://help.getguru.com/docs/connecting-gurus-mcp-server): Search and interact with your company knowledge. Made by Guru. Works with all engines.
+- [IAI Personal Memory Engine](https://github.com/CodeAbra/iai-personal-memory-engine): Gives agents a free, local memory that recalls what you said and learns how you work. Made by CodeAbra. Works with all engines.
+- [ICM](https://github.com/rtk-ai/icm): Gives agents permanent memory in a single binary with native MCP. Made by rtk-ai. Works with all engines.
+- [In-Memoria](https://github.com/pi22by7/In-Memoria): Gives coding agents persistent knowledge about your codebase across sessions. Made by pi22by7. Works with all engines.
+- [Kage](https://github.com/kage-core/Kage): Gives coding agents memory checked against your code. Made by kage-core. Works with all engines.
+- [Knowledge Base Server](https://github.com/willynikes2/knowledge-base-server): Gives agents persistent memory with full-text search, Obsidian sync and a learning pipeline over MCP. Made by willynikes2. Works with all engines.
+- [LeanKG](https://github.com/FreePeak/LeanKG): Builds a knowledge graph of a codebase so agents use less context. Made by FreePeak. Works with all engines.
+- [Lemmalog](https://github.com/JordyZomer/lemmalog): Gives agents memory as a Datalog engine with rules and tracked fact provenance. Made by JordyZomer. Works with all engines.
+- [Lingshu Memory](https://github.com/FuRongJun-1999/dsh-memory): Gives agents traceable local long-term memory stored as Markdown, with reviewed writes and evidence-backed recall. Made by FuRongJun-1999. Works with all engines.
 - [LongMemory](https://github.com/CaviraOSS/LongMemory): Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc. Made by CaviraOSS. Works with all engines.
+- [Loom](https://github.com/ClickHouse/loom): Gives agents shared long-term memory, document search and a code index tied to the files and symbols they edit. Made by ClickHouse. Works with all engines.
+- [MARM Memory](https://github.com/Lyellr88/marm-memory): Local memory layer that keeps session history and notes for coding agents. Made by Lyellr88. Works with all engines.
+- [MCP Memory (fellowgeek)](https://github.com/fellowgeek/mcp-memory): Gives agents long-term memory with SQLite full-text search. Made by fellowgeek. Works with all engines.
 - [mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph): MCP server enabling persistent memory for Claude through a local knowledge graph, fork focused on local development. Made by shaneholloman. Works with all engines.
 - [mcp-mem0](https://github.com/coleam00/mcp-mem0): MCP server for long term agent memory with Mem0. Made by coleam00. Works with all engines.
 - [mcp-memory-keeper](https://github.com/mkreyman/mcp-memory-keeper): MCP server for persistent context management in AI coding assistants. Made by mkreyman. Works with all engines.
+- [MegaMemory](https://github.com/0xK3vin/MegaMemory): Gives coding agents a persistent project knowledge graph with semantic search. Made by 0xK3vin. Works with all engines.
+- [Mem0 MCP Self-Hosted](https://github.com/elvismdev/mem0-mcp-selfhosted): Gives Claude Code mem0 memory on self-hosted Qdrant, Neo4j and Ollama. Made by elvismdev. Works with all engines.
+- [Membase](https://github.com/membaseai/membase): Gives agents a long-term memory layer through MCP, a CLI and SDKs. Made by Membase. Works with all engines.
+- [Memcord](https://github.com/ukkit/memcord): Saves, searches and summarizes chat history locally as long-term memory. Made by ukkit. Works with all engines.
 - [memento-mcp](https://github.com/gannonh/memento-mcp): Memento MCP: A Knowledge Graph Memory System for LLMs. Made by gannonh. Works with all engines.
 - [memora](https://github.com/agentic-box/memora): Give your AI agents persistent, collective memory, with deduplicating absorb, supersession lineage. Made by agentic-box. Works with all engines.
 - [Memori](https://github.com/MemoriLabs/Memori): Memori is agent native memory infrastructure. Made by MemoriLabs. Works with all engines.
+- [Memorix](https://github.com/AVIDS2/memorix): Shares memory across coding agents such as Claude Code, Codex, Cursor and Gemini CLI through MCP. Made by AVIDS2. Works with all engines.
+- [Memory Eternal](https://github.com/EternalNight996/memory-eternal): Gives agents a local, audited memory store. Made by EternalNight996. Works with all engines.
 - [memory-bank-mcp](https://github.com/alioshr/memory-bank-mcp): A Model Context Protocol (MCP) server implementation for remote memory bank management, inspired by Cline Memory Bank. Made by alioshr. Works with all engines.
+- [MemoryMesh](https://github.com/CheMiguel23/MemoryMesh): Gives agents structured memory as a knowledge graph over MCP. Made by CheMiguel23. Works with all engines.
 - [MemOS](https://github.com/MemTensor/MemOS): Self evolving memory OS for LLM & AI Agents: ultra persistent memory, hybrid retrieval, and cross task skill reuse. Made by MemTensor. Works with all engines.
 - [memsearch](https://github.com/zilliztech/memsearch): A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus. Made by zilliztech. Works with all engines.
+- [Memtrace](https://github.com/syncable-dev/memtrace-public): Gives coding agents structural memory of a codebase as a bi-temporal graph served over MCP, without extra LLM calls. Made by Syncable. Works with all engines.
+- [Mimir](https://github.com/orneryd/Mimir): Gives agents a memory bank with vector search over indexed files and stored memories. Made by orneryd. Works with all engines.
+- [MisakaNet](https://github.com/Ikalus1988/MisakaNet): Gives coding agents a memory of verified failure lessons. Made by Ikalus1988. Works with all engines.
+- [mnem](https://github.com/Uranid/mnem): Gives agents versioned, offline memory with graph and vector retrieval. Made by Uranid. Works with all engines.
+- [Mneme](https://github.com/slow-stack/mneme): Gives agents long-term memory as readable files consolidated between sessions. Made by slow-stack. Works with all engines.
+- [Mnemo Cortex](https://github.com/GuyMannDude/mnemo-cortex): Gives agents active memory with recall, semantic search and verified facts. Made by GuyMannDude. Works with all engines.
+- [Mnemory](https://github.com/cognisrun/mnemory): Gives agents self-hosted memory with fact extraction, deduplication and an artifact store. Made by cognisrun. Works with all engines.
+- [Mnemos MCP](https://github.com/Riley-Coyote/mnemos-mcp): Gives an agent its own memory, written in its words and kept on your machine. Made by Riley-Coyote. Works with all engines.
+- [Mnemosyne](https://github.com/28naem-del/mnemosyne): Gives agents auditable local memory in one SQLite file. Made by 28naem-del. Works with all engines.
+- [MoltBrain](https://github.com/nhevers/MoltBrain): Gives agents long-term project memory. Made by nhevers. Works with all engines.
+- [NeuralMemory](https://github.com/nhadaututtheky/neural-memory): Gives agents memory that recalls related experiences by spreading activation across linked nodes. Made by nhadaututtheky. Works with all engines.
+- [Nocturne Memory](https://github.com/Dataojitori/nocturne_memory): Gives agents structured, rollback-able long-term memory with a visual viewer. Made by Dataojitori. Works with all engines.
 - [notion-mcp-server](https://github.com/makenotion/notion-mcp-server): Official Notion MCP Server. Made by makenotion. Works with all engines.
 - [obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api): A secure REST API and Model Context Protocol (MCP) server for your vault. Made by coddingtonbear. Works with all engines.
+- [Octop Memory](https://github.com/TencentCloud/octop-memory): Lets an agent keep preferences and context across sessions and carry memory to other agents. Made by Tencent Cloud. Works with all engines.
+- [OKF Agent Memory](https://github.com/okf-memory/okf-agent-memory): Gives coding agents Git-native persistent memory with fast search and an MCP server. Made by okf-memory. Works with any engine.
+- [OMEGA Memory](https://github.com/omega-memory/omega-memory): Gives coding agents persistent memory backed by a knowledge graph. Made by omega-memory. Works with all engines.
+- [omem](https://github.com/ourmem/omem): Gives agents persistent memory that can be shared across agents and teams. Made by ourmem. Works with all engines.
+- [OneSelf](https://github.com/ptonlix/OneSelf): Keeps one personal context that every AI tool can read through MCP and skills. Made by ptonlix. Works with all engines.
+- [Ori Mnemos](https://github.com/aayoawoyemi/Ori-Mnemos): Gives agents local persistent memory with a knowledge graph. Made by aayoawoyemi. Works with all engines.
+- [OSK System](https://github.com/lpaiu-cs/osk-system): Gives agents source-grounded memory in local Markdown files that work with Obsidian and Git. Made by lpaiu-cs. Works with all engines.
+- [paxm](https://github.com/pax-beehive/paxm): Gives coding agents persistent, provider-neutral memory. Made by pax-beehive. Works with all engines.
+- [Persistent AI Memory](https://github.com/savantskie/persistent-ai-memory): Gives an agent a local persistent memory with semantic search, usable from Copilot in VS Code and other MCP clients. Made by savantskie. Works with all engines.
+- [Personal Model](https://github.com/Intuition-Lab/personal-model): Builds a HUMAN.md profile of you that agents can read through MCP. Made by Intuition-Lab. Works with all engines.
+- [PIIA Engram](https://github.com/Patdolitse/piia-engram): Gives coding agents local memory you can see, edit and override. Made by Patdolitse. Works with all engines.
+- [PLUR](https://github.com/plur-ai/plur): Gives agents shared, local-first memory over MCP. Made by plur-ai. Works with all engines.
+- [PMB](https://github.com/oleksiijko/pmb): Gives coding agents local memory of decisions, lessons and facts in one SQLite file. Made by oleksiijko. Works with all engines.
+- [Prism Coder](https://github.com/dcostenco/prism-coder): Gives coding agents local session memory with recall and drift detection. Made by dcostenco. Works with all engines.
+- [Private Journal MCP](https://github.com/obra/private-journal-mcp): Gives Claude a private journal where it can write down and later reread its own notes. Made by obra. Works with all engines.
+- [Recall](https://github.com/joseairosa/recall): Gives Claude and other agents memory across sessions, stored in Redis or Valkey. Made by joseairosa. Works with all engines.
+- [Remnic](https://github.com/joshuaswarren/remnic): Gives agents scoped memory with provenance, correction and retrieval checks over MCP or HTTP. Made by joshuaswarren. Works with all engines.
+- [RMS Memory MCP](https://github.com/max-ramas/rms-memory-mcp): Gives agents local memory in markdown with semantic search. Made by max-ramas. Works with all engines.
+- [Roampal Core](https://github.com/roampal-ai/roampal-core): Gives Claude Code and OpenCode memory that promotes advice that worked. Made by roampal-ai. Works with all engines.
+- [Second Brain Cloudflare](https://github.com/rahilp/second-brain-cloudflare): Stores memories once and recalls them in Claude, ChatGPT, Cursor or any MCP client, hosted on Cloudflare. Made by rahilp. Works with all engines.
+- [Sequential Thinking Notes](https://github.com/arben-adm/mcp-sequential-thinking): Keeps local work notes with sessions, decisions and evidence so an agent can resume tasks. Made by arben-adm. Works with all engines.
+- [Session Knowledge](https://github.com/nameforjt-afk/session-knowledge): Turns Claude Code session history into a local searchable knowledge base exposed as MCP tools. Made by nameforjt-afk. Works with all engines.
+- [Shodh Memory](https://github.com/varun29ankuS/shodh-memory): Gives agents local, offline long-term memory in a single Rust binary that strengthens useful memories and lets irrelevant ones fade. Made by varun29ankuS. Works with all engines.
+- [SuperLocalMemory](https://github.com/qualixar/superlocalmemory): Gives agents persistent memory across sessions on your machine. Made by qualixar. Works with all engines.
+- [Supermemory MCP](https://github.com/supermemoryai/supermemory-mcp): Shares your memories across any LLM client through one MCP server. Made by Supermemory. Works with all engines.
+- [TOMC Memory](https://github.com/ZipengWu365/TOMC): Compresses context and keeps task memory for coding agents. Made by ZipengWu365. Works with all engines.
+- [Total Agent Memory](https://github.com/vbcherepanov/total-agent-memory): Gives coding agents local memory with a temporal knowledge graph and codebase ingest. Made by vbcherepanov. Works with all engines.
+- [TurboVault](https://github.com/Epistates/turbovault): Lets an agent search and work with an Obsidian vault. Made by Epistates. Works with all engines.
+- [Uteke](https://github.com/codecoradev/uteke): Gives agents long-term memory from one offline Rust binary over MCP. Made by Codecora. Works with all engines.
+- [Waggle MCP](https://github.com/Abhigyan-Shekhar/Waggle-mcp): Gives agents graph-based external memory. Made by Abhigyan-Shekhar. Works with all engines.
+- [YantrikDB](https://github.com/yantrikos/yantrikdb-server): Gives agents a memory database that merges duplicates, flags contradictions and fades stale memories, as a library, MCP server or cluster. Made by yantrikos. Works with all engines.
+- [YourMemory](https://github.com/sachitrafa/YourMemory): Gives agents memory that decays over time like human forgetting. Made by sachitrafa. Works with all engines.
+
+## Reasoning
+
+- [Aleph](https://github.com/Hmbown/aleph): Lets an agent load large context and work through it with search, code and think tools. Made by Hmbown. Works with all engines.
+- [Brainstorm MCP](https://github.com/spranab/brainstorm-mcp): Runs multi-round debates between several models so an agent can check an answer. Made by spranab. Works with all engines.
+- [Chiasmus](https://github.com/yogthos/chiasmus): Gives an agent formal verification tools such as Prolog and solvers. Made by yogthos. Works with all engines.
+- [Deliberation](https://github.com/antonbabenko/deliberation): Gets second opinions or consensus from other models. Made by antonbabenko. Works with all engines.
+- [Jev MCP](https://github.com/jkudish/jev-mcp): Gives an agent fast typed judgments from the Jev model as MCP tools. Made by jkudish. Works with all engines.
+- [Lean LSP MCP](https://github.com/oOo0oOo/lean-lsp-mcp): Lets an agent work with the Lean theorem prover through its language server. Made by oOo0oOo. Works with all engines.
+- [MAS Sequential Thinking](https://github.com/FradSer/mcp-server-mas-sequential-thinking): Gives an agent a multi-agent sequential thinking process over MCP. Made by FradSer. Works with all engines.
+- [Math MCP](https://github.com/EthanHenrickson/math-mcp): Gives an agent basic maths and statistics functions for exact calculations. Made by EthanHenrickson. Works with all engines.
+- [MCP Solver](https://github.com/szeider/mcp-solver): Lets an agent solve constraint and optimisation problems with MiniZinc, SAT and SMT solvers. Made by szeider. Works with all engines.
+- [Sequential Thinking Tools](https://github.com/spences10/mcp-sequentialthinking-tools): Guides an agent through step-by-step thinking and recommends which MCP tools to use at each stage. Made by spences10. Works with all engines.
+- [Think MCP](https://github.com/Rai220/think-mcp): Gives an agent a think tool for structured reasoning. Made by Rai220. Works with all engines.
+- [Waldzell MCP](https://github.com/waldzellai/waldzell-mcp): Provides several MCP servers for structured thinking and reasoning. Made by Waldzell AI. Works with all engines.
 
 ## Planning and project tracking
 
+- [Akiflow MCP server](https://akiflow.com/mcp): Manage Akiflow tasks, calendars, scheduling and time slots, and read meeting transcripts. Made by Akiflow. Works with all engines.
+- [Any.do MCP server](https://www.any.do/developers): Read and update a user's Any.do tasks, lists, reminders, calendar and team boards. Made by Any.do. Works with all engines.
+- [Atlassian Jira MCP](https://github.com/aashari/mcp-server-atlassian-jira): Lets an agent search and read Jira projects and issues. Made by aashari. Works with all engines.
 - [Atlassian Rovo](https://community.atlassian.com/forums/Atlassian-Platform-articles/Using-the-Atlassian-Remote-MCP-Server-beta/ba-p/3005104): Access Jira & Confluence from Claude. Made by Atlassian. Works with all engines.
+- [Avaza MCP server](https://www.avaza.com): Manage Avaza projects, tasks, timesheets, expenses, invoices and scheduling. Made by Avaza. Works with all engines.
 - [backlog-mcp-server](https://github.com/nulab/backlog-mcp-server): An MCP server from nulab. The research lists it under issue trackers and project tools. Made by nulab. Works with all engines.
+- [Basecamp MCP server](https://basecamp.com/ai): Work with Basecamp projects, to-dos, cards, messages, docs, schedules and Campfire chat. Made by Basecamp. Works with all engines.
+- [Basecamp MCP Server](https://github.com/georgeantonopoulos/Basecamp-MCP-Server): Lets an agent manage Basecamp projects, todos, messages, card tables and docs. Made by georgeantonopoulos. Works with all engines.
 - [clickup-mcp-server](https://github.com/taazkareem/clickup-mcp-server): ClickUp MCP Server, Integrate ClickUp project management with AI through Model Context Protocol. Made by taazkareem. Works with all engines.
+- [codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt): Uses ChatGPT as the planning step while Codex does the work. Made by XiaoDuoYa. Works with all engines.
+- [Cogram MCP server](https://cogram.com): Read-only access to Cogram projects, meetings, email, RFIs and drawings for architects and engineers. Made by Cogram. Works with all engines.
+- [Dart MCP server](https://dartai.com): Manage tasks, docs and collaboration in Dart, an AI-native project management tool. Made by Dart. Works with all engines.
+- [Dart MCP Server](https://github.com/its-dart/dart-mcp-server): Lets an agent create and update tasks, docs and projects in Dart. Made by Dart. Works with all engines.
+- [freispace MCP server](https://freispace.com): Query schedules, bookings, staff, projects, availability and tasks in freispace resource planning. Made by freispace. Works with all engines.
+- [Google Tasks MCP](https://github.com/zcaceres/gtasks-mcp): Lets an agent manage Google Tasks lists, tasks and subtasks. Made by zcaceres. Works with all engines.
+- [Hellotracks MCP server](https://hellotracks.com/en/ai-apps/): Track field teams by GPS, dispatch jobs and plan routes in Hellotracks. Made by Hellotracks. Works with all engines.
+- [Huly MCP](https://github.com/dearlordylord/huly-mcp): Lets an agent manage Huly issues, projects and docs from MCP or CLI. Made by dearlordylord. Works with all engines.
+- [Jira MCP](https://github.com/nguyenvanduocit/jira-mcp): Lets an agent search, create and update Jira issues. Made by nguyenvanduocit. Works with all engines.
+- [MCP Redmine](https://github.com/runekaagaard/mcp-redmine): Lets an agent work with Redmine issues and projects. Made by runekaagaard. Works with all engines.
+- [MCP Server Asana](https://github.com/roychri/mcp-server-asana): Lets an agent read and manage Asana tasks and projects. Made by roychri. Works with all engines.
+- [MCP Task Manager](https://github.com/kazuph/mcp-taskmanager): Lets an agent plan, break down and track tasks. Made by kazuph. Works with all engines.
+- [MCP Tasks](https://github.com/flesler/mcp-tasks): Lets an agent manage task lists in Markdown, JSON or YAML. Made by flesler. Works with all engines.
+- [MCP Todoist](https://github.com/greirson/mcp-todoist): Lets an agent manage Todoist tasks and projects, including bulk changes. Made by greirson. Works with all engines.
 - [mcp-linear](https://github.com/tacticlaunch/mcp-linear): MCP server that enables AI assistants to interact with Linear project management system through natural language. Made by tacticlaunch. Works with all engines.
+- [MeisterTask MCP server](https://mcp.meistertask.com/mcp): Create and manage MeisterTask projects, tasks and notes. Made by MeisterTask. Works with all engines.
+- [MindMeister MCP server](https://mcp.mindmeister.com/mcp): Create, edit and organize MindMeister mind maps. Made by MindMeister. Works with all engines.
+- [Nifty MCP server](https://help.niftypm.com/en/articles/15603530-nifty-mcp-server-connect-your-ai-assistants): Work with Nifty tasks, projects, messages and files. Made by Nifty. Works with all engines.
+- [Nirvana MCP server](https://www.nirvanahq.com/mcp): Read and update Nirvana GTD tasks and projects: states, tags, due dates and capture. Made by Nirvana. Works with all engines.
+- [OpenProject CE MCP](https://github.com/jtauschl/openproject-ce-mcp): Lets an agent work with OpenProject projects, work packages, time tracking and wiki. Made by jtauschl. Works with all engines.
+- [Orangescrum MCP server](https://helpdesk.orangescrum.com/guide/mcp/introduction): Manages Orangescrum projects, tasks, users, sprints, test cases, releases and risks. Made by Orangescrum. Works with all engines.
+- [Overture](https://github.com/SixHq/Overture): Shows a coding agent's execution plan as a visual map in a local web interface before it runs. Made by SixHq. Works with all engines.
 - [Process Street](https://www.process.st/help/docs/mcp-server/): Explore and update your Process Street data. Made by Process Street. Works with all engines.
+- [Saga MCP](https://github.com/spranab/saga-mcp): Gives an agent a local tracker for projects, epics, tasks and dependencies. Made by spranab. Works with all engines.
+- [Sleekplan MCP server](https://sleekplan.com/mcp): Manages customer feedback, roadmap, changelog and surveys in a Sleekplan workspace. Made by Sleekplan. Works with all engines.
 - [Smartsheet](https://help.smartsheet.com/articles/2483663-use-smartsheet-connector-claude): Analyze and manage Smartsheet data with Claude. Made by Smartsheet Inc.. Works with all engines.
+- [Software Planning MCP](https://github.com/NightTrek/Software-planning-mcp): Lets an agent break software work into planned tasks and track them. Made by NightTrek. Works with all engines.
+- [Task Orchestrator](https://github.com/jpicklyk/task-orchestrator): Gives agents persistent work items, dependencies and quality gates. Made by jpicklyk. Works with all engines.
+- [Taskade MCP](https://github.com/taskade/mcp): Lets an agent work with your Taskade projects, tasks and agents. Made by Taskade. Works with all engines.
+- [TaskWarrior MCP](https://github.com/awwaiid/mcp-server-taskwarrior): Lets an agent manage TaskWarrior tasks. Made by awwaiid. Works with all engines.
 - [Teamwork/mcp](https://github.com/Teamwork/mcp): Teamwork.com MCP server. Made by Teamwork. Works with all engines.
+- [TickTick SDK](https://github.com/dev-mirzabicer/ticktick-sdk): Lets an agent manage TickTick tasks from a Python library with MCP. Made by dev-mirzabicer. Works with all engines.
+- [Todoist MCP](https://github.com/todoist/todoist-mcp): Lets AI agents manage Todoist tasks and projects for a user. Made by Todoist. Works with all engines.
+- [Todoist MCP Server](https://github.com/stanislavlysenko0912/todoist-mcp-server): Lets an agent create, update and organize Todoist tasks and projects. Made by stanislavlysenko0912. Works with all engines.
+- [Trello Desktop MCP](https://github.com/kocakli/Trello-Desktop-MCP): Lets an agent manage Trello boards, lists and cards. Made by kocakli. Works with all engines.
+- [Wanderlog MCP](https://github.com/shaikhspeare/wanderlog-mcp): Lets an agent build and edit Wanderlog trip itineraries. Made by shaikhspeare. Works with all engines.
+- [xTiles MCP server](https://xtiles.app): Turn AI chats into xTiles projects, notes and tasks, and pull projects back in. Made by xTiles. Works with all engines.
+- [Yandex Tracker MCP](https://github.com/aikts/yandex-tracker-mcp): Lets an agent read and update issues and queues in Yandex Tracker with OAuth2. Made by aikts. Works with all engines.
 - [Zoho Projects](https://help.zoho.com/portal/en/kb/mcp/getting-started/articles/zoho-mcp-help-documentation-29-9-2025): Zoho Projects MCP for Task & Project Automation. Made by Zoho. Works with all engines.
+- [Zola MCP server](https://www.zola.com/faq/how-do-i-use-zola-in-claude-and-chatgpt): Plan a Zola wedding: guests, RSVPs, website, events, checklist, budget, vendors and registry. Made by Zola. Works with all engines.
 
 ## Specs and requirements
 
+- [Corbell](https://github.com/Corbell-AI/Corbell): Generates and reviews technical specs using a multi-repo code graph. Made by Corbell-AI. Works with all engines.
 - [Productboard](https://developer.productboard.com/reference/mcp-server): Read specs and comments. Edit specs, post comments, update status. Enable per workspace. Made by Productboard. Works with all engines.
+- [Spec Workflow MCP](https://github.com/Pimzino/spec-workflow-mcp): Gives agents structured spec-driven development workflow tools. Made by Pimzino. Works with all engines.
 
 ## Chat and email
 
+- [2Chat MCP server](https://mcp.2chat.io/mcp): Send and read WhatsApp (Web and Business API) and SMS messages, and look up contacts and call records through 2Chat. Made by 2Chat. Works with all engines.
+- [360dialog MCP server](https://www.360dialog.com): Manage WhatsApp Business accounts on 360dialog: channels, message templates, sandbox and inbox. Made by 360dialog. Works with all engines.
+- [Agent Call](https://github.com/XiyaoWang0519/agent-call): Lets an agent place stateful phone calls with OpenAI Realtime and Twilio. Made by XiyaoWang0519. Works with all engines.
+- [AgenticMail](https://github.com/agenticmail/agenticmail): Lets agents send and receive email and text messages and place outbound calls. Made by agenticmail. Works with all engines.
+- [AgentRing](https://github.com/mutonby/agentring): Lets an agent call your phone over VoIP and talk through a voice AI, returning the transcript. Made by mutonby. Works with all engines.
+- [Apple Mail MCP](https://github.com/patrickfreyer/apple-mail-mcp): Lets an agent read, search, compose and organize Apple Mail. Made by patrickfreyer. Works with all engines.
+- [Apple Mail MCP (imdinu)](https://github.com/imdinu/apple-mail-mcp): Lets an agent search and read Apple Mail with full-text search on large mailboxes. Made by imdinu. Works with all engines.
+- [Apple Mail MCP (parasxos)](https://github.com/parasxos/apple-mail-mcp): Lets an agent search and triage Apple Mail and send verified messages. Made by parasxos. Works with all engines.
+- [Apple MCPs](https://github.com/JonathanRReed/Apple-MCPs): Lets an agent use macOS Mail, Calendar, Reminders, Messages, Contacts and Notes locally. Made by JonathanRReed. Works with all engines.
 - [beehiiv](https://www.beehiiv.com/features/mcp): Content, audience and performance data, workflows. Made by beehiiv. Works with all engines.
+- [Bird MCP server](https://bird.com/docs/ai/mcp-server): Send and receive messages over email, SMS, WhatsApp and voice through Bird's messaging API. Made by Bird. Works with all engines.
 - [cal-mcp](https://github.com/calcom/cal-mcp): The official MCP server for cal.com. Made by calcom. Works with all engines.
+- [call.md](https://github.com/video-db/call.md): Records, transcribes and analyses meetings in real time for agents. Made by VideoDB. Works with all engines.
+- [Concord](https://github.com/Get-Concord-AI/concord-mcp): Lets coding agents exchange live messages with each other and with people while they work. Made by Concord. Works with all engines.
+- [ConnectChats](https://github.com/ConnectChats/ConnectChats): Connects WhatsApp, Telegram, Signal, Slack and more to agents. Made by ConnectChats. Works with all engines.
+- [DailyBot MCP server](https://www.dailybot.com): Work with DailyBot's team chat agent for standups, check-ins and team automations. Made by DailyBot. Works with all engines.
+- [DIDLogic MCP server](https://mcp.didlogic.com): Manage a DIDLogic VoIP account: phone numbers, SIP accounts, routing, SMS, calls and billing. Made by DIDLogic. Works with all engines.
+- [Discord MCP](https://github.com/cappyeo/discord-mcp): Lets an agent manage Discord servers, channels, messages and roles through your own bot. Made by cappyeo. Works with all engines.
+- [Discord MCP](https://github.com/PaSympa/discord-mcp): Lets an agent read and send Discord messages and manage channels and roles. Made by PaSympa. Works with all engines.
 - [Discord MCP Server](https://github.com/slimslenderslacks/mcp-discord): Reads channel messages and posts replies into Discord servers. Made by slimslenderslacks. Works with all engines.
 - [discordmcp](https://github.com/v-3/discordmcp): Discord MCP Server for Claude Integration. Made by v-3. Works with all engines.
+- [Email MCP](https://github.com/codefuturist/email-mcp): Lets an agent read, search, send and organise email over IMAP and SMTP. Made by codefuturist. Works with all engines.
+- [Fast MCP Telegram](https://github.com/leshchenko1979/fast-mcp-telegram): Lets an agent read and send Telegram messages through MTProto. Made by leshchenko1979. Works with all engines.
 - [Gmail](https://developers.google.com/workspace/gmail): Draft replies, summarize threads, & search your inbox. Made by Google. Works with all engines.
 - [Gmail MCP](https://github.com/Sallytion/Gmail-MCP): Searches inbox, reads email threads, and drafts or sends emails. Made by Sallytion. Works with all engines.
+- [Google Workspace MCP](https://github.com/aaronsb/google-workspace-mcp): Lets an agent use Gmail, Calendar and Drive. Made by aaronsb. Works with all engines.
+- [Green API WhatsApp MCP server](https://mcp.green-api.com/mcp): Send WhatsApp messages and manage contacts, groups and instances through Green API. Made by Green API. Works with all engines.
+- [HITL MCP](https://github.com/ZenlixAI/hitl-mcp): Lets an agent pause, ask a person structured questions and resume later. Made by ZenlixAI. Works with all engines.
+- [iCloud MCP](https://github.com/MrGo2/icloud-mcp): Lets an agent use Apple Mail, Calendar, Contacts, Reminders and Notes locally or through iCloud. Made by MrGo2. Works with all engines.
+- [IMAP MCP Server](https://github.com/nikolausm/imap-mcp-server): Lets an agent read, send and organise email. Made by nikolausm. Works with all engines.
+- [iMCP](https://github.com/mattt/iMCP): Gives an agent access to your Messages, Contacts, Reminders, Calendar and more on macOS through MCP. Made by mattt. Works with all engines.
+- [iMessage Query MCP](https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server): Lets an agent read your iMessage history safely. Made by hannesrudolph. Works with all engines.
 - [infobip/mcp](https://github.com/infobip/mcp): Infobip Remote MCP Servers Documentation. Made by infobip. Works with all engines.
+- [JMAP MCP](https://github.com/wyattjoh/jmap-mcp): Lets an agent read and manage email on JMAP servers. Made by wyattjoh. Works with all engines.
+- [joinly](https://github.com/joinly-ai/joinly): Lets AI agents join meetings, listen and speak. Made by joinly-ai. Works with all engines.
+- [KeyID Agent Kit](https://github.com/KeyID-AI/agent-kit): Gives Claude or Cursor an email inbox with tools to read, send, reply, search and manage contacts. Made by KeyID. Works with all engines.
 - [Kit](https://kit.com/ai/mcp): Subscriber data, tags, sequences, draft and schedule broadcasts. The page says nothing runs without approval. Made by Kit. Works with all engines.
 - [knocklabs/agent-toolkit](https://github.com/knocklabs/agent-toolkit): A toolkit for working with Knock in Agent workflows. Made by knocklabs. Works with all engines.
+- [Lokka](https://github.com/merill/lokka): Lets an agent query and manage Microsoft 365 through Microsoft Graph. Made by merill. Works with all engines.
 - [Loops](https://loops.so/docs/mcp-server): Contacts, mailing lists, events, send a published transactional email. Made by Loops. Works with all engines.
 - [mac\_messages\_mcp](https://github.com/carterlasalle/mac_messages_mcp): An MCP server that securely interfaces with your iMessage database via the Model Context Protocol (MCP). Made by carterlasalle. Works with all engines.
+- [Mail MCP](https://github.com/tecnologicachile/mail-mcp): Lets an agent read and send email over IMAP, SMTP, EWS or Microsoft Graph across several accounts. Made by tecnologicachile. Works with all engines.
+- [Mailsuite MCP server](https://mailsuite.com): See who opened your emails and send tracked emails and follow-ups. Made by Mailsuite. Works with all engines.
 - [mcp-email-server](https://github.com/Wh1isper/mcp-email-server): Full featured, multi account MCP email server for Windows, macOS, and Linux, read, search, organize, and send email. Made by Wh1isper. Works with all engines.
 - [mcp-teams-server](https://github.com/InditexTech/mcp-teams-server): An MCP (Model Context Protocol) server implementation for Microsoft Teams integration, providing capabilities. Made by InditexTech. Works with all engines.
 - [Microsoft 365](https://support.claude.com/en/articles/12542951-enabling-and-using-the-microsoft-365-connector): Access your company's SharePoint, OneDrive, Outlook, and Teams directly in Claude. Made by Anthropic. Works with all engines.
+- [Minutes](https://github.com/silverstein/minutes): Transcribes meetings and voice memos on device into Markdown that agents can search. Made by silverstein. Works with all engines.
+- [Mobile Text Alerts SMS MCP server](https://mobile-text-alerts.com): Send SMS messages and manage contacts with Mobile Text Alerts. Made by Mobile Text Alerts. Works with all engines.
+- [ntfy MCP](https://github.com/gitmotion/ntfy-me-mcp): Lets an agent send and fetch ntfy push notifications. Made by gitmotion. Works with all engines.
+- [Open Feishu MCP Server](https://github.com/ztxtxwd/open-feishu-mcp-server): Lets an agent work with Feishu (Lark) documents and messages. Made by ztxtxwd. Works with all engines.
+- [Outlook Assistant](https://github.com/littlebearapps/outlook-assistant): Lets an agent manage Outlook email, calendar and contacts. Made by littlebearapps. Works with all engines.
+- [Outlook MCP](https://github.com/ryaker/outlook-mcp): Lets Claude read Outlook mail, calendar and contacts through Microsoft Graph. Made by ryaker. Works with all engines.
+- [Pachca MCP server](https://dev.pachca.com/guides/mcp/overview): Exposes a tool for each Pachca messenger API method, covering messages, chats, threads, reminders and users. Made by Pachca. Works with all engines.
+- [Pipecat MCP Server](https://github.com/pipecat-ai/pipecat-mcp-server): Gives agents voice through Pipecat. Made by Pipecat. Works with all engines.
+- [Proton Mail Bridge Client](https://github.com/googlarz/proton-mail-bridge-client): Lets an agent search, draft, send and organize Proton Mail through Proton Bridge. Made by googlarz. Works with all engines.
 - [Quo](https://support.quo.com/core-concepts/integrations/mcp): Surface call insights and missed opportunities. Made by Quo. Works with all engines.
 - [Resend Email MCP](https://github.com/slimslenderslacks/mcp-send-email): Sends transactional emails through the Resend API platform. Made by slimslenderslacks. Works with all engines.
 - [sendgrid-mcp](https://github.com/Garoth/sendgrid-mcp): Allows AI Agents to interact with the Twilio SendGrid v3 API, managing contact lists, templates, single sends. Made by Garoth. Works with all engines.
 - [slack-mcp-server](https://github.com/korotovsky/slack-mcp-server): The MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart. Made by korotovsky. Works with all engines.
 - [slack-mcp-server](https://github.com/zencoderai/slack-mcp-server): Lists channels, fetches message history, and posts messages to Slack. Made by zencoderai. Works with all engines.
+- [Smitline](https://github.com/kaelorlabs/smitline): Lets an agent make phone calls and join Zoom, Teams and Google Meet meetings. Made by kaelorlabs. Works with all engines.
+- [Spoki MCP server](https://support.spoki.com/en/docs/integrations/get-started-with-spoki-mcp/): Manage Spoki WhatsApp CRM contacts, campaigns, automations and message templates. Made by Spoki. Works with all engines.
 - [Superhuman Mail](https://mcp.mail.superhuman.com/mcp): The most productive email app ever, for Gmail & Outlook. Made by Superhuman Mail. Works with all engines.
+- [SuprSend MCP server](https://www.suprsend.com): Manage SuprSend users, lists, workflows, templates and notification data. Made by SuprSend. Works with all engines.
+- [SureSMS MCP server](https://suresms.com): Send SMS, manage contacts and groups, and read delivery reports in SureSMS. Made by SureSMS. Works with all engines.
+- [TalkJS MCP server](https://mcp.talkjs.com/mcp): Configure and manage TalkJS chat in an app. Made by TalkJS. Works with all engines.
+- [Talkspirit MCP server](https://support.talkspirit.com/en/integrations/connect-claude-and-other-ai-assistants): Read Talkspirit circles, roles and meetings, and write tasks, goals and proposals with the user's own rights. Made by Talkspirit. Works with all engines.
+- [Teams MCP](https://github.com/floriscornel/teams-mcp): Lets an agent message, search and manage Microsoft Teams. Made by floriscornel. Works with all engines.
+- [Telegram MCP](https://github.com/chaindead/telegram-mcp): Lets an agent manage Telegram dialogs and messages. Made by chaindead. Works with all engines.
+- [Thunderbird MCP](https://github.com/TKasperczyk/thunderbird-mcp): Lets an agent read and manage Thunderbird email, contacts and calendars. Made by TKasperczyk. Works with all engines.
 - [Twilio](https://www.twilio.com/docs/ai/mcp): Build communications and customer engagement. Made by Twilio. Works with all engines.
 - [twilio-labs/mcp](https://github.com/twilio-labs/mcp): Monorepo providing 1) OpenAPI to MCP Tool generator 2) Exposing all of Twilio's API as MCP Tools. Made by twilio-labs. Works with all engines.
+- [UniOne MCP server](https://unione.io/en/mcp): Send transactional email and manage domains, templates and webhooks in UniOne. Made by UniOne. Works with all engines.
+- [Vexa](https://github.com/Vexa-ai/vexa): Transcribes Google Meet, Teams and Zoom meetings in real time and exposes them to agents over MCP. Made by Vexa. Works with all engines.
+- [Wave MCP server](https://wave.co): Search, quote and act on Wave recordings of phone calls, meetings and in-person talks. Made by Wave. Works with all engines.
+- [WeChat MCP](https://github.com/BiboyQG/WeChat-MCP): Lets an agent read and reply to WeChat messages. Made by BiboyQG. Works with all engines.
+- [WhatsApp MCP (finereli)](https://github.com/finereli/whatsapp-mcp): Lets an agent search and read your own WhatsApp messages, read-only. Made by finereli. Works with all engines.
+- [WhatsApp MCP (Very Good Plugins)](https://github.com/verygoodplugins/whatsapp-mcp): Lets Claude read and send WhatsApp messages. Made by Very Good Plugins. Works with all engines.
+- [WhatsApp MCP Local](https://github.com/BrOrlandi/whatsapp-mcp-local): Lets Claude read and send your WhatsApp messages from a local app. Made by BrOrlandi. Works with all engines.
 - [whatsapp-mcp](https://github.com/lharries/whatsapp-mcp): WhatsApp MCP server. Made by lharries. Works with all engines.
 - [work-iq](https://github.com/microsoft/work-iq): MCP Server and CLI for accessing Work IQ. Made by microsoft. Works with all engines.
 
 ## Calendar and meetings
 
+- [Azan MCP](https://github.com/ahmedeltaher/azan-mcp): Lets an agent calculate Islamic prayer times. Made by ahmedeltaher. Works with all engines.
+- [Calendesk MCP server](https://calendesk.com): Manage Calendesk bookings, customers, employees and services. Made by Calendesk. Works with all engines.
 - [Circleback](https://circleback.ai/docs/mcp): Search and access context from meetings. Made by Circleback. Works with all engines.
+- [DAV MCP](https://github.com/PhilflowIO/dav-mcp): Lets an agent manage calendars, contacts and tasks over CalDAV and CardDAV. Made by PhilflowIO. Works with all engines.
+- [EasyWeek MCP server](https://easyweek.io/business/mcp): Manage an EasyWeek business: bookings, availability, customers, services, orders and messaging. Made by EasyWeek. Works with all engines.
 - [Fathom](https://help.fathom.video/en/articles/11497793): Your meetings, now part of every Claude conversation. Made by Fathom. Works with all engines.
 - [Fellow.ai](https://help.fellow.ai/en/articles/12622641-fellow-s-mcp-server): Chat with your meetings to uncover actionable insights. Made by Fellow.ai. Works with all engines.
 - [Google Calendar](https://developers.google.com/workspace/calendar): Manage your schedule and coordinate meetings. Made by Google. Works with all engines.
 - [Grain](https://developers.grain.com/mcp): Put your meetings to work. Made by Grain. Works with all engines.
+- [Keeper.sh](https://github.com/ridafkih/keeper.sh): Syncs Google, Outlook, iCloud and CalDAV calendars and lets an agent read and manage them over MCP. Made by ridafkih. Works with all engines.
 - [Krisp](https://mcp.krisp.ai/mcp): Add your meetings context via transcripts and notes. Made by Krisp. Works with all engines.
+- [meetergo MCP server](https://developer.meetergo.com/mcp-server): Book and reschedule meetings, manage contacts and set up meetergo's website assistant. Made by meetergo. Works with all engines.
+- [Officely MCP server](https://docs.officely.app/building/other-mcp): Book desks and meeting rooms, see who is in the office and manage the workplace in Officely. Made by Officely. Works with all engines.
+- [OpenAgenda MCP server](https://mcp.openagenda.com): Searches, analyzes and manages events on OpenAgenda. Made by OpenAgenda. Works with all engines.
 - [Otter.ai](https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server): Unlock your meeting intelligence. Made by Otter.ai. Works with all engines.
 - [Read AI](https://support.read.ai/hc/en-us/articles/49381158409491-MCP-Server): Bring your meetings into Claude. Made by Read AI. Works with all engines.
 - [tldv](https://mcp.tldv.io/mcp): Fetch Transcripts & Notes from Meet, Zoom & Teams. Made by tldx solutions GmbH. Works with all engines.
+- [Trafft MCP server](https://trafft.com): Book, reschedule and cancel appointments and manage customers, services and staff in Trafft. Made by Trafft. Works with all engines.
 - [Zoom for Claude](https://developers.zoom.us/docs/mcp/zoom/): Search, recap, and act on your Zoom meetings. Made by Zoom. Works with all engines.
 
 ## Files and storage
 
+- [Backblaze B2 MCP](https://github.com/backblaze-labs/b2-mcp): Lets an agent manage Backblaze B2 buckets and files. Made by Backblaze. Works with all engines.
 - [Box MCP Server](https://github.com/dgageot/mcp-server-box): Searches, downloads, and uploads files to corporate Box cloud accounts. Made by dgageot. Works with all engines.
 - [cloudinary/mcp-servers](https://github.com/cloudinary/mcp-servers): Official Cloudinary MCP Servers. Made by cloudinary. Works with all engines.
 - [Egnyte](https://developers.egnyte.com/docs/Remote_MCP_Server): Securely access and analyze Egnyte content. Made by Egnyte, Inc.. Works with all engines.
+- [Fast Filesystem MCP](https://github.com/efforthye/fast-filesystem-mcp): Gives an agent fast, controlled access to local files. Made by efforthye. Works with all engines.
+- [Fast.io MCP server](https://fast.io): Use Fast.io workspaces that hold a project's files, team and AI agents together. Made by Fast.io. Works with all engines.
 - [gdrive-mcp-server](https://github.com/felores/gdrive-mcp-server): Efficient implementation of the Google Drive MCP server. Made by felores. Works with all engines.
 - [Google Drive](https://developers.google.com/workspace/drive): Search, read, and upload files instantly. Made by Google. Works with all engines.
 - [google-drive-mcp](https://github.com/piotr-agier/google-drive-mcp): A Model Context Protocol (MCP) server that provides secure integration with Google Drive, Docs, Sheets. Made by piotr-agier. Works with all engines.
+- [LimeWire agent files MCP server](https://limewire.com/mcp): Store files for agents: upload, list, download, share by link, set expiry and use scratch space. Made by LimeWire. Works with all engines.
+- [Local MCP](https://github.com/nakasyou/local-mcp): Lets an agent read and edit local files. Made by nakasyou. Works with all engines.
+- [MCP Text Editor](https://github.com/tumf/mcp-text-editor): Lets an agent edit text files line by line with partial reads and conflict detection. Made by tumf. Works with all engines.
 - [mcp-gdrive](https://github.com/isaacphi/mcp-gdrive): Model Context Protocol (MCP) Server for reading from Google Drive and editing Google Sheets. Made by isaacphi. Works with all engines.
+- [mcpfs](https://github.com/openai/mcpfs): Gives agents filesystem tools over MCP. Made by OpenAI. Works with all engines.
 - [nextcloud-mcp-server](https://github.com/cbcoutinho/nextcloud-mcp-server): Nextcloud MCP Server. Made by cbcoutinho. Works with all engines.
+- [Pinata MCP server](https://docs.pinata.cloud/tools/mcp/hosted): Uploads, searches, organizes and shares files on public and private IPFS with a Pinata account. Made by Pinata. Works with all engines.
+- [Playbook MCP server](https://dev.playbook.com/docs/guides/mcp/): Searches, organizes, uploads and shares creative files and folders in Playbook. Made by Playbook. Works with all engines.
+- [Remote Desktop Commander](https://github.com/desktop-commander/remote-desktop-commander): Connects web and desktop agents to your own computer over OAuth. Made by Desktop Commander. Works with all engines.
+- [Rust MCP Filesystem](https://github.com/rust-mcp-stack/rust-mcp-filesystem): Lets an agent read, write, search and move files on the local filesystem within allowed folders. Made by rust-mcp-stack. Works with all engines.
 - [sample-mcp-server-s3](https://github.com/aws-samples/sample-mcp-server-s3): An MCP server from aws-samples. The research lists it under file storage. Made by aws-samples. Works with all engines.
+- [Synology MCP Server](https://github.com/atom2ueki/mcp-server-synology): Lets an agent manage files, downloads and system tasks on a Synology NAS. Made by atom2ueki. Works with all engines.
 
 ## Automation and workflows
 
+- [Abaqus Control MCP](https://github.com/Whfkl/Abaqus-Control-MCP): Lets an agent control Abaqus/CAE simulations in real time. Made by Whfkl. Works with all engines.
 - [activepieces](https://github.com/activepieces/activepieces): AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI. Made by activepieces. Works with all engines.
+- [Altic MCP](https://github.com/altic-dev/altic-mcp): Lets Claude control macOS apps and system features like a voice assistant. Made by altic-dev. Works with all engines.
+- [AnythingMCP](https://github.com/HelpCode-ai/anythingmcp): Acts as an MCP gateway that connects APIs, databases, file servers and hundreds of business connectors to Claude, ChatGPT, Copilot and other agents, with memory and audit logs. Made by HelpCode-ai. Works with all engines.
+- [AppleScript MCP](https://github.com/joshrutkowski/applescript-mcp): Lets an agent run AppleScript to control macOS apps. Made by joshrutkowski. Works with all engines.
 - [applescript-mcp](https://github.com/peakmojo/applescript-mcp): MCP server that execute applescript giving you full control of your Mac. Made by peakmojo. Works with all engines.
 - [arcade-mcp](https://github.com/ArcadeAI/arcade-mcp): MCP Server Framework and Tool Development library for building custom capabilities. Made by ArcadeAI. Works with all engines.
 - [automation-mcp](https://github.com/ashwwwin/automation-mcp): Control your Mac with detailed mouse, keyboard, screen, and window management capabilities. Made by ashwwwin. Works with all engines.
+- [Chekin MCP server](https://chekin.com): Automate guest check-in for rentals and hotels: online registration, ID checks and police reporting. Made by Chekin. Works with all engines.
+- [Claude Prompts MCP](https://github.com/minipuft/claude-prompts-mcp): Serves reusable prompt templates, multi-step workflow chains and quality gates to agents, exportable as skills. Made by minipuft. Works with all engines.
+- [Clawd Cursor](https://github.com/AmrDab/clawdcursor): Gives agents desktop control on Windows, macOS and Linux. Made by AmrDab. Works with all engines.
 - [composio](https://github.com/ComposioHQ/composio): Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you. Made by ComposioHQ. Works with all engines.
+- [Computer Control MCP](https://github.com/AB498/computer-control-mcp): Lets an agent control mouse and keyboard and read the screen with OCR. Made by AB498. Works with all engines.
+- [Computer Use Linux](https://github.com/agent-sh/computer-use-linux): Gives an agent native Linux desktop control. Made by agent-sh. Works with all engines.
 - [computer-use-mcp](https://github.com/domdomegg/computer-use-mcp): Give AI models complete control of your computer (probably a bad idea). Made by domdomegg. Works with all engines.
 - [cua](https://github.com/trycua/cua): Scale computer use 2.0 with open source drivers, cross OS fleets, and benchmarks for training, evaluation. Made by trycua. Works with all engines.
 - [g0t4/mcp-server-commands](https://github.com/g0t4/mcp-server-commands): Model Context Protocol server to run commands (tool: runProcess). Made by g0t4. Works with all engines.
+- [Ghost OS](https://github.com/ghostwright/ghost-os): Gives an agent full computer use on macOS through accessibility APIs, with self-learning workflows. Made by ghostwright. Works with all engines.
+- [Home Assistant Vibecode Agent](https://github.com/Coolver/home-assistant-vibecode-agent): Lets coding agents create and debug Home Assistant automations and manage the setup. Made by Coolver. Works with all engines.
+- [HomeClaw](https://github.com/omarshahine/HomeClaw): Lets an agent control HomeKit lights, locks, thermostats and scenes. Made by omarshahine. Works with all engines.
 - [IFTTT](https://ift.tt/ai_assistants): Connect, control, and automate 1,000+ apps with IFTTT. Made by IFTTT, Inc.. Works with all engines.
 - [iterm-mcp](https://github.com/ferrislucas/iterm-mcp): A Model Context Protocol server that executes commands in the current iTerm session, useful for REPL and CLI. Made by ferrislucas. Works with all engines.
 - [Jentic](https://docs.jentic.com/guides/mcp/remote-mcp/): One connection to access all your tools securely. Made by Jentic. Works with all engines.
 - [klavis](https://github.com/Klavis-AI/klavis): Klavis AI: MCP integration platforms that let AI agents use tools reliably at any scale. Made by Klavis-AI. Works with all engines.
+- [MacOS MCP](https://github.com/CursorTouch/MacOS-MCP): Lets an agent see and use a Mac's apps and interface for computer use tasks. Made by CursorTouch. Works with all engines.
+- [macOS Use MCP](https://github.com/mediar-ai/mcp-server-macos-use): Lets an agent control a Mac with OS-level tools. Made by Mediar AI. Works with all engines.
 - [make-mcp-server](https://github.com/integromat/make-mcp-server): Make MCP Server. Made by integromat. Works with all engines.
+- [MCP SAP GUI](https://github.com/mario-andreschak/mcp-sap-gui): Lets an agent click and type in SAP GUI. Made by mario-andreschak. Works with all engines.
 - [mcp-everything-search](https://github.com/mamertofabian/mcp-everything-search): An MCP server from mamertofabian. The research lists it under OS, terminal and desktop control. Made by mamertofabian. Works with all engines.
 - [mcp-remote-macos-use](https://github.com/baryhuang/mcp-remote-macos-use): The only general AI agent that does NOT requires extra API key, giving you full control on your local and remote MacOs. Made by baryhuang. Works with all engines.
 - [mcp-server-apple-events](https://github.com/FradSer/mcp-server-apple-events): MCP server providing native macOS integration with Apple Reminders and Calendar via EventKit. Made by FradSer. Works with all engines.
@@ -511,152 +1592,333 @@
 - [merge-mcp](https://github.com/merge-api/merge-mcp): An MCP server from merge-api. The research lists it under workflow automation and integration platforms. Made by merge-api. Works with all engines.
 - [metorial](https://github.com/metorial/metorial): Connect any AI model to 1200+ integrations (MCP, CLI, API). Made by metorial. Works with all engines.
 - [MladenSU/cli-mcp-server](https://github.com/MladenSU/cli-mcp-server): Command line interface for MCP clients with secure execution and customizable security policies. Made by MladenSU. Works with all engines.
+- [MoLing](https://github.com/gojue/moling): Lets an agent use the computer and browser through a local MCP server for office tasks. Made by gojue. Works with all engines.
+- [Munim Computer Use](https://github.com/munimtechnologies/munim-computer-use): Lets an agent use your computer on macOS, Windows or Linux, including your signed-in Chrome. Made by munimtechnologies. Works with all engines.
+- [n8n Workflow Builder](https://github.com/makafeli/n8n-workflow-builder): Lets an agent create and manage n8n workflows. Made by makafeli. Works with all engines.
+- [n8n Workflow Builder MCP](https://github.com/salacoste/mcp-n8n-workflow-builder): Lets an agent create, manage and monitor n8n workflows. Made by salacoste. Works with all engines.
 - [Natoma](https://docs.natoma.ai): Access all your internal tools, enterprise apps & data. Made by Natoma Labs, Inc.. Works with all engines.
+- [Nuphus MCP](https://github.com/mrpulor-gh/nuphus-mcp): Lets an agent control the screen, windows, mouse, keyboard and Chrome on your desktop. Made by mrpulor-gh. Works with all engines.
+- [OpenAPI MCP](https://github.com/ckanthony/openapi-mcp): Lets an agent call any API that has OpenAPI docs. Made by ckanthony. Works with all engines.
+- [OpenChatX MCP](https://github.com/WealthyV/openchatx-mcp): Lets ChatGPT operate your computer, use local tools and hand work to local agents. Made by WealthyV. Works with all engines.
 - [paragon-mcp](https://github.com/useparagon/paragon-mcp): An MCP server from useparagon. The research lists it under workflow automation and integration platforms. Made by useparagon. Works with all engines.
 - [Peekaboo](https://github.com/openclaw/Peekaboo): Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications. Made by openclaw. Works with any engine.
 - [PlayMCP](https://playmcp.kakao.com/mcp): Connect and use PlayMCP servers in your toolbox. Made by KAKAO. Works with all engines.
+- [ScreenPilot](https://github.com/Mtehabsim/ScreenPilot): Lets an agent control your device's screen, mouse and keyboard. Made by Mtehabsim. Works with all engines.
 - [screenpipe](https://github.com/screenpipe/screenpipe): YC (S26) \| Open Computer History \| Continuously record your company computer work, map your workflows, help you find. Made by screenpipe. Works with all engines.
+- [Siri Shortcuts MCP](https://github.com/dvcrn/mcp-server-siri-shortcuts): Lets an agent list and run Siri Shortcuts on macOS. Made by dvcrn. Works with all engines.
+- [Swift MCP GUI](https://github.com/NakaokaRei/swift-mcp-gui): Lets an agent type and move the mouse on macOS. Made by NakaokaRei. Works with all engines.
+- [Tallyfy MCP server](https://tallyfy.com/products/pro/integrations/mcp-server/): Run tasks, processes and approvals in Tallyfy. Made by Tallyfy. Works with all engines.
 - [terminator](https://github.com/mediar-ai/terminator): Playwright for windows computer use. Made by mediar-ai. Works with all engines.
+- [TIA Portal Openness MCP](https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP): Lets an agent drive Siemens TIA Portal to create projects, generate PLC and HMI code, compile and diagnose. Made by bulaofen0036-coder. Works with all engines.
 - [Tines](https://www.tines.com/docs/actions/templates/mcp-server/): Securely deploy servers in a matter of seconds in Tines. Made by Tines. Works with all engines.
 - [tmux-mcp](https://github.com/nickgnd/tmux-mcp): A MCP server for our beloved terminal multiplexer tmux. Made by nickgnd. Works with all engines.
 - [toolhouse-mcp](https://github.com/toolhouseai/toolhouse-mcp): The Toolhouse MCP lets you connect Toolhouse tools to MCP clients and agents. Made by toolhouseai. Works with all engines.
+- [Touchpoint](https://github.com/Touchpoint-Labs/Touchpoint): Lets an agent see and act on any desktop through accessibility APIs. Made by Touchpoint-Labs. Works with all engines.
 - [Tray.ai](https://tray.ai/documentation/platform/artificial-intelligence/agent-gateway/connecting-clients): Automate 700+ apps & workflows with governance. Made by Tray.ai. Works with all engines.
 - [uipath-mcp-python](https://github.com/UiPath/uipath-mcp-python): Build and host Coded MCP Servers within UiPath. Made by UiPath. Works with all engines.
+- [UTCP MCP](https://github.com/universal-tool-calling-protocol/utcp-mcp): Connects agents to any native endpoint such as HTTP or CLI through one MCP server. Made by universal-tool-calling-protocol. Works with all engines.
+- [viaSocket MCP server](https://viasocket.com): Build and run automations across 2,300+ apps and build app integrations in viaSocket. Made by viaSocket. Works with all engines.
 - [wcgw](https://github.com/rusiaaman/wcgw): Shell and coding agent on mcp clients. Made by rusiaaman. Works with all engines.
+- [WinRemote MCP](https://github.com/dddabtc/winremote-mcp): Lets an agent automate a Windows desktop: processes, files and UI. Made by dddabtc. Works with all engines.
 - [Workato](https://docs.workato.com/en/mcp.html): Automate workflows and connect your business apps. Made by Workato. Works with all engines.
 
 ## Marketing and SEO
 
+- [1stCollab MCP server](https://1stcollab.com): Manage influencer campaigns, negotiations, contracts and creator content on 1stCollab. Made by 1stCollab. Works with all engines.
 - [ActiveCampaign](https://developers.activecampaign.com/page/mcp): Autonomous marketing to transform how you work. Made by ActiveCampaign. Works with all engines.
+- [AdButler MCP server](https://mcp.adbutler.com/mcp): Manage AdButler ad-serving campaigns, zones, ad items and VAST, and pull reports. Made by AdButler. Works with all engines.
+- [AdCritter MCP server](https://adcritter.ai): Operate the AdCritter ads platform: campaigns, creatives, audiences and reporting. Made by AdCritter. Works with all engines.
+- [AdLoop](https://github.com/kLOsk/adloop): Lets an agent manage Google Ads, Microsoft Advertising, Reddit Ads, GA4 and Tag Manager, previewing every change. Made by kLOsk. Works with all engines.
 - [Adobe Experience Manager](https://www.adobe.com/go/aem_claude_mcp_docs): Manage your Adobe Experience Manager content. Made by Adobe. Works with all engines.
 - [Adobe Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/combine/ajo-mcp): Understand and troubleshoot your Journeys and Campaigns. Made by Adobe. Works with all engines.
 - [Adobe Marketing Agent](https://acrobat.adobe.com/id/urn:aaid:sc:AP:5799e952-be87-4829-b0c4-6f82ca8e8b8b): Marketing campaign and audience insights from Adobe. Made by Adobe Inc. Works with all engines.
 - [Ahrefs](https://docs.ahrefs.com/docs/mcp/reference/introduction): SEO & AI search analytics. Made by Ahrefs Pte. Ltd.. Works with all engines.
 - [AirOps](https://docs.airops.com/mcp): Craft content that wins AI search. Made by AirOps. Works with all engines.
+- [Alura MCP server](https://www.alura.io/mcp): Research Etsy products, shops, keywords and trends, and work with your own Etsy listings and orders. Made by Alura. Works with all engines.
+- [AppsFlyer MCP server](https://www.appsflyer.com/): Analyze mobile marketing campaign attribution and performance data in AppsFlyer. Made by AppsFlyer. Works with all engines.
+- [Atom MCP server](https://www.atom.com/atom-mcp-server): Search, appraise, trademark-check and buy premium brandable domain names from Atom.com. Made by Atom. Works with all engines.
 - [Bitly](https://dev.bitly.com/bitly-mcp/): Shorten links, generate QR Codes, and track performance. Made by Bitly. Works with all engines.
+- [Blotato MCP server](https://www.blotato.com): Schedule social media posts and set up DM automations in Blotato. Made by Blotato. Works with all engines.
+- [Buffer MCP server](https://developers.buffer.com/guides/integrations/mcp.html): Plan, schedule and analyze social media posts in Buffer. Made by Buffer. Works with all engines.
+- [Cello MCP server](https://cello.so): Launch and manage referral and partner programs in Cello. Made by Cello. Works with all engines.
+- [Claudeus WP MCP](https://github.com/deus-h/claudeus-wp-mcp): Lets an agent manage WordPress content. Made by deus-h. Works with all engines.
 - [Common Room](https://www.commonroom.io/docs/using-common-room/common-room-for-claude-connector-and-plugin/): Signals, contacts, organisations. Create and update records. Made by Common Room. Works with all engines.
+- [ConveyThis MCP server](https://www.conveythis.com/mcp/connect): Work with ConveyThis website translation projects, progress, glossaries and rules, with opt-in edits. Made by ConveyThis. Works with all engines.
+- [CreatorDB MCP server](https://mcp.creatordb.app): Discover creators and get analytics across YouTube, Instagram and TikTok, plus brand and sponsor data. Made by CreatorDB. Works with all engines.
 - [Crossbeam](https://help.crossbeam.com/en/articles/12601327-crossbeam-mcp-server-beta): Explore partner data and ecosystem insights in Claude. Made by Crossbeam. Works with all engines.
 - [Customer.io](https://docs.customer.io/ai/mcp-server/): Explore customer data and generate insights via Claude. Made by Customer.io. Works with all engines.
+- [DashaMail MCP server](https://dashamail.ru/features/mcp/): Manage DashaMail email marketing: lists, campaigns, reports and transactional email. Made by DashaMail. Works with all engines.
+- [DashThis MCP server](https://dashthis.com): Query and build marketing reports from GA4, Google Ads, Meta Ads, LinkedIn and 30+ other sources connected to DashThis. Made by DashThis. Works with all engines.
+- [DataDive MCP server](https://datadive.tools): Run Amazon niche, keyword, competitor and Rank Radar research from a DataDive account. Made by DataDive. Works with all engines.
+- [edrone MCP server](https://edrone.me/platform/data-and-segments/chatgpt-claude-connector/): Query edrone store data: revenue, campaigns, automations, customers and newsletters. Made by edrone. Works with all engines.
+- [Elastic Email MCP server](https://elasticemail.com/email-marketing-mcp): Send emails and manage contacts, lists, segments, templates and campaigns in Elastic Email. Made by Elastic Email. Works with all engines.
+- [Elementor MCP](https://github.com/msrbuilds/elementor-mcp): Lets an agent build Elementor pages, manage content and operate a WordPress site through hundreds of tools. Made by msrbuilds. Works with all engines.
 - [Euler](https://mcp.eulerapp.com/public/docs): Chat and manage your entire partner program. Made by Euler Software Inc. Works with all engines.
+- [EZ Texting MCP server](https://mcp.eztexting.com): Send SMS and MMS messages and manage contacts, workflows and reports in EZ Texting. Made by EZ Texting. Works with all engines.
+- [Facebook Ads Library MCP](https://github.com/proxy-intell/facebook-ads-library-mcp): Lets an agent search the Facebook Ad Library and analyze ads. Made by proxy-intell. Works with all engines.
+- [Facebook Ads MCP Server](https://github.com/gomarble-ai/facebook-ads-mcp-server): Lets an agent read Facebook Ads data. Made by GoMarble. Works with all engines.
+- [Facebook MCP Server](https://github.com/HagaiHen/facebook-mcp-server): Lets an agent post to Facebook Pages, moderate comments and read insights. Made by HagaiHen. Works with all engines.
+- [FeedHive MCP server](https://docs.feedhive.com/mcp): Create, schedule and analyse social media posts across accounts connected to FeedHive. Made by FeedHive. Works with all engines.
 - [G2](https://documentation.g2.com/docs/g2-mcp-server): Bring real buyer signals into AI workflows. Made by G2. Works with all engines.
 - [Gainsight (Staircase AI)](https://support.gainsight.com/Staircase_AI/Staircase_AI_Features/Connect_Staircase_AI_to_LLMs_Using_MCP#Install_Staircase_AI_MCP_for_Claude): Power AI Workflows with Customer Context. Made by Gainsight. Works with all engines.
 - [ghost-mcp](https://github.com/MFYDev/ghost-mcp): A Model Context Protocol (MCP) server for interacting with Ghost CMS through LLM interfaces like Claude. Made by MFYDev. Works with all engines.
+- [Google Ads and Meta Ads MCP](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp): Lets an agent work with Google Ads, Meta Ads, GA4 and Search Console through one hosted MCP with approval-gated writes. Made by Ryze AI. Works with all engines.
+- [Google Ads MCP Server](https://github.com/gomarble-ai/google-ads-mcp-server): Lets an agent analyse Google Ads performance data. Made by GoMarble. Works with all engines.
+- [Google Analytics MCP](https://github.com/surendranb/google-analytics-mcp): Gives agents analysis-ready Google Analytics 4 data on traffic and user behavior. Made by surendranb. Works with all engines.
+- [Google Search Console MCP](https://github.com/Suganthan-Mohanadasan/Suganthans-GSC-MCP): Lets an agent analyse Google Search Console data for quick wins, cannibalisation and content decay. Made by Suganthan-Mohanadasan. Works with all engines.
+- [Google Tag Manager MCP](https://github.com/stape-io/google-tag-manager-mcp-server): Lets an agent manage Google Tag Manager. Made by Stape. Works with all engines.
+- [GrowSurf MCP server](https://docs.growsurf.com/build-with-ai): Build and manage GrowSurf referral and affiliate programs. Made by GrowSurf. Works with all engines.
 - [Harmonic](https://support.harmonic.ai/en/articles/12785899-harmonic-mcp-server-getting-started-guide): Discover, research, and enrich companies and people. Made by Harmonic. Works with all engines.
 - [HubSpot/mcp-server](https://github.com/HubSpot/mcp-server): MCP Server for HubSpot. Made by HubSpot. Works with all engines.
+- [HypeAuditor MCP server](https://mcp.hypeauditor.com): Research competitors' creators and find and vet influencers on Instagram, YouTube and TikTok. Made by HypeAuditor. Works with all engines.
+- [Instagram MCP](https://github.com/jlbadano/ig-mcp): Lets an agent work with Instagram Business accounts. Made by jlbadano. Works with all engines.
+- [Instasent MCP server](https://docs.instasent.com/platform/en/developers-and-apps/connect-your-ai/): Work with Instasent's customer data platform for SMS and RCS marketing: audiences, segments, campaigns, flows and reports. Made by Instasent. Works with all engines.
 - [Intapp Celeste](https://www.intapp.com/mcp-documentation/): Securely, compliantly access Intapp Celeste products. Made by Intapp Celeste. Works with all engines.
 - [Intuit Mailchimp](https://mailchimp.com/help/use-mailchimp-connector-claude): Create marketing campaigns. Made by Intuit Mailchimp. Works with all engines.
 - [iterable/mcp-server](https://github.com/iterable/mcp-server): Iterable MCP Server. Made by iterable. Works with all engines.
+- [Kajabi MCP server](https://kajabi.com): Manage a Kajabi business: products, pages, contacts, offers, emails and analytics. Made by Kajabi. Works with all engines.
+- [Keywords Everywhere MCP server](https://mcp.keywordseverywhere.com/): Get keyword search volume, CPC, competition, keyword ideas, ranking keywords, traffic and backlink data. Made by Keywords Everywhere. Works with all engines.
+- [Klar MCP server](https://help.getklar.com/en/articles/16863172-connect-klar-to-your-ai-assistant): Read Klar marketing attribution and profit data. Made by Klar. Works with all engines.
 - [kontent-ai/mcp-server](https://github.com/kontent-ai/mcp-server): The Official Kontent.ai MCP server. Connect your AI with Kontent.ai. Made by kontent-ai. Works with all engines.
+- [Koongo MCP server](https://www.koongo.com): Manage Koongo product feeds, marketplace listings and orders. Made by Koongo. Works with all engines.
+- [Leadpages MCP server](https://www.leadpages.com): Create, edit and publish Leadpages landing pages, sites, blogs and ad campaigns. Made by Leadpages. Works with all engines.
 - [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server): Open source MCP server for LinkedIn. Made by stickerdaniel. Works with all engines.
 - [Local Falcon](https://github.com/local-falcon/mcp): AI visibility and local search intelligence platform. Made by Local Falcon. Works with all engines.
+- [Mailcheap](https://github.com/marclou/mailcheap): Sends newsletters priced per email sent, and lets agents manage lists and campaigns over MCP. Made by Marc Lou. Works with all engines.
+- [Mailcoach MCP server](https://www.mailcoach.app/resources/learn-mailcoach/integrations/mcp-server/): Read Mailcoach lists, campaigns and templates, and optionally draft campaigns and templates. Made by Mailcoach. Works with all engines.
 - [MailerLite](https://developers.mailerlite.com/mcp/#how-mcp-works): Turn Claude into your email marketing assistant. Made by MailerLite. Works with all engines.
 - [mcp-google-ads](https://github.com/cohnen/mcp-google-ads): An MCP tool that connects Google Ads with Claude AI/Cursor and others, allowing you to analyze your advertising data. Made by cohnen. Works with all engines.
 - [mcp-server-gsc](https://github.com/ahonn/mcp-server-gsc): A Model Context Protocol (MCP) server providing access to Google Search Console. Made by ahonn. Works with all engines.
+- [MerchantWords MCP server](https://www.merchantwords.com/developers/mcp): Get Amazon keyword volume, reverse-ASIN and search results data across marketplaces. Made by MerchantWords. Works with all engines.
 - [Meta Ads](https://www.facebook.com/business/news/meta-ads-ai-connectors): Create, manage and analyse campaigns. Reporting, catalog, signal diagnostics. Open beta. Made by Meta. Works with all engines.
+- [Meta Marketing MCP](https://github.com/brijr/meta-mcp): Lets an agent work with Meta ads through the Meta Marketing API. Made by brijr. Works with all engines.
 - [meta-ads-mcp](https://github.com/mikusnuz/meta-ads-mcp): MCP server for Meta Marketing API v25.0, 135 tools for Facebook & Instagram ad campaign management. Made by mikusnuz. Works with all engines.
+- [Microsoft Clarity MCP Server](https://github.com/microsoft/clarity-mcp-server): Lets an agent query Microsoft Clarity analytics. Made by Microsoft. Works with all engines.
+- [Mida A/B testing MCP server](https://www.mida.so/mcp): Create, run and analyze A/B tests and personalizations on a website with Mida. Made by Mida. Works with all engines.
+- [Morningscore MCP server](https://morningscore.io/seo-api/): Get SEO and AI-visibility data: keywords, competitors, site health, backlinks and articles. Made by Morningscore. Works with all engines.
+- [Nas.com MCP server](https://nas.com/mcp): Nas.com's own hosted server for its marketing platform for small businesses. Made by Nas.com. Works with all engines.
+- [Nitrosend MCP](https://github.com/nitrosend/mcp): Connects an agent to Nitrosend email marketing. Made by Nitrosend. Works with all engines.
+- [Ocoya MCP server](https://www.ocoya.com/agents): Create, schedule and publish social posts, SEO articles and email campaigns. Made by Ocoya. Works with all engines.
+- [Onlypult MCP server](https://onlypult.com/dev/mcp.html): Drafts, schedules and publishes social media posts and reads post analytics in Onlypult. Made by Onlypult. Works with all engines.
+- [OpenPost](https://github.com/getopenpost/openpost): Lets an agent create, adapt, schedule and track social posts. Made by getopenpost. Works with all engines.
 - [Peec AI](https://docs.peec.ai/mcp/introduction): Analyze your brand's visibility across LLMs. Made by Peec AI. Works with all engines.
 - [Phoenix by HG Insights](https://phoenix.hginsights.com/docs/intro): B2B data intelligence & analytics. Made by HG Insights. Works with all engines.
+- [Planable MCP server](https://help.planable.io/hc/en-us/articles/27538577098780-How-to-connect-Planable-MCP-to-your-AI-tools): Plans, approves, publishes and analyzes social media content in Planable. Made by Planable. Works with all engines.
+- [Porter Metrics MCP server](https://portermetrics.com/en/connectors/mcp/): Queries data from 30+ marketing sources such as Search Console, GA4, Google Ads and Meta Ads. Made by Porter Metrics. Works with all engines.
 - [postiz-app](https://github.com/gitroomhq/postiz-app): The agentic social media scheduling tool. Made by gitroomhq. Works with all engines.
+- [Power My Analytics MCP server](https://www.powermyanalytics.com/integrations/mcp/): Queries warehoused data from Google Ads, Meta, GA4, Shopify, HubSpot and 85+ other marketing sources. Made by Power My Analytics. Works with all engines.
+- [Presscart MCP server](https://www.presscart.com): Browses 1,700+ publications and manages Presscart media placement campaigns, orders and articles. Made by Presscart. Works with all engines.
+- [Quattr MCP server](https://www.quattr.com): Analyzes SEO and AI search visibility, compares competitors and finds growth opportunities using Quattr data. Made by Quattr. Works with all engines.
+- [quso.ai MCP server](https://quso.ai/mcp): Posts or schedules text, images and videos to 11 social networks through quso.ai. Made by quso.ai. Works with all engines.
+- [Reporting Ninja MCP server](https://www.reportingninja.com): Queries marketing data across 30+ platforms and, with write access, creates, schedules and shares reports. Made by Reporting Ninja. Works with all engines.
 - [Sanity](https://www.sanity.io/docs/ai/mcp-server): Create, query, and manage structured content in Sanity. Made by Sanity. Works with all engines.
 - [sanity-plugin](https://github.com/sanity-io/agent-toolkit): Collection of resources to help AI agents build better with Sanity. Made by sanity-io. Works with all engines.
+- [Search Console MCP](https://github.com/saurabhsharma2u/search-console-mcp): Lets an agent read Google Search Console, Bing Webmaster Tools, AdSense and GA4 data. Made by saurabhsharma2u. Works with all engines.
 - [Send](https://www.send.co/mcp/docs): Create shareable documents, one pagers, and decks. Made by Send. Works with all engines.
+- [Senja MCP server](https://senja.io): Searches, adds, approves, tags and shares customer testimonials and gets widget embed codes from Senja. Made by Senja. Works with all engines.
+- [SEO Monster](https://github.com/avansaber/seo-monster): Lets an agent run SEO workflows over Google Search Console, GA4, PageSpeed Insights and Cloudflare with your own credentials. Made by avansaber. Works with all engines.
+- [Serpstat MCP server](https://serpstat.com/): Runs Serpstat SEO tools for everyday SEO tasks. Made by Serpstat. Works with all engines.
 - [Similarweb](https://docs.similarweb.com/api-v5/mcp/mcp-setup): Real time web, mobile app, and market data. Made by Similarweb. Works with all engines.
+- [Singular MCP server](https://mcp.singular.net/mcp-server/mcp): Returns marketing campaign performance data and analytics from Singular. Made by Singular. Works with all engines.
+- [Smartpress MCP server](https://smartpress.com): Configures, prices and proofs custom print products and adds them to a Smartpress cart, without login. Made by Smartpress. Works with all engines.
+- [Social Champ MCP server](https://developers.socialchamp.com): Manages Social Champ channels, posts, AI content, queue and approvals. Made by Social Champ. Works with all engines.
+- [SocialPilot MCP server](https://www.socialpilot.co): Schedule and publish social posts, and manage drafts, accounts, analytics and teams in SocialPilot. Made by SocialPilot. Works with all engines.
+- [Spytrend MCP](https://github.com/Spytrend/spytrend-mcp): Gives an agent Meta and TikTok ad analytics from Spytrend. Made by Spytrend. Works with all engines.
+- [Storepoint MCP server](https://storepoint.co/developers/mcp-server): Create and manage a website store locator: add locations and update opening hours. Made by Storepoint. Works with all engines.
+- [Substack MCP](https://github.com/conorbronsdon/substack-mcp): Lets an agent draft posts, publish Notes and read analytics on Substack. Made by conorbronsdon. Works with all engines.
+- [Tailwind MCP server](https://api-docs.tailwind.ai/mcp): List Pinterest accounts and create, schedule and manage Pinterest posts in Tailwind. Made by Tailwind. Works with all engines.
+- [Tevello MCP server](https://tevello.com): Build and run online courses, memberships and communities in a Shopify store with Tevello. Made by Tevello. Works with all engines.
+- [Thanks.io MCP server](https://thanks.io): Send handwritten postcards, letters, notecards and gift cards, and track QR scan results. Made by Thanks.io. Works with all engines.
+- [TikTok Ads MCP Server](https://github.com/AdsMCP/tiktok-ads-mcp-server): Lets an agent manage and report on TikTok Ads campaigns. Made by AdsMCP. Works with all engines.
+- [Tracklution MCP server](https://mcp.tracklution.com/mcp): Install and configure Tracklution server-side conversion tracking. Made by Tracklution. Works with all engines.
+- [TryPost](https://github.com/trypostit/trypost): Lets an agent create, schedule and publish social posts across networks through MCP or REST. Made by TryPost. Works with all engines.
 - [twitter-mcp](https://github.com/EnesCinr/twitter-mcp): A Model Context Protocol server allows to interact with Twitter, enabling posting tweets and searching Twitter. Made by EnesCinr. Works with all engines.
 - [Typefully](https://support.typefully.com/en/articles/13128440-typefully-mcp-server): Create, edit and schedule drafts for X, LinkedIn, Threads, Bluesky, Mastodon. Upload media. Made by Typefully. Works with all engines.
+- [Upload-Post MCP server](https://www.upload-post.com): Publish, schedule and analyse posts on TikTok, Instagram, YouTube, LinkedIn and X. Made by Upload-Post. Works with all engines.
+- [vidIQ MCP server](https://vidiq.com/mcp): Research and create content for YouTube, Instagram and TikTok with vidIQ. Made by vidIQ. Works with all engines.
+- [Wenyan MCP](https://github.com/caol64/wenyan-mcp): Lets an agent format Markdown articles and publish them to a WeChat official account. Made by caol64. Works with all engines.
 - [Wix](https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp): Manage and build sites and apps on Wix. Made by Wix. Works with all engines.
+- [WordLift MCP server](https://mcp.wordlift.io/sse): Use WordLift knowledge graph, GraphQL, GS1 Digital Link and SEO tools for content optimisation. Made by WordLift. Works with all engines.
 - [WordPress.com](https://developer.wordpress.com/docs/mcp/): Secure AI access to manage your WordPress.com sites. Made by Automattic (WordPress.com). Works with all engines.
+- [WP MCP Ultimate](https://github.com/AgriciDaniel/wp-mcp-ultimate): Lets an agent manage a WordPress site through 58 abilities. Made by AgriciDaniel. Works with all engines.
 - [xmcp](https://github.com/xdevplatform/xmcp): MCP server for the X API. Made by xdevplatform. Works with all engines.
+- [ZeroBounce MCP server](https://www.zerobounce.net): Validate, score and find emails, clean lists in bulk, and run inbox placement tests and warmup. Made by ZeroBounce. Works with all engines.
 
 ## Sales and CRM
 
+- [API2Cart MCP server](https://api2cart.com/): Work with products, orders and customers across more than 70 eCommerce platforms through one unified API. Made by API2Cart. Works with all engines.
 - [Apollo.io](https://knowledge.apollo.io/hc/en-us/articles/43827318678541-Integrate-Apollo-with-Claude): Find buyers. Book more meetings. Close more deals. Made by Apollo.io. Works with all engines.
+- [Autobound MCP server](https://www.autobound.ai/integrations/mcp): Look up B2B buying signals such as funding, hiring and intent, resolved to companies and people. Made by Autobound. Works with all engines.
 - [Clarify](https://docs.clarify.ai/en/articles/13367278-clarify-mcp): Query your CRM. Create records. Ask anything. Made by Clarify. Works with all engines.
 - [Clay](https://api.clay.com/v3/mcp): Find prospects. Research accounts. Personalize outreach. Made by Clay. Works with all engines.
+- [Clearout MCP server](https://clearout.io): Verify email addresses, find emails and validate names with Clearout. Made by Clearout. Works with all engines.
+- [CN Commerce MCP](https://github.com/TonyWang-hub/mcp-cn-commerce): Connects an agent to eight Chinese ecommerce platforms for store, order and product data. Made by TonyWang-hub. Works with all engines.
 - [Day AI](https://day.ai/mcp): Know everything about your prospects & customers with CRMx. Made by Day AI. Works with all engines.
+- [Dreamship MCP server](https://dreamship.com/docs/mcp): Design print-on-demand products, publish them to your shops, and draft and track orders. Made by Dreamship. Works with all engines.
+- [Easyship MCP server](https://mcp.easyship.com/mcp): Compare shipping rates, create shipments, buy labels and track packages globally. Made by Easyship. Works with all engines.
+- [eBay MCP](https://github.com/YosefHayim/ebay-mcp): Lets an agent manage eBay seller listings, orders and marketing through the eBay APIs. Made by YosefHayim. Works with all engines.
+- [Emelia MCP server](https://docs.emelia.io/docs/mcp): Run Emelia cold email and LinkedIn campaigns, lists, enrichment and inbox. Made by Emelia. Works with all engines.
+- [Enrow MCP server](https://enrow.io): Find and verify professional email addresses and phone numbers with the Enrow API. Made by Enrow. Works with all engines.
+- [Fiber AI MCP server](https://mcp.fiber.ai/mcp/v2/): Search companies, enrich contacts, and find email addresses and phone numbers. Made by Fiber AI. Works with all engines.
+- [G2X GovCon MCP server](https://g2x.com/mcp): Search US federal opportunities, awards, agencies and companies from G2X. Made by G2X. Works with all engines.
+- [HeyReach MCP server](https://www.heyreach.io): Automate HeyReach LinkedIn outreach: campaigns, voice notes, leads, unified inbox, webhooks and analytics. Made by HeyReach. Works with all engines.
 - [HubSpot](https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude): Chat with your CRM data to get personalized insights. Made by HubSpot. Works with all engines.
 - [Instantly](https://developer.instantly.ai/mcp/introduction): Full V2 API as tools: create, activate and pause campaigns, manage leads, read and reply to email. Made by Instantly. Works with all engines.
+- [Jumpseller admin MCP server](https://mcp.jumpseller.com/): Manage a Jumpseller online store: products, orders, customers and more. Made by Jumpseller. Works with all engines.
+- [Leadfeeder MCP server](https://www.leadfeeder.com/features/mcp-server/): Identify website visitors and query Leadfeeder company, contact and web-visit data. Made by Leadfeeder. Works with all engines.
+- [LeadMagic MCP server](https://leadmagic.io): Research B2B accounts, enrich contacts, and clean and enrich LeadMagic sheets. Made by LeadMagic. Works with all engines.
 - [Lusha](https://docs.lusha.com/mcp-docs): Find and enrich B2B contacts and companies. Made by Lusha. Works with all engines.
+- [Marketplaces MCP RU](https://github.com/ilyautov/marketplaces-mcp-ru): Lets an agent read sales, orders, stock, prices and reviews from Wildberries, Ozon, Yandex Market and Avito. Made by ilyautov. Works with all engines.
+- [MCP Salesforce](https://github.com/smn2gnt/MCP-Salesforce): Lets an agent work with Salesforce data. Made by smn2gnt. Works with all engines.
+- [MCP Server Salesforce](https://github.com/tsmztech/mcp-server-salesforce): Lets an agent query and update Salesforce data. Made by tsmztech. Works with all engines.
+- [Minoa MCP server](https://www.minoa.io/mcp): Read and build the value record behind a sales deal: business cases, value frameworks and realized outcomes. Made by Minoa. Works with all engines.
 - [Outreach](https://support.outreach.io/hc/en-us/articles/46370115253403-Outreach-MCP-Server): Unleash your team's best performance with Outreach AI. Made by Outreach. Works with all engines.
 - [Pipedrive](https://www.pipedrive.com/en/features/mcp-server): Query and update deals and contacts, create activities. All plans, with token limits. Made by Pipedrive. Works with all engines.
+- [PredictLeads MCP server](https://mcp.predictleads.com/): Returns company insights such as job postings, tech stack, news events, key customers and similar companies. Made by PredictLeads. Works with all engines.
+- [Prospeo MCP server](https://mcp.prospeo.io): Finds, searches and enriches people and companies with verified emails and mobile numbers. Made by Prospeo. Works with all engines.
+- [RocketReach MCP server](https://docs.rocketreach.co/reference/mcp): Finds verified work emails and phone numbers from RocketReach's 700M+ contacts. Made by RocketReach. Works with all engines.
+- [SalesQL MCP server](https://salesql.com/docs/mcp): Finds verified B2B emails and phone numbers and searches and enriches people and companies for prospecting. Made by SalesQL. Works with all engines.
+- [Salla MCP server](https://salla.com/en/tools/ai-prompts/connect-ai): Runs a Salla online store: orders, sales, stock, products, prices and store design. Made by Salla. Works with all engines.
+- [ShipHero MCP server](https://www.shiphero.com/features/shiphero-ai-toolkit): Works with ShipHero warehouse data: inventory, orders, shipments, purchase orders and returns. Made by ShipHero. Works with all engines.
+- [Shippo MCP server](https://docs.goshippo.com/docs/Guides_general/MCPServer): Compares carrier rates, buys labels, tracks packages and validates addresses through Shippo. Made by Shippo. Works with all engines.
+- [SKU.io MCP server](https://www.sku.io): Manages inventory, orders, purchasing and accounting for multi-channel e-commerce businesses. Made by SKU.io. Works with all engines.
+- [Skydropx MCP server](https://mcp.skydropx.com/docs): Quotes, buys, tracks and cancels shipments with Mexican carriers through a Skydropx account. Made by Skydropx. Works with all engines.
+- [Smartlead MCP server](https://www.smartlead.ai): Manages Smartlead cold email campaigns, leads, mailboxes, inbox replies and analytics. Made by Smartlead. Works with all engines.
+- [Snov.io MCP server](https://snov.io): Runs Snov.io lead discovery, email verification, enrichment, CRM and LinkedIn automation actions. Made by Snov.io. Works with all engines.
 - [Sprouts Data Intelligence](https://support.sprouts.ai/en/articles/13384582-sprouts-mcp-server-documentation#h_541c149a52): From query to qualified lead in seconds. Made by Sprouts.ai. Works with all engines.
 - [Sybill](https://api.sybill.ai/docs/mcp.html): Ask AI about your sales calls, deals & pipeline. Made by Sybill Inc.. Works with all engines.
+- [Tradera MCP server](https://www.tradera.com/): Search, bid, buy, keep a wishlist and draft listings on Tradera, Sweden's online marketplace. Made by Tradera. Works with all engines.
+- [Trellus MCP server](https://www.trellus.ai/developers/mcp): Read Trellus call reporting: call activity, rep results, sessions and call details (read-only). Made by Trellus. Works with all engines.
+- [Valuecase MCP server](https://www.valuecase.com/mcp): Create and manage customer onboarding portals and digital sales rooms in Valuecase. Made by Valuecase. Works with all engines.
 - [Vibe Prospecting](https://developers.explorium.ai/mcp-docs/agentsource-mcp): Find company & contact data. Made by Vibeprospecting.ai. Works with all engines.
+- [Vibe Prospecting MCP](https://github.com/explorium-ai/vibeprospecting-mcp): Lets an agent build lead lists, research companies and personalize outreach with Explorium B2B data. Made by Explorium. Works with all engines.
+- [Whop MCP server](https://whop.com): Run a Whop business: products, payments, members, courses and analytics. Made by Whop. Works with all engines.
 - [Zoho CRM](https://help.zoho.com/portal/en/kb/mcp/getting-started/articles/zoho-mcp-help-documentation-29-9-2025): MCP Server for Zoho CRM Workflows. Made by Zoho. Works with all engines.
 
 ## Customer support
 
+- [Chatbase MCP server](https://www.chatbase.co): Manage Chatbase agents, sources, conversations and help-desk tickets. Made by Chatbase. Works with all engines.
+- [Chatfuel MCP server](https://mcp.chatfuel.com/): Create AI agents that answer customers on WhatsApp, Instagram, Messenger, TikTok and web chat. Made by Chatfuel. Works with all engines.
+- [Customerly MCP server](https://www.customerly.io): Manage Customerly contacts, conversations, companies, segments and knowledge base articles. Made by Customerly. Works with all engines.
+- [Gleap MCP server](https://www.gleap.ai/mcp): Work with Gleap tickets, contacts, CRM, help center and support stats, signed in with OAuth. Made by Gleap. Works with all engines.
 - [Help Scout](https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports): Search conversations, pull reports. Made by Help Scout. Works with all engines.
+- [IrisAgent support analyst MCP server](https://docs.irisagent.com/deploying-irisagent/MCP-Server): Ask questions about support tickets, chats, agents and AI answer quality, with cited tickets. Made by IrisAgent. Works with all engines.
+- [Landbot MCP server](https://dev.landbot.io/guides/mcp-server): Build, edit, test and publish Landbot chatbots and WhatsApp flows on your Landbot account. Made by Landbot. Works with all engines.
 - [Lorikeet](https://docs.lorikeetcx.ai/mcp/mcp-server): A universal concierge for complex businesses. Made by Lorikeet. Works with all engines.
 - [Plain](https://www.plain.com/blog/mcp-customer-support-2026): 30 tools over threads, customers, help center. Reply, assign, label. Made by Plain. Works with all engines.
+- [ServiceNow MCP](https://github.com/aartiq/servicenow-mcp): Lets an agent read and act on ServiceNow records such as incidents, changes and CMDB, read-only by default. Made by aartiq. Works with all engines.
 - [servicenow-mcp](https://github.com/echelon-ai-labs/servicenow-mcp): MCP Server for ServiceNow. Made by echelon-ai-labs. Works with all engines.
+- [Swifteq MCP server](https://www.swifteq.com/zendesk-mcp-server): Work with Zendesk tickets, CSAT, macros and Help Center content through Swifteq. Made by Swifteq. Works with all engines.
+- [ThriveDesk MCP server](https://www.thrivedesk.com/mcp/): Search, reply to, tag, assign and report on ThriveDesk help desk conversations. Made by ThriveDesk. Works with all engines.
+- [unitQ MCP server](https://www.unitq.com/mcp/): Read customer feedback, support QA and research data from unitQ, scoped to the user's role. Made by unitQ. Works with all engines.
 - [Unthread](https://docs.unthread.io/docs/unthread-ai/unthread-mcp): Manage and automate your support tickets. Made by Unthread. Works with all engines.
 - [Zoho Desk](https://help.zoho.com/portal/en/kb/mcp/getting-started/articles/zoho-mcp-help-documentation-29-9-2025): Zoho Desk MCP for Customer Support Automation. Made by Zoho. Works with all engines.
 
 ## Payments and commerce
 
+- [Autumn MCP server](https://useautumn.com): Manage Autumn billing and entitlements. Made by Autumn. Works with all engines.
+- [Bootpay MCP server](https://developers.bootpay.ai): Work with Bootpay Korean payments: payment gateway integration code, docs, billing and KakaoTalk AlimTalk sending. Made by Bootpay. Works with all engines.
+- [Checkout Page MCP server](https://checkoutpage.com): Create and manage checkout pages, event ticketing, forms, customers, payments and subscriptions. Made by Checkout Page. Works with all engines.
 - [checkout-mcp](https://github.com/checkout/checkout-mcp): An MCP server from checkout. The research lists it under payments, finance, accounting and market data. Made by checkout. Works with all engines.
+- [Churnkey MCP server](https://churnkey.co/feature/mcp): Read and manage Churnkey cancel flows, retention metrics and payment recovery. Made by Churnkey. Works with all engines.
 - [commerce-mcp](https://github.com/commercetools/commerce-mcp): An MCP server from commercetools. The research lists it under Ecommerce. Made by commercetools. Works with all engines.
 - [dodopayments-typescript](https://github.com/dodopayments/dodopayments-typescript): The official TypeScript library for the Dodo Payments API. Made by dodopayments. Works with all engines.
 - [GoCardless](https://developer.gocardless.com/developer-tools/mcp/): Build GoCardless payment API integrations. Made by GoCardless. Works with all engines.
+- [HitPay MCP server](https://hitpayapp.com): Read HitPay sales, payouts and balances, and create payment links and invoices. Refunds are not supported. Made by HitPay. Works with all engines.
+- [MCP Dev LatAm](https://github.com/codespar/mcp-dev-latam): Gives agents Latin American commerce services: Pix, invoices, banking, tax, logistics and messaging. Made by codespar. Works with all engines.
 - [npm-public-api-mcp](https://github.com/ebay/npm-public-api-mcp): An MCP server from ebay. The research lists it under Ecommerce. Made by ebay. Works with all engines.
 - [PayPal](https://mcp.paypal.com/): Access PayPal payments platform. Made by PayPal. Works with all engines.
 - [Shopify](https://help.shopify.com/en/manual/apps/connecting-ai-tools): Build, manage, and analyze your Shopify store. Made by Shopify. Works with all engines.
 - [shopify-mcp](https://github.com/GeLi2001/shopify-mcp): MCP server for Shopify api, usable on mcp hosts such as Claude and Cursor. Made by GeLi2001. Works with all engines.
 - [Square](https://developer.squareup.com/docs/mcp): Search and manage transaction, merchant, and payment data. Made by Square, Inc.. Works with all engines.
+- [SubscriptionFlow MCP server](https://mcp.subscriptionflow.com/mcp): Read and update SubscriptionFlow billing data: customers, invoices, subscriptions and reports. Made by SubscriptionFlow. Works with all engines.
 - [Ticket Tailor](https://help.tickettailor.com/en/articles/11892797-how-to-connect-ticket-tailor-to-your-favourite-ai-agent): Event platform for managing tickets, orders & more. Made by Ticket Tailor. Works with all engines.
 - [Uberall Location Marketing MCP](https://github.com/uberall/uberall-mcp-server): Manages multi location store directory listings and local ecommerce profiles. Made by Uberall. Works with all engines.
 
 ## Accounting and finance
 
+- [1C MCP](https://github.com/vladimir-kharin/1c_mcp): Exposes 1C:Enterprise data and functions to AI assistants through a configuration extension. Made by vladimir-kharin. Works with all engines.
+- [6ix MCP server](https://6ix.com): Look up earnings calls, news releases, investor decks, prices and shareholders for listed companies worldwide. Made by 6ix. Works with all engines.
+- [A-Share MCP](https://github.com/24mlight/a-share-mcp-is-just-i-need): Gives an agent Chinese A-share stock market data. Made by 24mlight. Works with all engines.
+- [Actual MCP](https://github.com/s-stefanov/actual-mcp): Lets an agent read and manage Actual Budget data. Made by s-stefanov. Works with all engines.
 - [Affinity](https://support.affinity.co/s/article/Getting-started-with-Affinity-MCP): Query deals, prepare for meetings, update the pipeline. Read only restriction available. Made by Affinity. Works with all engines.
 - [agentkit](https://github.com/coinbase/agentkit): Every AI Agent deserves a wallet. Made by coinbase. Works with all engines.
 - [Aiera](https://rest.aiera.com/docs/mcp): Live events, filings, company publications, and more. Made by Aiera. Works with all engines.
 - [Airwallex Developer](https://www.airwallex.com/docs/developer-tools/ai/developer-mcp): Integrate with the Airwallex Platform using Claude. Made by Airwallex. Works with all engines.
 - [Aiwyn Tax (formerly Column Tax)](https://docs.columntax.com/page/aiwyn-tax-mcp-server): Estimate your federal & state taxes with Aiwyn's tax engine. Made by Aiwyn, Inc.. Works with all engines.
+- [AKShare One MCP](https://github.com/zwldarren/akshare-one-mcp): Gives agents Chinese stock market data through akshare-one. Made by zwldarren. Works with all engines.
+- [AKTools](https://github.com/akfamily/aktools): Serves AKShare financial data over HTTP and MCP so agents can fetch market and economic data. Made by akfamily. Works with all engines.
 - [Alchemy](https://mcp.alchemy.com/mcp): Blockchain data across 100+ chains: token prices, NFTs, transfers, simulation, traces, Solana DAS. Made by alchemy.com (name checked by the MCP registry). Works with all engines.
 - [alchemy-mcp-server](https://github.com/alchemyplatform/alchemy-mcp-server): Alchemy's official MCP Server. Allow AI agents to interact with Alchemy's blockchain APIs. Made by alchemyplatform. Works with all engines.
+- [AliceMarket](https://github.com/Wind-Alice/AliceMarket): Gives agents Wind financial data on stocks, bonds, funds, macro, news and research. Made by Wind. Works with all engines.
+- [AlphaSift](https://github.com/ZhuLinsen/alphasift): Screens stocks across seven markets with multi-factor rules and announcement red flags, through MCP tools. Made by ZhuLinsen. Works with all engines.
+- [BankMCP](https://github.com/noskillish/bankmcp): Gives an agent read-only access to your own bank accounts through open banking, self-hosted. Made by noskillish. Works with all engines.
 - [Bigdata.com](https://docs.bigdata.com/mcp-reference): Access real time financial data. Made by RavenPack. Works with all engines.
 - [bitrefill-mcp-server](https://github.com/bitrefill/bitrefill-mcp-server): A Model Context Protocol Server connector for Bitrefill public API, to enable AI agents to search and shop on Bitrefill. Made by bitrefill. Works with all engines.
 - [blockchain-mcp](https://github.com/tatumio/blockchain-mcp): An MCP server from tatumio. The research lists it under blockchain and crypto. Made by tatumio. Works with all engines.
 - [Blockscout](https://github.com/blockscout/mcp-server): Wraps Blockscout APIs and exposes blockchain data by Model Context Protocol. Made by blockscout. Works with all engines.
+- [Borsa MCP](https://github.com/saidsurucu/borsa-mcp): Gives an agent Turkish and US stock exchange and fund data. Made by saidsurucu. Works with all engines.
 - [Brex](https://www.brex.com/support/using-brex-in-ai-apps): Intelligent finance automation. Made by Brex. Works with all engines.
 - [Campfire](https://docs.campfire.ai/guides/ai-integration#what-is-mcp): Search, analyze, and export Campfire data. Made by Campfire. Works with all engines.
 - [Carta](https://docs.carta.com/api-platform/docs/claude-plugins-setup): The connected ERP for private capital. Made by Carta. Works with all engines.
 - [CB Insights](https://mcp.cbinsights.com): Predictive intelligence on private companies. Made by CB Insights. Works with all engines.
 - [Chronograph](https://lp-help.chronograph.pe/article/735-chronograph-mcp): Interact with your Chronograph data directly in Claude. Made by Chronograph. Works with all engines.
 - [Clarity AI](https://clarity-sfdr20-mcp.pro.clarity.ai/): Simulate fund classifications under proposed SFDR 2.0. Made by Clarity AI. Works with all engines.
+- [CNEquity](https://github.com/rootSunc/CNEquity): Gives an agent a local data lake of China stock market data, financials and macro data for research. Made by rootSunc. Works with all engines.
 - [CoinDesk](https://mcp.coindesk.com/): Access Live & Historical Crypto Data, Indices. Made by CoinDesk. Works with all engines.
 - [coingecko-typescript](https://github.com/coingecko/coingecko-typescript): An MCP server from coingecko. The research lists it under blockchain and crypto. Made by coingecko. Works with all engines.
+- [Conductor QuickBooks Desktop MCP server](https://conductor.is): Read and write any record type in QuickBooks Desktop through Conductor's API. Made by Conductor. Works with all engines.
+- [Copilot Money MCP](https://github.com/ignaciohermosillacornejo/copilot-money-mcp): Lets an agent answer personal finance questions from local Copilot Money data. Made by ignaciohermosillacornejo. Works with all engines.
+- [Corvo NFS-e](https://github.com/corvo-technology/corvo-nfse): Issues Brazilian invoices through an API with an MCP server for agents. Made by Corvo. Works with all engines.
 - [Crunchbase](https://data.crunchbase.com/docs/mcp-overview): Live company and investor data. Made by Crunchbase. Works with all engines.
 - [Crypto.com](https://mcp.crypto.com/docs): Real time prices, orders, charts, and more for crypto. Made by Crypto.com. Works with all engines.
 - [D&B Risk Analytics](https://agents.riskanalytics.dnb.com/mcp): Execute risk workflows powered by the D&B Commercial Graph. Made by Dun & Bradstreet. Works with all engines.
 - [Daloopa](https://docs.daloopa.com/docs/daloopa-mcp#/): Financial fundamental data and KPIs with hyperlinks. Made by Daloopa. Works with all engines.
 - [Digits](https://help.digits.com/business-connections/digits-mcp-claude): Track and analyze your finances with Digits. Made by Digits Financial, Inc.. Works with all engines.
+- [Equibles](https://github.com/daniel3303/Equibles): Gives agents SEC filings, financials, holdings, insider trades and market data. Made by daniel3303. Works with all engines.
 - [Era Context](https://era.app/help/mcp-server-era-context/): Manage your personal finances using Claude. Made by Tinwell Labs Inc, DBA Era. Works with all engines.
 - [evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server): MCP server that provides LLMs with tools for interacting with EVM networks. Made by mcpdotdirect. Works with all engines.
 - [FactSet AI-Ready Data](https://developer.factset.com/mcp/factset-ai-ready-data-mcp): Access institutional quality financial data and analytics. Made by FactSet Research Systems. Works with all engines.
+- [FinanceMCP](https://github.com/guangxiangdebizi/FinanceMCP): Gives an agent financial data from Tushare and other sources: stocks, funds, bonds, macroeconomic indicators, financial news and official statistics. Made by guangxiangdebizi. Works with all engines.
 - [financial-datasets/mcp-server](https://github.com/financial-datasets/mcp-server): An MCP server for interacting with the Financial Datasets stock market API. Made by financial-datasets. Works with all engines.
 - [Fiscal.ai](https://docs.fiscal.ai/docs/guides/mcp-integration): Clean Public Equity Fundamental Data. Made by Fiscal.ai. Works with all engines.
 - [FMP](https://financialmodelingprep.com/developer/docs/mcp-server?utm_source=claude): Comprehensive financial market data. Made by Financial Modeling Prep. Works with all engines.
+- [FMP MCP Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server): Gives an agent Financial Modeling Prep stock, financial statement and market data. Made by imbenrabi. Works with all engines.
+- [Frappe Assistant Core](https://github.com/buildswithpaul/Frappe_Assistant_Core): Lets an agent read and act on ERPNext data such as accounts, sales and inventory through MCP. Made by buildswithpaul. Works with all engines.
+- [freee MCP](https://github.com/freee/freee-mcp): Lets an agent read and update accounting, invoicing and HR data through the freee API. Made by freee. Works with all engines.
+- [FtShare MCP](https://github.com/FtShare-Lab/FtShare-MCP): Gives agents structured financial data and factors. Made by FtShare. Works with all engines.
 - [Guidepoint](https://clapi-developer.guidepoint.io/mcp/docs): Real time access to trusted expert knowledge. Made by Guidepoint. Works with all engines.
 - [Gusto](https://docs.gusto.com/app-integrations/docs/mcp): Query and analyze your Gusto data. Made by Gusto. Works with all engines.
 - [hedera-agent-kit-js](https://github.com/hashgraph/hedera-agent-kit-js): An MCP server from hashgraph. The research lists it under blockchain and crypto. Made by hashgraph. Works with all engines.
 - [heurist-mesh-mcp-server](https://github.com/heurist-network/heurist-mesh-mcp-server): An MCP server from heurist-network. The research lists it under blockchain and crypto. Made by heurist-network. Works with all engines.
+- [hledger MCP](https://github.com/iiAtlas/hledger-mcp): Lets an agent query and update plain-text accounting ledgers with hledger. Made by iiAtlas. Works with all engines.
 - [IBISWorld](https://help.ibisworld.com/en/articles/14627556-ibisworld-mcp-server-documentation): Financials, risk data and analysis on 50,000 industries. Made by IBISWorld. Works with all engines.
 - [ICE Data Services](https://www.ice.com/ieoauoau): Analyze U.S. fixed income trade and reference data. Made by Intercontinental Exchange, Inc.. Works with all engines.
 - [Interactive Brokers (IBKR)](https://www.interactivebrokers.com/lib/cstools/faq/#/content/1442566213): Trade, invest, analyze, and manage global markets. Made by Interactive Brokers. Works with all engines.
 - [Intuit Credit Karma](https://support.creditkarma.com/s/article/Intuit-Credit-Karma-on-Claude-and-ChatGPT): Credit score factors & insights. Made by Intuit Credit Karma. Works with all engines.
 - [Intuit QuickBooks](https://quickbooks.intuit.com/learn-support/en-us/help-article/accounting-bookkeeping/use-quickbooks-connector-claude/L3YBlo6Ht_US_en_US?uid=mmzgz9ag): Business Finances made simple. Made by Intuit QuickBooks. Works with all engines.
 - [Intuit TurboTax](https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-return/access-turbotax-tools-claude): Estimate tax refunds and connect with live tax experts. Made by Intuit. Works with all engines.
+- [Investor Agent](https://github.com/ferdousbhai/investor-agent): Gives an agent investing data and analysis. Made by ferdousbhai. Works with all engines.
+- [Kingdee MCP](https://github.com/WaHaiLong/KingdeeMCP): Lets an agent query and operate Kingdee Cloud ERP purchasing, sales, inventory and finance. Made by WaHaiLong. Works with all engines.
+- [Kite MCP Server](https://github.com/zerodha/kite-mcp-server): Lets an agent read your Zerodha Kite portfolio, holdings and market data. Made by Zerodha. Works with all engines.
+- [Korea Stock MCP](https://github.com/jjlabsio/korea-stock-mcp): Lets an agent analyse Korean stocks using disclosures, financials and market data. Made by jjlabsio. Works with all engines.
 - [kraken-cli](https://github.com/krakenfx/kraken-cli): The first AI native CLI for trading crypto, stocks, forex, and derivatives. Made by krakenfx. Works with all engines.
 - [LSEG](https://www.lseg.com/en/solutions/ai-finance-solutions/anthropic): Access data & analytics across a broad spectrum of asset classes. Made by LSEG. Works with all engines.
 - [LunarCrush](https://lunarcrush.com/developers/api/ai): Add real time social media data to your searches. Made by LunarCrush. Works with all engines.
+- [Lunch Money MCP](https://github.com/akutishevsky/lunchmoney-mcp): Lets an agent read and manage transactions, budgets and accounts in Lunch Money. Made by akutishevsky. Works with all engines.
+- [Maverick MCP](https://github.com/wshobson/maverick-mcp): Gives an agent stock market data from Yahoo Finance, technical analysis, portfolio tracking and backtesting. Made by wshobson. Works with all engines.
+- [MCP AKTools](https://github.com/aahl/mcp-aktools): Gives an agent stock market data and analysis from AKShare. Made by aahl. Works with all engines.
+- [MCP CN A-Stock](https://github.com/elsejj/mcp-cn-a-stock): Gives an agent China A-share stock market data. Made by elsejj. Works with all engines.
+- [MCP Fiscal Brasil](https://github.com/DeHor-Labs/mcp-fiscal-brasil): Lets an agent look up Brazilian tax data such as CNPJ, NF-e, SPED, eSocial and Simples Nacional. Made by DeHor Labs. Works with all engines.
 - [mcp-server-odoo](https://github.com/ivnvxd/mcp-server-odoo): Model Context Protocol (MCP) server that enables AI assistants to securely interact with Odoo ERP systems. Made by ivnvxd. Works with all engines.
+- [MCP35](https://github.com/infaton/MCP35): Lets an agent work with 1C:Enterprise ERP. Made by infaton. Works with all engines.
 - [Moody's](https://www.moodys.com/web/en/us/genai/model-context-protocol.html): Risk insights, analytics, and decision intelligence. Made by Moody's Analytics. Works with all engines.
 - [Morningstar](https://developer.morningstar.com/direct-web-services/documentation/mcp-server/morningstar-mcp-server): Up to date investment and market insights. Made by Morningstar. Works with all engines.
 - [MSCI](https://www.msci.com/downloads/web/msci-com/data-and-analytics/private-asset-solutions/ai-for-private-markets/msci-mcp-msci-connector-user-guide.pdf): Turn data into insight. Made by MSCI Inc. Works with all engines.
 - [MT Newswires](https://console.blueskyapi.com/docs/EDGE/news/MT_NEWSWIRES_Global#mcp): Trusted real time global financial news provider. Made by MT Newswires. Works with all engines.
 - [NetSuite](https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7200233106.html): Connect Claude to NetSuite data for analysis & insights. Made by Oracle NetSuite. Works with all engines.
+- [Norman Finance MCP](https://github.com/norman-finance/norman-mcp-server): Lets an agent find missing receipts, manage invoices and check German tax workflows in Norman. Made by Norman Finance. Works with all engines.
+- [NSE BSE Stock Market MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp): Gives an agent Indian stock market quotes, financials and screeners. Made by Tapetide-hq. Works with all engines.
 - [octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server): An MCP server for public & prediction markets research. Made by OctagonAI. Works with all engines.
 - [onchain-mcp](https://github.com/Bankless/onchain-mcp): Bringing the bankless onchain API to MCP. Made by Bankless. Works with all engines.
 - [payments-mcp](https://github.com/coinbase/payments-mcp): An npx installer for the Payments MCP application. Made by coinbase. Works with all engines.
@@ -665,81 +1927,185 @@
 - [payu-mcp-server](https://github.com/payu-intrepos/payu-mcp-server): An MCP server from payu-intrepos. The research lists it under payments, finance, accounting and market data. Made by payu-intrepos. Works with all engines.
 - [PitchBook Premium](https://help.pitchbook.com/s/article/PitchBook-Premium-for-Claude-by-Anthropic): PitchBook data, embedded in the way you work. Made by PitchBook. Works with all engines.
 - [Plaid Developer Tools](https://plaid.com/docs/resources/mcp/): Monitor, debug, and optimize your Plaid integration. Made by Plaid. Works with all engines.
+- [PocketSmith MCP server](https://www.pocketsmith.com/mcp): Works with transactions, budgets, forecasts and insights in the PocketSmith personal finance tool. Made by PocketSmith. Works with all engines.
 - [Privacy.com](https://developers.privacy.com/docs/mcp-server): Manage virtual cards and track your spending patterns. Made by Privacy.com. Works with all engines.
+- [Proffix MCP server](https://mcp.pfx.ch): Connects an agent to a hosted or self-hosted Forterro Proffix Px5 ERP system. Made by Proffix. Works with all engines.
 - [QuantConnect MCP Server](https://github.com/QuantConnect/mcp-server): Backtests quantitative trading algorithms and accesses financial market data. Made by QuantConnect. Works with all engines.
 - [Quartr](https://mcp.quartr.com/docs): Financial data and AI infrastructure for company research. Made by Quartr. Works with all engines.
 - [Ramp](https://docs.ramp.com/developer-api/v1/guides/ramp-mcp-remote): Search, access, and analyze your Ramp financial data. Made by Ramp. Works with all engines.
 - [Ramp Data](https://docs.ramp.com/developer-api/v1/ramp-data): Search and analyze Ramp spend across 50,000+ businesses. Made by Ramp. Works with all engines.
 - [Rillet](https://docs.api.rillet.com/docs/mcp): Query your live GL and financials in plain English. Made by Rillet. Works with all engines.
+- [ROIC.AI MCP server](https://mcp.roic.ai/mcp): Returns financial statements, ratios, prices and earnings call transcripts for public companies. Made by ROIC.AI. Works with all engines.
 - [S&P Global](https://docs.kensho.com/llmreadyapi/mcp): Query a range of S&P Global datasets. Made by S&P Global. Works with all engines.
 - [sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp): A SEC EDGAR MCP (Model Context Protocol) Server. Made by stefanoamorelli. Works with all engines.
+- [Signal8 MCP](https://github.com/signal8ai/signal8-mcp): Lets an agent read SEC filings and insider trading data. Made by Signal8. Works with all engines.
 - [solana-agent-kit](https://github.com/sendaifun/solana-agent-kit): Connect any ai agents to solana protocols. Made by sendaifun. Works with all engines.
 - [solana-mcp](https://github.com/solana-foundation/solana-mcp): An MCP server from solana-foundation. The research lists it under blockchain and crypto. Made by solana-foundation. Works with all engines.
 - [square-mcp-server](https://github.com/square/square-mcp-server): A Model Context Protocol (MCP) server for square. Made by square. Works with all engines.
+- [stock-api](https://github.com/zhangxiangliang/stock-api): Lets an agent look up quotes for A-shares, US and Hong Kong stocks and exchange-traded funds via Node.js, CLI or MCP. Made by zhangxiangliang. Works with all engines.
+- [TaxAct MCP server](https://mcp.taxact.com/mcp): Get tax filing guidance, cost comparisons, document checklists and refund estimates from TaxAct. Made by TaxAct. Works with all engines.
+- [Tesorio MCP server](https://www.tesorio.com): Query Tesorio order-to-cash data: customers, invoices, receivables and payments. Made by Tesorio. Works with all engines.
 - [Third Bridge](https://www.thirdbridge.com/en-us/data-solutions/mcp): Expert led enhanced insights. Made by Third Bridge Group. Works with all engines.
+- [TickDB](https://github.com/TickDB/tickdb-unified-realtime-marketdata-api): Gives an agent real-time market data for stocks, forex, futures, indices and commodities through a skill, CLI or MCP. Made by TickDB. Works with all engines.
+- [TipRanks MCP server](https://mcp.tipranks.com): Get TipRanks market data: analyst ratings, Smart Score, technicals, options and portfolios. Made by TipRanks. Works with all engines.
+- [Tonghuashun Financial API](https://github.com/Hithink-Tech-Org/Financial-API): Gives agents official China A-share market data: real-time and historical quotes, financial statements, indices and sectors via API, MCP and CLI. Made by Hithink. Works with all engines.
+- [TWSE MCP Server](https://github.com/twjackysu/TWSEMCPServer): Lets an agent query Taiwan Stock Exchange, TPEx and TAIFEX open data and some live quotes. Made by twjackysu. Works with all engines.
 - [Verisk Underwriting Intelligence](https://www.verisk.com/resources/verisk-underwriting-intelligence/): Ask questions. Get underwriting insights from Verisk. Made by Verisk Analytics. Works with all engines.
 - [Verisk XactRestore](https://veriskpropertyestimatingsolutions.my.site.com/s/article/2622): Natural language estimating for XactRestore. Made by Verisk Analytics, Inc.. Works with all engines.
+- [Wisesheets MCP server](https://mcp.wisesheets.io/v1/mcp): Get financial statements, metrics, dividends and price data for public companies. Made by Wisesheets. Works with all engines.
 - [Xero](https://central.xero.com/s/article/Connect-Xero-using-the-Xero-connector-in-Claude?userregion=true): Access your Xero financials from any conversation. Made by Xero Limited. Works with all engines.
+- [Yahoo Finance MCP](https://github.com/Alex2Yang97/yahoo-finance-mcp): Gives an agent stock prices, financials and news from Yahoo Finance. Made by Alex2Yang97. Works with all engines.
 - [Yardi Virtuoso](https://help.virtuoso.ai/en/articles/13679727-yardi-virtuoso-mcp-technical-documentation-guide): Real time Yardi data & insights. Made by Yardi. Works with all engines.
+- [yfinance MCP](https://github.com/narumiruna/yfinance-mcp): Lets an agent fetch Yahoo Finance market data. Made by narumiruna. Works with all engines.
 - [Zocks](https://help.zocks.io/en/articles/14075856-connect-to-the-zocks-mcp-server): Analyze client conversations, patterns, and insights. Made by Zocks. Works with all engines.
 - [Zoho Books](https://help.zoho.com/portal/en/kb/mcp/getting-started/articles/zoho-mcp-help-documentation-29-9-2025): Zoho Books MCP for Smart Finance Ops. Made by Zoho. Works with all engines.
 
 ## HR and recruiting
 
+- [100Hires MCP server](https://100hires.com/mcp): Work with candidates, jobs, applications and interviews in the 100Hires applicant tracking system. Made by 100Hires. Works with all engines.
+- [Cinode MCP server](https://cinode.com/en/mcp-ai/): Search and manage Cinode consultants, projects, customers, CVs and staffing. Made by Cinode. Works with all engines.
+- [Culture Amp MCP server](https://mcp.cultureamp.com/mcp): Gives an agent access to an organisation's Culture Amp people data, such as engagement and performance information. Made by Culture Amp. Works with all engines.
 - [Deel](https://developer.deel.com/mcp/introduction): Organisation, worker and public tools. Made by Deel. Works with all engines.
+- [Draup MCP server](https://mcp.draup.technology/mcp/): Query Draup's global labour and market data on skills, workforce planning, stakeholders, jobs and company profiles. Made by Draup. Works with all engines.
 - [Greenhouse](https://www.greenhouse.com/newsroom/greenhouse-launches-mcp-giving-hiring-teams-a-governed-way-to-connect-ai-tools-to-greenhouse): Read and write hiring data behind admin set scopes, with audit trail. Made by Greenhouse. Works with all engines.
+- [Himalayas MCP server](https://himalayas.app): Search remote jobs and salary data, track applications, or post a job and hire candidates on Himalayas. Made by Himalayas. Works with all engines.
+- [HONO HRMS MCP server](https://hono.ai): Use the HONO HRMS in plain language to apply for leave, check attendance and ask HR policy questions. Made by HONO. Works with all engines.
+- [Hosco hospitality jobs MCP server](https://www.hosco.com): Search Hosco's live hospitality job listings across Spain, Italy, France, the UK and Switzerland. Made by Hosco. Works with all engines.
 - [Indeed](https://docs.indeed.com/mcp): Search for jobs on Indeed. Made by Indeed. Works with all engines.
+- [Levels.fyi MCP server](https://www.levels.fyi): Query salary, level and job data from pay reports to benchmark pay, evaluate offers and search open jobs. Made by Levels.fyi. Works with all engines.
 - [Metaview](https://support.metaview.ai/integrations/mcp-integration/mcp-overview.mdx): The AI platform for recruiting. Made by Metaview. Works with all engines.
 - [Shapes](https://mcp.shapes.co): Analyse your live people data, right in Claude. Made by Shapes. Works with all engines.
+- [Spanish Top Tech Companies](https://github.com/pugarte7/spanish-top-tech-companies): Lets an agent search tech jobs, companies and salaries in Spain. Made by pugarte7. Works with all engines.
+- [StackOne MCP server](https://www.stackone.com): Run actions across HR, ERP and other business systems such as Workday, SAP and Oracle through StackOne's unified integrations. Made by StackOne. Works with all engines.
+- [Tartan MCP server](https://www.tartanhq.com/): Read HRMS data such as employees, connectors and salary from Tartan HyperSync (read-only). Made by Tartan. Works with all engines.
+- [Vacation Tracker MCP server](https://vacationtracker.io/integrations/mcp/): Manage leave, PTO and holidays in Vacation Tracker. Made by Vacation Tracker. Works with all engines.
 - [Visier](https://docs.visier.com/developer/agents/mcp/mcp-server.htm): Find people, productivity and business impact insights. Made by Visier. Works with all engines.
+- [Workopia MCP](https://github.com/workopia/workopia-mcp): Lets an agent search jobs, build resumes and give career advice. Made by Workopia. Works with all engines.
 - [ZipRecruiter](https://api.ziprecruiter.com/mcp/docs): Job search made easy. Made by ZipRecruiter Inc.. Works with all engines.
 
 ## Legal and compliance
 
 - [CoCounsel Legal](https://legal-mcp.thomsonreuters.com/docs/connector-guide): Thomson Reuters CoCounsel Legal, in Claude. Made by Thomson Reuters. Works with all engines.
+- [Common Paper MCP server](https://commonpaper.com): Create, send, negotiate, sign and track contracts with Common Paper. Made by Common Paper. Works with all engines.
 - [Courtroom5](https://courtroom5.com/claude): Civil legal guidance for self represented litigants. Made by Courtroom5. Works with all engines.
 - [Definely](https://help.definely.com/en/articles/634922-definely-connector-for-claude-user-guide): Structured contract review tools for legal teams. Made by Definely. Works with all engines.
 - [Descrybe Legal Engine](https://app.descrybe.com/connect/docs): Ground your work in clean, structured U.S. primary law. Made by Descrybe. Works with all engines.
+- [Devnors Data MCP](https://github.com/DevnorsAI/devnors-data-mcp): Lets an agent look up Chinese court cases, laws and company registry data. Made by DevnorsAI. Works with all engines.
+- [DMCA.com MCP server](https://mcp.dmca.com/): Read and work with your DMCA.com takedown cases using your own account token. Made by DMCA.com. Works with all engines.
 - [Docusign](https://developers.docusign.com/tools/mcp-server/): Intelligent, secure contract management by Docusign. Made by Docusign. Works with all engines.
+- [eSignatures MCP Server](https://github.com/esignaturescom/mcp-server-esignatures): Lets an agent send and manage contracts for e-signature on eSignatures.com. Made by eSignatures.com. Works with all engines.
+- [Fontes](https://github.com/ykarapazar/fontes): Lets an agent search court decisions and laws on official sites. Made by ykarapazar. Works with all engines.
+- [Global Law](https://github.com/lexifina/global-law): Gives agents versioned law provisions across countries and dates. Made by lexifina. Works with all engines.
 - [Harvey](https://developers.harvey.ai/guides/harvey_mcp): Answer legal queries, search vaults, and research. Made by Harvey. Works with all engines.
 - [Ironclad Contracts](https://support.ironcladapp.com/hc/en-us/articles/39887091143319-Ironclad-MCP-Server): Plain language search for faster contract answers. Made by Ironclad, Inc. Works with all engines.
+- [Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp): Lets an agent find and cite Korean statutes and case law from official sources. Made by chrisryugj. Works with all engines.
 - [Lawve AI](https://lawve.ai/en/learn/mcp-setup): Discover expert written skills for legal work. Made by Lawve AI. Works with all engines.
 - [Legal Data Hunter](https://legaldatahunter.com/docs): Search 23M+ legal docs in 160+ jurisdictions. Made by GoodLegal. Works with all engines.
+- [MCP Juridico Brasil](https://github.com/DeHor-Labs/mcp-juridico-brasil): Lets an agent track Brazilian court cases through the public DataJud API. Made by DeHor-Labs. Works with all engines.
 - [Midpage Legal Research](https://midpage-docs.apidocumentation.com/documentation/integration/mcp-tools): Conduct legal research and create work product. Made by Midpage. Works with all engines.
+- [Pasal](https://github.com/ilhamfp/pasal): Gives agents grounded access to Indonesian laws. Made by ilhamfp. Works with all engines.
 - [SignNow](https://docs.signnow.com/docs/signnow/mcp-server): Automate eSignature workflows directly from Claude. Made by airSlate Inc. Works with all engines.
+- [Taiwan Legal DB MCP](https://github.com/lawchat-oss/mcp-taiwan-legal-db): Lets an agent search Taiwan court judgments and the national laws and regulations database. Made by lawchat-oss. Works with all engines.
 - [Tropic](https://app.tropicapp.io/mcp): Save money on Software + AI contracts. Made by Tropic. Works with all engines.
+- [TW Legal RAG](https://github.com/aa0101181514/tw-legal-rag): Lets an agent search Taiwanese court judgments, statutes and rulings and check citations. Made by aa0101181514. Works with all engines.
+
+## AI models and ML
+
+- [AI/ML API MCP server](https://docs.aimlapi.com/quickstart/mcp): Call a large catalogue of hosted AI models for chat, image, video, audio, search and data through one API. Made by AI/ML API. Works with all engines.
+- [DeepSeek MCP Server](https://github.com/DMontgomery40/deepseek-mcp-server): Lets an agent call DeepSeek models. Made by DMontgomery40. Works with all engines.
+- [Gemini MCP](https://github.com/RLabs-Inc/gemini-mcp): Lets Claude Code ask Gemini for answers, reviews and second opinions. Made by RLabs-Inc. Works with all engines.
+- [Grok MCP](https://github.com/merterbak/Grok-MCP): Lets an agent call xAI's Grok for web and X search, vision and image or video generation. Made by merterbak. Works with all engines.
+- [LM Studio MCP](https://github.com/infinitimeless/LMStudio-MCP): Lets Claude talk to local models running in LM Studio. Made by infinitimeless. Works with all engines.
+- [MCP Rubber Duck](https://github.com/nesquikm/mcp-rubber-duck): Lets an agent ask several OpenAI-compatible LLMs the same question and compare their answers, like rubber duck debugging. Made by nesquikm. Works with all engines.
+- [Ollama MCP](https://github.com/rawveg/ollama-mcp): Lets an agent call local models running in Ollama. Made by rawveg. Works with all engines.
+- [Openlayer MCP server](https://docs.openlayer.com/openlayer-mcp): Inspects AI projects, traces, tests and governance rules in Openlayer and helps debug failing evals. Made by Openlayer. Works with all engines.
+- [OpenRouter MCP Multimodal](https://github.com/stabgan/openrouter-mcp-multimodal): Lets an agent call hundreds of models on OpenRouter to analyze and generate images, audio and video. Made by stabgan. Works with all engines.
+- [Optuna MCP](https://github.com/optuna/optuna-mcp): Lets an agent run and inspect Optuna hyperparameter optimization studies. Made by Optuna. Works with all engines.
+- [Roboflow MCP server](https://mcp.roboflow.com): Works with Roboflow computer vision datasets, annotation, versioning, workflows and inference. Made by Roboflow. Works with all engines.
+- [ROC MCP server](https://roc.ai): Runs ROC computer vision models for face, license plate, OCR, pedestrian, vehicle and gun detection. Made by ROC. Works with all engines.
+- [Scorecard MCP server](https://mcp.scorecard.io/mcp): Uses the Scorecard API to evaluate and improve LLM systems. Made by Scorecard. Works with all engines.
+
+## Agent engines
+
+- [Agy Bridge](https://github.com/sshahzaiib/agy-bridge): Lets Claude Code hand heavy tasks to the Antigravity CLI with model routing and fallback. Made by sshahzaiib. Works with all engines.
+- [Antigravity MCP](https://github.com/PyModel/antigravity-mcp): Connects coding agents to Gemini through the Antigravity CLI. Made by PyModel. Works with all engines.
+- [claude-peers-mcp](https://github.com/louislva/claude-peers-mcp): Lets several Claude Code sessions send each other messages so they can coordinate work. Made by louislva. Works with all engines.
+- [Codex as MCP](https://github.com/kky42/codex-as-mcp): Lets an agent call the Codex CLI as an MCP tool. Made by kky42. Works with all engines.
+- [Codex Bridge](https://github.com/Fanch-hui/codex-bridge): Connects ChatGPT on the web to local projects and coding agents such as Codex through MCP. Made by Fanch-hui. Works with all engines.
+- [Codex MCP Server](https://github.com/cexll/codex-mcp-server): Lets an agent call the Codex CLI as an MCP tool. Made by cexll. Works with all engines.
+- [Cunzhi](https://github.com/imhuso/cunzhi): Keeps an agent from ending a task early by asking you for feedback before it stops. Made by imhuso. Works with all engines.
+- [DollhouseMCP](https://github.com/DollhouseMCP/mcp-server): Lets an agent load and manage personas, skills and templates. Made by DollhouseMCP. Works with all engines.
+- [hyper-mcp](https://github.com/hyper-mcp-rs/hyper-mcp): Runs one MCP server whose tools come from WebAssembly plugins. Made by hyper-mcp-rs. Works with all engines.
+- [MCP Codex Dev](https://github.com/FYZAFH/mcp-codex-dev): Lets an agent use the Codex CLI for code writing and review workflows. Made by FYZAFH. Works with all engines.
+- [MCP Server Multiverse](https://github.com/lamemind/mcp-server-multiverse): Runs several isolated copies of the same MCP server side by side with their own names and settings. Made by lamemind. Works with all engines.
+- [OpenClaw MCP](https://github.com/freema/openclaw-mcp): Lets Claude.ai talk to your self-hosted OpenClaw assistant through a secure MCP bridge. Made by freema. Works with all engines.
+- [OpenCode MCP](https://github.com/AlaeddineMessadi/opencode-mcp): Lets an agent drive OpenCode through 70 MCP tools. Made by AlaeddineMessadi. Works with all engines.
+- [OpenSkills](https://github.com/instavm/open-skills): Runs Claude-style skills locally with any LLM through MCP. Made by InstaVM. Works with all engines.
+- [QVeris Agent Toolkit](https://github.com/QVerisAI/qveris-agent-toolkit): Lets an agent find and call professional data services and audit usage. Made by QVeris. Works with all engines.
+- [Sim MCP server](https://docs.sim.ai/mcp/overview): Builds, deploys and manages AI agents in Sim, including workflows, tables, knowledge bases, files and logs. Made by Sim. Works with all engines.
+- [Skillz](https://github.com/intellectronica/skillz): Loads skills through MCP for non-Claude clients. Made by intellectronica. Works with all engines.
+- [Skyll](https://github.com/assafelovic/skyll): Lets autonomous agents search for and learn new skills on their own. Made by assafelovic. Works with all engines.
+- [Ultimate MCP Server](https://github.com/Dicklesworthstone/ultimate_mcp_server): Gives agents many capabilities in one server: LLM delegation, browser automation, document processing and more. Made by Dicklesworthstone. Works with all engines.
+- [Voiceflow MCP server](https://www.voiceflow.com/docs): Build, test and manage Voiceflow agents in a workspace. Made by Voiceflow. Works with all engines.
+- [Winx Code Agent](https://github.com/gabrielmaialva33/winx-code-agent): Gives an agent shell and file tools from a Rust server. Made by gabrielmaialva33. Works with all engines.
 
 ## Running many agents
 
+- [Asynkor](https://github.com/asynkor/asynkor): Leases files to agents on a team so they avoid merge conflicts. Made by asynkor. Works with all engines.
+- [Claude Code Teams MCP](https://github.com/cs50victor/claude-code-teams-mcp): Brings Claude Code's agent teams to other harnesses. Made by cs50victor. Works with all engines.
+- [Codex Control Plane MCP](https://github.com/aresyn/codex-control-plane-mcp): Lets an agent start and track long-running Codex Desktop tasks that survive restarts. Made by aresyn. Works with all engines.
 - [context-portal](https://github.com/GreatScottyMac/context-portal): Context Portal (ConPort): A memory bank MCP server building a project specific knowledge graph to supercharge AI. Made by GreatScottyMac. Works with all engines.
+- [DSH Baton](https://github.com/JialaoLiu/dsh-baton): Hands tasks from Claude Code, Codex or Antigravity to a local DeepSeek Harness and returns the result. Made by JialaoLiu. Works with all engines.
+- [Forge Orchestrator](https://github.com/nxtg-ai/forge-orchestrator): Gives Claude Code task orchestration, file locking, knowledge capture and drift detection. Made by nxtg-ai. Works with all engines.
 - [mcp\_agent\_mail](https://github.com/Dicklesworthstone/mcp_agent_mail): Asynchronous coordination layer for AI coding agents: identities, inboxes, searchable threads, and advisory file. Made by Dicklesworthstone. Works with all engines.
 - [mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager): Shrimp Task Manager is a task tool built for AI Agents, emphasizing chain of thought, reflection, and style consistency. Made by cjo4m06. Works with all engines.
+- [Nexting](https://github.com/Nexting-ai/nexting): Schedules and routes agent work live through a scheduler, MCP server and skill. Made by Nexting-ai. Works with all engines.
 - [pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server): The power of Claude Code / GeminiCLI / CodexCLI + \[Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model. Made by BeehiveInnovations. Works with all engines.
+- [PeerBridge MCP](https://github.com/Hoylon/peerbridge-mcp): Gives agents a local, auditable control room to coordinate coding, review and evidence across several agents. Made by Hoylon. Works with all engines.
 - [Task Master](https://github.com/eyaltoledano/claude-task-master): task management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. Made by eyaltoledano. Works with all engines.
+
+## Usage and cost
+
+- [Context Engine](https://github.com/Context-Engine-AI/Context-Engine): Compresses and retrieves context for coding agents. Made by Context Engine AI. Works with all engines.
+- [Grandet](https://github.com/hanzohanzhe/Grandet): Finds the cheapest listed price for a model across many API providers so an agent can pick and connect one. Made by hanzohanzhe. Works with all engines.
+- [Token Optimizer MCP](https://github.com/ooples/token-optimizer-mcp): Caches and compresses tool output to cut the tokens a coding agent spends. Made by ooples. Works with all engines.
 
 ## Time and utilities
 
+- [12306 MCP](https://github.com/Joooook/12306-mcp): Searches China 12306 train tickets over MCP. Made by Joooook. Works with all engines.
+- [12306 MCP Server](https://github.com/drfccv/mcp-server-12306): Lets an agent query China Railway 12306 train tickets, stations and transfers. Made by drfccv. Works with all engines.
 - [AllTrails](https://www.alltrails.com/mcp): Find your next hike. Made by AllTrails. Works with all engines.
 - [Alma](https://alma.food/mcp): Your nutrition data, inside every Claude conversation. Made by Alma. Works with all engines.
+- [Anki MCP Server](https://github.com/nailuoGG/anki-mcp-server): Lets an agent manage Anki decks and cards. Made by nailuoGG. Works with all engines.
 - [anki-mcp-server](https://github.com/ankimcp/anki-mcp-server): A Model Context Protocol (MCP) server that enables AI assistants to interact with Anki, the spaced repetition. Made by ankimcp. Works with all engines.
 - [anki-mcp-server](https://github.com/scorzeth/anki-mcp-server): An MCP server for Anki. Made by scorzeth. Works with all engines.
 - [apple-health-mcp](https://github.com/neiltron/apple-health-mcp): Local first Apple Health MCP server. Made by neiltron. Works with all engines.
 - [baidu-maps/mcp](https://github.com/baidu-maps/mcp): Baidu Map MCP Server. Made by baidu-maps. Works with all engines.
 - [Booking.com](https://developers.booking.com/mcp/booking-connector/about): Find hotels, homes and more. Made by Booking BV. Works with all engines.
+- [Canvas MCP](https://github.com/vishalsachdev/canvas-mcp): Lets an agent work with Canvas LMS courses, assignments and grades, with skills for students and educators. Made by vishalsachdev. Works with all engines.
 - [chess-mcp](https://github.com/pab1it0/chess-mcp): A Model Context Protocol server for Chess.com's Published Data API. Made by pab1it0. Works with all engines.
+- [Daiso MCP](https://github.com/hmmhmmhm/daiso-mcp): Lets an agent check Daiso and convenience store stock in Korea. Made by hmmhmmhm. Works with all engines.
 - [DirectBooker](https://www.directbooker.ai/products/mcp-server-documentation): Compare hotels, then book direct. Made by DirectBooker, Inc. Works with all engines.
+- [Domain Availability MCP](https://github.com/imprvhub/mcp-domain-availability): Lets an agent check domain availability across many TLDs. Made by imprvhub. Works with all engines.
+- [Engine MCP server](https://engine.com/mcp): Search and book hotels, shorten or cancel stays, and check support cases in Engine business travel. Made by Engine. Works with all engines.
 - [Expedia](https://www.expedia.com/playground/mcp/doc/): Plan trips, flights and hotels. Made by Expedia Group. Works with all engines.
 - [Fever Event Discovery](https://developer.feverup.com/): Discover live entertainment events worldwide. Made by Fever. Works with all engines.
+- [Fiverr MCP server](https://www.fiverr.com): Find and hire freelancers on Fiverr. Made by Fiverr. Works with all engines.
+- [fli](https://github.com/punitarani/fli): Searches Google Flights from an MCP server, CLI or Python library. Made by punitarani. Works with all engines.
+- [Garmin Connect MCP](https://github.com/Nicolasvegam/garmin-connect-mcp): Lets an agent read Garmin health and activity data. Made by Nicolasvegam. Works with all engines.
 - [garmin\_mcp](https://github.com/Taxuspt/garmin_mcp): MCP server to access Garmin data. Made by Taxuspt. Works with all engines.
 - [Glovo](https://glovoapp.com/docs/en/legal/mcp/): Anything delivered in minutes. Made by Glovo. Works with all engines.
+- [Handle MCP](https://github.com/NJohansen/handle-mcp): Lets an agent search Danish grocery stores, compare prices and fill a cart that you pay for yourself. Made by NJohansen. Works with all engines.
 - [hass-mcp](https://github.com/voska/hass-mcp): Control and query Home Assistant from Claude and other LLMs, a Model Context Protocol (MCP) server. Made by voska. Works with all engines.
 - [homeassistant-mcp](https://github.com/tevonsb/homeassistant-mcp): A MCP server for Home Assistant. Made by tevonsb. Works with all engines.
 - [Instacart](https://docs.instacart.com/mcp_servers/): Groceries and more delivered as fast as 30 minutes. Made by Instacart. Works with all engines.
 - [ipinfo/mcp](https://github.com/ipinfo/mcp): IPinfo API MCP Server. Made by ipinfo. Works with all engines.
 - [Kiwi.com](https://mcp-install-instructions.alpic.cloud/servers/kiwi-com-flight-search): Search flights in Claude. Made by Kiwi.com. Works with all engines.
 - [lastminute.com](https://mcp.lastminute.com/docs): Search, compare and book flights, dynamic packages (flight + hotel) and hotels across global airlines and hote. Made by lastminute.com. Works with all engines.
+- [LetsFG](https://github.com/LetsFG/LetsFG): Lets an agent search and book flights and hotels. Made by LetsFG. Works with all engines.
 - [LILT](https://support.lilt.com/kb/LILT-mcp): High quality translation with human verification. Made by LILT. Works with all engines.
 - [litmus-mcp-server](https://github.com/litmusautomation/litmus-mcp-server): Official MCP server for configuring Litmus instances. Made by litmusautomation. Works with all engines.
+- [MCP Feedback Enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced): Lets an agent ask you for feedback mid-task through a web or desktop interface. Made by Minidoracat. Works with all engines.
 - [mcp\_weather\_server](https://github.com/isdaniel/mcp_weather_server): A Model Context Protocol (MCP) server that provides weather information using the Open Meteo API. Made by isdaniel. Works with all engines.
 - [mcp-3D-printer-server](https://github.com/DMontgomery40/mcp-3D-printer-server): Connects MCP to major 3D printer APIs. Made by DMontgomery40. Works with all engines.
 - [mcp-devkit-server](https://github.com/mapbox/mcp-devkit-server): Developer focused Mapbox MCP Server. Made by mapbox. Works with all engines.
@@ -747,11 +2113,14 @@
 - [mcp-weather](https://github.com/adhikasp/mcp-weather): MCP server that provides hourly weather forecasts using the AccuWeather API. Made by adhikasp. Works with all engines.
 - [mcp-weather](https://github.com/TimLukaHorstmann/mcp-weather): A Model Context Protocol (MCP) server that provides hourly and daily weather forecasts using the AccuWeather API. Made by TimLukaHorstmann. Works with all engines.
 - [monarch-mcp-server](https://github.com/robcerda/monarch-mcp-server): MCP Server for use with Monarch Money. Made by robcerda. Works with all engines.
+- [Mothership freight MCP server](https://www.mothership.com): Get LTL, FTL and local freight quotes and track shipments with Mothership. Made by Mothership. Works with all engines.
 - [OmniFocus-MCP](https://github.com/themotionmachine/OmniFocus-MCP): Let LLMs interface with your tasks and projects through the Model Context Protocol. Made by themotionmachine. Works with all engines.
+- [Open MCP Apps](https://github.com/2nd1st/open-mcp-apps): Lets an agent build interactive MCP apps that persist across chats. Made by 2nd1st. Works with all engines.
 - [open-meteo-mcp](https://github.com/cmer81/open-meteo-mcp): A comprehensive MCP server providing access to Open Meteo weather APIs for Large Language Models. Made by cmer81. Works with all engines.
 - [open-streetmap-mcp](https://github.com/jagan-shanmugam/open-streetmap-mcp): An OpenStreetMap MCP server implementation that enhances LLM capabilities with location based services. Made by jagan-shanmugam. Works with all engines.
 - [Order by Cash App](https://goose-docs.ai/docs/mcp/cash-app-mcp/): Discover local food spots and order with a conversation. Made by Block, Inc.. Works with all engines.
 - [oura-mcp-server](https://github.com/tomekkorbak/oura-mcp-server): MCP server for Oura API integration. Made by tomekkorbak. Works with all engines.
+- [Passage of Time MCP](https://github.com/jlumbroso/passage-of-time-mcp): Gives an agent the current time and time calculations. Made by jlumbroso. Works with all engines.
 - [plex-mcp-server](https://github.com/vladimir-tutin/plex-mcp-server): MCP Server for Plex to allow LLMs to converse. Made by vladimir-tutin. Works with all engines.
 - [qgis\_mcp](https://github.com/jjsantos01/qgis_mcp): Model Context Protocol (MCP) that allows LLMs to use QGIS Desktop. Made by jjsantos01. Works with all engines.
 - [raindrop-mcp](https://github.com/adeze/raindrop-mcp): Raindrop MCP Server. Made by adeze. Works with all engines.
@@ -773,8 +2142,10 @@
 - [Uber](https://www.uber.com/legal/en/): Get Uber price & time estimates for any ride option. Made by Uber. Works with all engines.
 - [Uber Eats](https://www.ubereats.com): Explore restaurants and dishes. Made by Uber. Works with all engines.
 - [Viator](https://docs.viator.com/partner-api/mcp/): Book travel experiences around the world. Made by Viator. Works with all engines.
+- [WHOOP MCP](https://github.com/shashankswe2020-ux/whoop-mcp): Lets an agent read your WHOOP recovery, sleep, HRV, strain and workout data, read-only. Made by shashankswe2020-ux. Works with all engines.
 - [Wyndham Hotels and Resorts](https://www.wyndhamhotels.com/mcp-doc): Discover the right Wyndham Hotel for you, faster. Made by Wyndham Hotels and Resorts. Works with all engines.
 - [ynab-mcp-server](https://github.com/calebl/ynab-mcp-server): Model Context Protocol for YNAB (you need a budget). Made by calebl. Works with all engines.
+- [Zomato MCP](https://github.com/Zomato/mcp-server-manifest): Lets an agent use Zomato through its MCP server, such as finding restaurants and placing food orders. Made by Zomato. Works with all engines.
 
 ## Other
 

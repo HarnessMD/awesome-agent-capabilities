@@ -12594,7 +12594,7 @@
    "worksWith": [
     "any"
    ],
-   "licence": "GPL-3.0",
+   "licence": "MIT",
    "signIn": {
     "kind": "none",
     "secretNames": []
@@ -12610,25 +12610,25 @@
    "ships": "binary",
    "health": {
     "archived": false,
-    "lastRelease": "v0.4.7",
-    "lastReleaseAt": "2026-12-14T08:53:40Z",
-    "lastPushAt": "2026-12-14T15:15:39Z"
+    "lastRelease": "v0.6.0",
+    "lastReleaseAt": "2026-12-28T17:24:14Z",
+    "lastPushAt": "2026-12-28T18:32:57Z"
    },
-   "pinned": "v0.4.7",
-   "checkedAt": "2026-12-14",
-   "riskNote": "New (first release 2 Dec 2026) and changes every few days, so it is pinned to v0.4.7 and its download checked by SHA-256.",
+   "pinned": "v0.6.0",
+   "checkedAt": "2026-12-29",
+   "riskNote": "New (first release 2 Dec 2026) and changes every few days, so it is pinned to v0.6.0 and its download checked by SHA-256.",
    "install": {
     "door": "none",
     "manual": [
-     "Download the v0.4.7 file for your system from https://github.com/wrong-nebula/sculta/releases/tag/v0.4.7. Do not use the project's curl into sh installer or its paste into your agent setup line.",
+     "Download the v0.6.0 file for your system from https://github.com/wrong-nebula/sculta/releases/tag/v0.6.0. Do not use the project's curl into sh installer or its paste into your agent setup line.",
      "Check the file's SHA-256 (shasum -a 256 <file>) against the sha256 value below before you unpack it. If it differs, stop.",
-     "macOS Apple silicon, sculta-macos-aarch64.tar.gz sha256:5dad2c36edd2341759995ee164d1462e0f54d67aeedbf73d1cc2a4467e7ae554",
-     "macOS Intel, sculta-macos-x86_64.tar.gz sha256:df10df3d161469af1540b35d14dcd3450871097845d17a4dda5904c4a93af9cc",
-     "Linux x86_64, sculta-linux-x86_64-musl.tar.gz sha256:6372c368ff2fd2c5525d400ef1746ea8765617c0c0f701809933027d6d107f29",
-     "Linux arm64, sculta-linux-aarch64-musl.tar.gz sha256:214a9b47ebfdcca1d7e2f16b012c8f73300663c81f85b783384d12f1ae4e532d",
-     "Windows x86_64, sculta-windows-x86_64.zip sha256:e3219806d314595138a8cba5ab9cbee6c8dc3f2d212ceaa5bbff75808eb30eea",
+     "macOS Apple silicon, sculta-macos-aarch64.tar.gz sha256:11931dc683487fd4a494975b23c4d63b44dd5b50ab285766d333528525a4b148",
+     "macOS Intel, sculta-macos-x86_64.tar.gz sha256:d705177a11afb075b68c1b2735539dc9437a351119fc536683bd3f4341aebc1a",
+     "Linux x86_64, sculta-linux-x86_64-musl.tar.gz sha256:60230f20dfc6f1474a45084d6529aa972d3f99ad74d78e13446e5ce0f9fa7345",
+     "Linux arm64, sculta-linux-aarch64-musl.tar.gz sha256:2edbd316c7a6b708b5ac2cd50cb06b39f0a119665d3c587fabc2d779fdab9ecf",
+     "Windows x86_64, sculta-windows-x86_64.zip sha256:0467e5962d864999de5ab58f8b05f6f985e385308d80cd35a3e6652e7548efba",
      "Unpack it. The archive holds two programs: sculta, the command line tool, and sculta-mcp, the MCP server. Put them on your PATH and run sculta spec to see the script format.",
-     "The HTTP server is a separate sculta-server file in the same release. The release has no .sha256 file for it, so check it against the sha256 digest GitHub shows next to that file on the release page."
+     "The HTTP server is a separate sculta-server file in the same release. Check it against the value for that file in the release's .sha256 file for your system, such as sculta-macos-aarch64.sha256."
     ]
    }
   },
